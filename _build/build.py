@@ -185,8 +185,7 @@ def page(t):
   <h2>Works with what you already use</h2>
   <div class="grp"><h3>Used by {e(n)}</h3><ul class="chips">{chips(t['software'])}</ul></div>
   <div class="grp"><h3>Everyday tools</h3><ul class="chips">{chips(t['common'])}</ul></div>
-  <p class="note">Not on the list? Text me and ask.</p>
-  <p>If it has a login, I can usually connect to it. Not listed? Text me.</p>
+    <p class="note">If it has a login, I can usually connect to it. Not on the list? Text me and ask.</p>
   <p class="tm">{e(tm)}</p>
  </section>
 
