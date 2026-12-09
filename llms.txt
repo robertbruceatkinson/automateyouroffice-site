@@ -78,6 +78,7 @@
 - [Fresha automation: what is possible](https://automateyouroffice.com.au/software/fresha/): Fresha exports appointments, so rebooking reminders run from a weekly export and go from your own address. Rob Atkinson, Brisbane.
 - [Software I can automate around](https://automateyouroffice.com.au/software/): Accounting, booking and job tools I have worked out how to automate around, with what each allows and where it stops. Brisbane.
 - [Guides to automating office jobs](https://automateyouroffice.com.au/guides/): Step by step guides to automating invoice reminders, bookings, onboarding and other repeat office jobs, with example wording. Brisbane.
+- [Free tools for small business admin](https://automateyouroffice.com.au/tools/): Free calculators and message builders for small business admin: yearly admin cost, invoice reminders and appointment reminder texts.
 
 ## Full list
 - [Sitemap](https://automateyouroffice.com.au/sitemap.xml)
