@@ -1,0 +1,442 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]: Rob Atkinson
+      - navigation "Main" [ref=f3e6]:
+        - link "About" [ref=f3e7] [cursor=pointer]:
+          - /url: /about/
+        - link "How it works" [ref=f3e8] [cursor=pointer]:
+          - /url: /how-it-works/
+      - link "0450 316 345" [ref=f3e9] [cursor=pointer]:
+        - /url: tel:0450316345
+    - navigation "Breadcrumb" [ref=f3e10]:
+      - link "Home" [ref=f3e11] [cursor=pointer]:
+        - /url: /
+      - text: / Problems
+    - main [ref=f3e12]:
+      - generic [ref=f3e13]:
+        - generic [ref=f3e14]:
+          - generic [ref=f3e16]: "Job:"
+          - generic [ref=f3e18]:
+            - figure [ref=f3e19]:
+              - img "Rob Atkinson smiling, in a black polo shirt" [ref=f3e21]
+              - link "Watch my short video" [ref=f3e22] [cursor=pointer]:
+                - /url: https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4
+            - heading "Questions owners ask about office admin" [level=1] [ref=f3e26]
+            - paragraph [ref=f3e27]: 1374 questions about the repeat jobs in an office, grouped by what the job is. Each answer gives the steps, an example message and what stays with you.
+            - link "Text Rob on 0450 316 345" [ref=f3e29] [cursor=pointer]:
+              - /url: sms:0450316345
+        - paragraph [ref=f3e32]:
+          - link "Prefer to talk? Call 0450 316 345" [ref=f3e33] [cursor=pointer]:
+            - /url: tel:0450316345
+          - text: or
+          - link "email me" [ref=f3e34] [cursor=pointer]:
+            - /url: mailto:rob@automateyouroffice.com.au
+      - generic [ref=f3e35]:
+        - heading "Invoices and payments" [level=2] [ref=f3e36]
+        - paragraph [ref=f3e37]: Sending invoices, chasing late payers, customer statements, deposits, receipts and bank matching. These are the questions where the money is already earned and the paperwork is slow.
+      - generic [ref=f3e38]:
+        - 'heading "Most asked: invoices and payments" [level=2] [ref=f3e39]'
+        - list [ref=f3e40]:
+          - listitem [ref=f3e41]:
+            - link "How do I send ServiceM8 invoices people can pay by card" [ref=f3e42] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-servicem8-invoices-people-can-pay-by-card/
+          - listitem [ref=f3e43]:
+            - link "How do ServiceM8 deposit payments end up in Xero correctly" [ref=f3e44] [cursor=pointer]:
+              - /url: /problems/how-do-servicem8-deposit-payments-end-up-in-xero-correctly/
+          - listitem [ref=f3e45]:
+            - link "How do I set invoice and quote wording for each job type" [ref=f3e46] [cursor=pointer]:
+              - /url: /problems/how-do-i-set-invoice-and-quote-wording-for-each-job-type/
+          - listitem [ref=f3e47]:
+            - link "How do I send a quick ServiceM8 invoice right after the job" [ref=f3e48] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-a-quick-servicem8-invoice-right-after-the-job/
+          - listitem [ref=f3e49]:
+            - link "How do I invoice and close ServiceM8 jobs before leaving site" [ref=f3e50] [cursor=pointer]:
+              - /url: /problems/how-do-i-invoice-and-close-servicem8-jobs-before-leaving/
+          - listitem [ref=f3e51]:
+            - link "How do I take card payments with Stripe from the ServiceM8 app" [ref=f3e52] [cursor=pointer]:
+              - /url: /problems/how-do-i-take-card-payments-with-stripe-from-the-servicem8/
+          - listitem [ref=f3e53]:
+            - link "How do I set up invoice templates for real estate agent customers in ServiceM8" [ref=f3e54] [cursor=pointer]:
+              - /url: /problems/how-do-i-set-up-invoice-templates-for-real-estate-agent/
+          - listitem [ref=f3e55]:
+            - link "Can payments from ServiceM8 to MYOB go to undeposited funds automatically" [ref=f3e56] [cursor=pointer]:
+              - /url: /problems/can-payments-from-servicem8-to-myob-go-to-undeposited-funds/
+          - listitem [ref=f3e57]:
+            - link "All 590 questions about invoices and payments" [ref=f3e58] [cursor=pointer]:
+              - /url: /problems/invoices-and-payments/
+      - generic [ref=f3e59]:
+        - heading "Bookings and reminders" [level=2] [ref=f3e60]
+        - paragraph [ref=f3e61]: Appointment bookings, text and email reminders, recalls, no-shows and job scheduling. The jobs that keep a diary full and stop people forgetting.
+      - generic [ref=f3e62]:
+        - 'heading "Most asked: bookings and reminders" [level=2] [ref=f3e63]'
+        - list [ref=f3e64]:
+          - listitem [ref=f3e65]:
+            - link "How do I check ServiceM8 jobs have labour and materials before invoicing" [ref=f3e66] [cursor=pointer]:
+              - /url: /problems/how-do-i-check-servicem8-jobs-have-labour-and-materials/
+          - listitem [ref=f3e67]:
+            - link "How do I get paid online when a ServiceM8 job completes" [ref=f3e68] [cursor=pointer]:
+              - /url: /problems/how-do-i-get-paid-online-when-a-servicem8-job-completes/
+          - listitem [ref=f3e69]:
+            - link "How do I stop double-booking staff and vans in ServiceM8" [ref=f3e70] [cursor=pointer]:
+              - /url: /problems/how-do-i-stop-double-booking-staff-and-vans-in-servicem8/
+          - listitem [ref=f3e71]:
+            - link "How do I watch the ServiceM8 staff schedule without checking constantly" [ref=f3e72] [cursor=pointer]:
+              - /url: /problems/how-do-i-watch-the-servicem8-staff-schedule-without-checking/
+          - listitem [ref=f3e73]:
+            - link "How do I see my ServiceM8 schedule in Google Calendar" [ref=f3e74] [cursor=pointer]:
+              - /url: /problems/how-do-i-see-my-servicem8-schedule-in-google-calendar/
+          - listitem [ref=f3e75]:
+            - link "How do I reschedule job bookings in ServiceM8" [ref=f3e76] [cursor=pointer]:
+              - /url: /problems/how-do-i-reschedule-job-bookings-in-servicem8/
+          - listitem [ref=f3e77]:
+            - link "How do I see a job's booking history in ServiceM8" [ref=f3e78] [cursor=pointer]:
+              - /url: /problems/how-do-i-see-a-job-s-booking-history-in-servicem8/
+          - listitem [ref=f3e79]:
+            - link "How do I schedule more than one staff member on the same job" [ref=f3e80] [cursor=pointer]:
+              - /url: /problems/how-do-i-schedule-more-than-one-staff-member-on-the-same-job/
+          - listitem [ref=f3e81]:
+            - link "All 151 questions about bookings and reminders" [ref=f3e82] [cursor=pointer]:
+              - /url: /problems/bookings-and-reminders/
+      - generic [ref=f3e83]:
+        - heading "Enquiries and follow-ups" [level=2] [ref=f3e84]
+        - paragraph [ref=f3e85]: Replying to new enquiries, email templates, onboarding new clients, intake forms and chasing documents. Everything between a first message and a client who is set up.
+      - generic [ref=f3e86]:
+        - 'heading "Most asked: enquiries and follow-ups" [level=2] [ref=f3e87]'
+        - list [ref=f3e88]:
+          - listitem [ref=f3e89]:
+            - link "How do I follow up customers automatically after a job in ServiceM8" [ref=f3e90] [cursor=pointer]:
+              - /url: /problems/how-do-i-follow-up-customers-automatically-after-a-job-in/
+          - listitem [ref=f3e91]:
+            - link "How do I create my own email template in ServiceM8" [ref=f3e92] [cursor=pointer]:
+              - /url: /problems/how-do-i-create-my-own-email-template-in-servicem8/
+          - listitem [ref=f3e93]:
+            - link "How do I customise the automated confirmation email templates" [ref=f3e94] [cursor=pointer]:
+              - /url: /problems/how-do-i-customise-the-automated-confirmation-email/
+          - listitem [ref=f3e95]:
+            - link "How do I write an email template telling clients how we handle their data" [ref=f3e96] [cursor=pointer]:
+              - /url: /problems/how-do-i-write-an-email-template-telling-clients-how-we/
+          - listitem [ref=f3e97]:
+            - link "What kind of email and SMS can I send through ServiceM8" [ref=f3e98] [cursor=pointer]:
+              - /url: /problems/what-kind-of-email-and-sms-can-i-send-through-servicem8/
+          - listitem [ref=f3e99]:
+            - link "How do I stop chasing signed forms and filing them manually in ServiceM8" [ref=f3e100] [cursor=pointer]:
+              - /url: /problems/how-do-i-stop-chasing-signed-forms-and-filing-them-manually/
+          - listitem [ref=f3e101]:
+            - link "How do I make sure follow-up badges lead to a reminder in ServiceM8" [ref=f3e102] [cursor=pointer]:
+              - /url: /problems/how-do-i-make-sure-follow-up-badges-lead-to-a-reminder-in/
+          - listitem [ref=f3e103]:
+            - link "How do I automate payment follow-ups for overdue invoices in ServiceM8" [ref=f3e104] [cursor=pointer]:
+              - /url: /problems/how-do-i-automate-payment-follow-ups-for-overdue-invoices-in/
+          - listitem [ref=f3e105]:
+            - link "All 156 questions about enquiries and follow-ups" [ref=f3e106] [cursor=pointer]:
+              - /url: /problems/enquiries-and-follow-ups/
+      - generic [ref=f3e107]:
+        - heading "Quotes" [level=2] [ref=f3e108]
+        - paragraph [ref=f3e109]: Sending quotes, following them up and turning an accepted quote into a job or an invoice.
+      - generic [ref=f3e110]:
+        - 'heading "Most asked: quotes" [level=2] [ref=f3e111]'
+        - list [ref=f3e112]:
+          - listitem [ref=f3e113]:
+            - link "How do I follow up proposals sent from the ServiceM8 app" [ref=f3e114] [cursor=pointer]:
+              - /url: /problems/how-do-i-follow-up-proposals-sent-from-the-servicem8-app/
+          - listitem [ref=f3e115]:
+            - link "How do I manage quote options and versions without confusing the customer" [ref=f3e116] [cursor=pointer]:
+              - /url: /problems/how-do-i-manage-quote-options-and-versions-without-confusing/
+          - listitem [ref=f3e117]:
+            - link "How do I make sure ServiceM8 quotes get followed up" [ref=f3e118] [cursor=pointer]:
+              - /url: /problems/how-do-i-make-sure-servicem8-quotes-get-followed-up/
+          - listitem [ref=f3e119]:
+            - link "How do I send quotes for remote signature in ServiceM8" [ref=f3e120] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-quotes-for-remote-signature-in-servicem8/
+          - listitem [ref=f3e121]:
+            - link "How do I set up quote and form templates for remote signature" [ref=f3e122] [cursor=pointer]:
+              - /url: /problems/how-do-i-set-up-quote-and-form-templates-for-remote/
+          - listitem [ref=f3e123]:
+            - link "How do I use quote acceptance in ServiceM8" [ref=f3e124] [cursor=pointer]:
+              - /url: /problems/how-do-i-use-quote-acceptance-in-servicem8/
+          - listitem [ref=f3e125]:
+            - link "How do I add a quote follow-up automation in ServiceM8" [ref=f3e126] [cursor=pointer]:
+              - /url: /problems/how-do-i-add-a-quote-follow-up-automation-in-servicem8/
+          - listitem [ref=f3e127]:
+            - link "How do I create a simple contract variation form for a client to approve" [ref=f3e128] [cursor=pointer]:
+              - /url: /problems/how-do-i-create-a-simple-contract-variation-form-for-a/
+          - listitem [ref=f3e129]:
+            - link "All 46 questions about quotes" [ref=f3e130] [cursor=pointer]:
+              - /url: /problems/quotes/
+      - generic [ref=f3e131]:
+        - heading "Data between apps" [level=2] [ref=f3e132]
+        - paragraph [ref=f3e133]: "Moving the same details from one program into another so nobody retypes them: syncs, imports and connections between your tools."
+      - generic [ref=f3e134]:
+        - 'heading "Most asked: data between apps" [level=2] [ref=f3e135]'
+        - list [ref=f3e136]:
+          - listitem [ref=f3e137]:
+            - link "How do I get ServiceM8 jobs into MYOB without retyping them" [ref=f3e138] [cursor=pointer]:
+              - /url: /problems/how-do-i-get-servicem8-jobs-into-myob-without-retyping-them/
+          - listitem [ref=f3e139]:
+            - link "How does the ServiceM8 to Xero sync work when customer details change" [ref=f3e140] [cursor=pointer]:
+              - /url: /problems/how-does-the-servicem8-to-xero-sync-work-when-customer/
+          - listitem [ref=f3e141]:
+            - link "How do I import clients and items into ServiceM8 without errors" [ref=f3e142] [cursor=pointer]:
+              - /url: /problems/how-do-i-import-clients-and-items-into-servicem8-without/
+          - listitem [ref=f3e143]:
+            - link "How do I import my materials list and clients without a mess" [ref=f3e144] [cursor=pointer]:
+              - /url: /problems/how-do-i-import-my-materials-list-and-clients-without-a-mess/
+          - listitem [ref=f3e145]:
+            - link "How does the ServiceM8 to QuickBooks Online sync work for my clients" [ref=f3e146] [cursor=pointer]:
+              - /url: /problems/how-does-the-servicem8-to-quickbooks-online-sync-work-for-my/
+          - listitem [ref=f3e147]:
+            - link "How do I keep ServiceM8 fields matching QuickBooks Online custom fields" [ref=f3e148] [cursor=pointer]:
+              - /url: /problems/how-do-i-keep-servicem8-fields-matching-quickbooks-online/
+          - listitem [ref=f3e149]:
+            - link "How does invoicing work with an accounting package that is not integrated" [ref=f3e150] [cursor=pointer]:
+              - /url: /problems/how-does-invoicing-work-with-an-accounting-package-that-is/
+          - listitem [ref=f3e151]:
+            - link "How do I add business closed dates and public holidays to the schedule" [ref=f3e152] [cursor=pointer]:
+              - /url: /problems/how-do-i-add-business-closed-dates-and-public-holidays-to/
+          - listitem [ref=f3e153]:
+            - link "All 89 questions about data between apps" [ref=f3e154] [cursor=pointer]:
+              - /url: /problems/data-between-apps/
+      - generic [ref=f3e155]:
+        - heading "Reports" [level=2] [ref=f3e156]
+        - paragraph [ref=f3e157]: Getting numbers out of your software on a schedule, into the format someone actually reads.
+      - generic [ref=f3e158]:
+        - 'heading "Most asked: reports" [level=2] [ref=f3e159]'
+        - list [ref=f3e160]:
+          - listitem [ref=f3e161]:
+            - link "How do I find a job checkout report in ServiceM8" [ref=f3e162] [cursor=pointer]:
+              - /url: /problems/how-do-i-find-a-job-checkout-report-in-servicem8/
+          - listitem [ref=f3e163]:
+            - link "How do I track average job value in the ServiceM8 business dashboard each week" [ref=f3e164] [cursor=pointer]:
+              - /url: /problems/how-do-i-track-average-job-value-in-the-servicem8-business/
+          - listitem [ref=f3e165]:
+            - link "How do I act on customer feedback scores in the ServiceM8 business dashboard" [ref=f3e166] [cursor=pointer]:
+              - /url: /problems/how-do-i-act-on-customer-feedback-scores-in-the-servicem8/
+          - listitem [ref=f3e167]:
+            - link "How do I work out days to payment from my ServiceM8 dashboard each month" [ref=f3e168] [cursor=pointer]:
+              - /url: /problems/how-do-i-work-out-days-to-payment-from-my-servicem8/
+          - listitem [ref=f3e169]:
+            - link "How do I see gross profit margin per job in the ServiceM8 business dashboard" [ref=f3e170] [cursor=pointer]:
+              - /url: /problems/how-do-i-see-gross-profit-margin-per-job-in-the-servicem8/
+          - listitem [ref=f3e171]:
+            - link "How do I get a weekly job summary from ServiceM8 without building it by hand" [ref=f3e172] [cursor=pointer]:
+              - /url: /problems/how-do-i-get-a-weekly-job-summary-from-servicem8-without/
+          - listitem [ref=f3e173]:
+            - link "How do I get notified when a Cliniko data export is ready" [ref=f3e174] [cursor=pointer]:
+              - /url: /problems/how-do-i-get-notified-when-a-cliniko-data-export-is-ready/
+          - listitem [ref=f3e175]:
+            - link "How do I export payroll to Excel and send payslips" [ref=f3e176] [cursor=pointer]:
+              - /url: /problems/how-do-i-export-payroll-to-excel-and-send-payslips/
+          - listitem [ref=f3e177]:
+            - link "All 76 questions about reports" [ref=f3e178] [cursor=pointer]:
+              - /url: /problems/reports/
+      - generic [ref=f3e179]:
+        - heading "Payroll and timesheets" [level=2] [ref=f3e180]
+        - paragraph [ref=f3e181]: "Timesheets, rosters and leave requests: collecting hours and getting them to whoever runs the pay. Tax and pay rules stay with your accountant."
+      - generic [ref=f3e182]:
+        - 'heading "Most asked: payroll and timesheets" [level=2] [ref=f3e183]'
+        - list [ref=f3e184]:
+          - listitem [ref=f3e185]:
+            - link "How do I send ServiceM8 shift times to Xero as a timesheet" [ref=f3e186] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-servicem8-shift-times-to-xero-as-a-timesheet/
+          - listitem [ref=f3e187]:
+            - link "How do I use the weekly timesheet report in ServiceM8 without chasing staff" [ref=f3e188] [cursor=pointer]:
+              - /url: /problems/how-do-i-use-the-weekly-timesheet-report-in-servicem8/
+          - listitem [ref=f3e189]:
+            - link "How do I use the ServiceM8 team timesheet and shift GPS reports each week" [ref=f3e190] [cursor=pointer]:
+              - /url: /problems/how-do-i-use-the-servicem8-team-timesheet-and-shift-gps/
+          - listitem [ref=f3e191]:
+            - link "How do I send a roster with different duties per shift to staff" [ref=f3e192] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-a-roster-with-different-duties-per-shift-to/
+          - listitem [ref=f3e193]:
+            - link "How do I import timesheets from Nexus into MYOB for payroll" [ref=f3e194] [cursor=pointer]:
+              - /url: /problems/how-do-i-import-timesheets-from-nexus-into-myob-for-payroll/
+          - listitem [ref=f3e195]:
+            - link "How do I get timesheets approved on time in MYOB" [ref=f3e196] [cursor=pointer]:
+              - /url: /problems/how-do-i-get-timesheets-approved-on-time-in-myob/
+          - listitem [ref=f3e197]:
+            - link "Adding documents to timesheets in MYOB before pay run" [ref=f3e198] [cursor=pointer]:
+              - /url: /problems/adding-documents-to-timesheets-in-myob-before-pay-run/
+          - listitem [ref=f3e199]:
+            - link "How do I pay staff from approved rostered hours instead of submitted hours in MYOB" [ref=f3e200] [cursor=pointer]:
+              - /url: /problems/how-do-i-pay-staff-from-approved-rostered-hours-instead-of/
+          - listitem [ref=f3e201]:
+            - link "All 49 questions about payroll and timesheets" [ref=f3e202] [cursor=pointer]:
+              - /url: /problems/payroll-and-timesheets/
+      - generic [ref=f3e203]:
+        - heading "Ecommerce orders" [level=2] [ref=f3e204]
+        - paragraph [ref=f3e205]: "Online shop orders: getting them into your accounts, chasing abandoned carts and handling deposits and payments from the shop."
+      - generic [ref=f3e206]:
+        - 'heading "Most asked: ecommerce orders" [level=2] [ref=f3e207]'
+        - list [ref=f3e208]:
+          - listitem [ref=f3e209]:
+            - link "How do I set up a recurring payment reminder for unpaid orders in Shopify" [ref=f3e210] [cursor=pointer]:
+              - /url: /problems/how-do-i-set-up-a-recurring-payment-reminder-for-unpaid/
+          - listitem [ref=f3e211]:
+            - link "What should go in a Shopify employee onboarding kit" [ref=f3e212] [cursor=pointer]:
+              - /url: /problems/what-should-go-in-a-shopify-employee-onboarding-kit/
+          - listitem [ref=f3e213]:
+            - link "How do I send payment reminders for pending orders in Shopify" [ref=f3e214] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-payment-reminders-for-pending-orders-in/
+          - listitem [ref=f3e215]:
+            - link "How do I follow up Shopify cart page quote requests" [ref=f3e216] [cursor=pointer]:
+              - /url: /problems/how-do-i-follow-up-shopify-cart-page-quote-requests/
+          - listitem [ref=f3e217]:
+            - link "How do I build custom email templates for my Shopify store orders" [ref=f3e218] [cursor=pointer]:
+              - /url: /problems/how-do-i-build-custom-email-templates-for-my-shopify-store/
+          - listitem [ref=f3e219]:
+            - link "How do I use variables in Shopify email templates" [ref=f3e220] [cursor=pointer]:
+              - /url: /problems/how-do-i-use-variables-in-shopify-email-templates/
+          - listitem [ref=f3e221]:
+            - link "How do I automate unpaid invoice reminders for my Shopify wholesale customers" [ref=f3e222] [cursor=pointer]:
+              - /url: /problems/how-do-i-automate-unpaid-invoice-reminders-for-my-shopify/
+          - listitem [ref=f3e223]:
+            - link "How do I send invoices and payment reminders to a customer's accounts payable email" [ref=f3e224] [cursor=pointer]:
+              - /url: /problems/how-do-i-send-invoices-and-payment-reminders-to-a-customer-s/
+          - listitem [ref=f3e225]:
+            - link "All 217 questions about ecommerce orders" [ref=f3e226] [cursor=pointer]:
+              - /url: /problems/ecommerce-orders/
+      - generic [ref=f3e227]:
+        - heading "By software" [level=2] [ref=f3e228]
+        - list [ref=f3e229]:
+          - listitem [ref=f3e230]:
+            - link "MYOB (591)" [ref=f3e231] [cursor=pointer]:
+              - /url: /problems/software/myob/
+          - listitem [ref=f3e232]:
+            - link "ServiceM8 (178)" [ref=f3e233] [cursor=pointer]:
+              - /url: /problems/software/servicem8/
+          - listitem [ref=f3e234]:
+            - link "Cliniko (109)" [ref=f3e235] [cursor=pointer]:
+              - /url: /problems/software/cliniko/
+          - listitem [ref=f3e236]:
+            - link "QuickBooks (38)" [ref=f3e237] [cursor=pointer]:
+              - /url: /problems/software/quickbooks/
+          - listitem [ref=f3e238]:
+            - link "Xero (37)" [ref=f3e239] [cursor=pointer]:
+              - /url: /problems/software/xero/
+          - listitem [ref=f3e240]:
+            - link "Excel (23)" [ref=f3e241] [cursor=pointer]:
+              - /url: /problems/software/excel/
+          - listitem [ref=f3e242]:
+            - link "Stripe (20)" [ref=f3e243] [cursor=pointer]:
+              - /url: /problems/software/stripe/
+          - listitem [ref=f3e244]:
+            - link "Square (18)" [ref=f3e245] [cursor=pointer]:
+              - /url: /problems/software/square/
+          - listitem [ref=f3e246]:
+            - link "Outlook (16)" [ref=f3e247] [cursor=pointer]:
+              - /url: /problems/software/outlook/
+          - listitem [ref=f3e248]:
+            - link "HubSpot (11)" [ref=f3e249] [cursor=pointer]:
+              - /url: /problems/software/hubspot/
+          - listitem [ref=f3e250]:
+            - link "Jobber (10)" [ref=f3e251] [cursor=pointer]:
+              - /url: /problems/software/jobber/
+      - generic [ref=f3e252]:
+        - heading "By type of business" [level=2] [ref=f3e253]
+        - list [ref=f3e254]:
+          - listitem [ref=f3e255]:
+            - link "Trades (187)" [ref=f3e256] [cursor=pointer]:
+              - /url: /problems/trade/trades/
+          - listitem [ref=f3e257]:
+            - link "Allied health clinics (109)" [ref=f3e258] [cursor=pointer]:
+              - /url: /problems/trade/allied-health-clinics/
+      - generic [ref=f3e259]:
+        - heading "More from Rob" [level=2] [ref=f3e260]
+        - list [ref=f3e261]:
+          - listitem [ref=f3e262]:
+            - link "Free tools" [ref=f3e263] [cursor=pointer]:
+              - /url: /tools/
+          - listitem [ref=f3e264]:
+            - link "What Brisbane customers complain about" [ref=f3e265] [cursor=pointer]:
+              - /url: /research/brisbane-customer-complaints/
+          - listitem [ref=f3e266]:
+            - link "Guides to automating office jobs" [ref=f3e267] [cursor=pointer]:
+              - /url: /guides/
+          - listitem [ref=f3e268]:
+            - link "Software I can automate around" [ref=f3e269] [cursor=pointer]:
+              - /url: /software/
+      - generic [ref=f3e270]:
+        - heading "First fortnight free." [level=2] [ref=f3e271]
+        - paragraph [ref=f3e272]: I'm starting with two firms. The first two weeks cost you nothing. After that there's a monthly fee, agreed with you before any work starts. In return I ask for a testimonial and a case study, if I've earned one.
+        - list [ref=f3e273]:
+          - listitem [ref=f3e274]:
+            - generic [ref=f3e275]: What do I have to do?
+            - text: Text me the job and answer a few questions. I build it and you check it.
+          - listitem [ref=f3e276]:
+            - generic [ref=f3e277]: What if it breaks?
+            - text: Text me and I fix it. Nothing goes to your customers until you've seen it.
+          - listitem [ref=f3e278]:
+            - generic [ref=f3e279]: What does it cost?
+            - text: A monthly fee agreed before work starts. The first fortnight is free.
+        - link "Text Rob" [ref=f3e281] [cursor=pointer]:
+          - /url: sms:0450316345
+      - generic [ref=f3e284]:
+        - heading "Three steps" [level=2] [ref=f3e285]
+        - list [ref=f3e286]:
+          - listitem [ref=f3e287]:
+            - generic [ref=f3e288]:
+              - heading "A phone chat" [level=3] [ref=f3e289]
+              - paragraph [ref=f3e292]: You tell me which office job drags the most.
+          - listitem [ref=f3e293]:
+            - generic [ref=f3e294]:
+              - heading "I come to you" [level=3] [ref=f3e295]
+              - paragraph [ref=f3e299]: If it helps, I visit and talk to your staff. If the job isn't worth fixing, I'll tell you.
+          - listitem [ref=f3e300]:
+            - generic [ref=f3e301]:
+              - heading "A bit at a time" [level=3] [ref=f3e302]
+              - paragraph [ref=f3e307]: Changes go in one at a time, so your team learns one before the next. I run training when they need it.
+      - generic [ref=f3e310]:
+        - heading "Rob Atkinson, 21, Brisbane" [level=2] [ref=f3e311]
+        - paragraph [ref=f3e312]:
+          - text: I've built automations for other businesses, but not yet in your trade.
+          - link "Watch a short video of me on Loom" [ref=f3e313] [cursor=pointer]:
+            - /url: https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4
+          - text: .
+      - generic [ref=f3e314]:
+        - heading "Got a job in the office everyone avoids?" [level=2] [ref=f3e315]
+        - link "Text Rob on 0450 316 345" [ref=f3e317] [cursor=pointer]:
+          - /url: sms:0450316345
+        - paragraph [ref=f3e320]:
+          - link "Or call 0450 316 345" [ref=f3e321] [cursor=pointer]:
+            - /url: tel:0450316345
+          - text: ", or email"
+          - link "rob@automateyouroffice.com.au" [ref=f3e322] [cursor=pointer]:
+            - /url: mailto:rob@automateyouroffice.com.au
+    - contentinfo [ref=f3e323]:
+      - paragraph [ref=f3e324]: Rob Atkinson, Brisbane. ABN 98 492 469 875
+      - paragraph [ref=f3e325]: automateyouroffice.com.au
+      - paragraph [ref=f3e326]:
+        - link "Guides" [ref=f3e327] [cursor=pointer]:
+          - /url: /guides/
+        - text: "|"
+        - link "Software" [ref=f3e328] [cursor=pointer]:
+          - /url: /software/
+        - text: "|"
+        - link "Tools" [ref=f3e329] [cursor=pointer]:
+          - /url: /tools/
+        - text: "|"
+        - link "Problems" [ref=f3e330] [cursor=pointer]:
+          - /url: /problems/
+        - text: "|"
+        - link "Research" [ref=f3e331] [cursor=pointer]:
+          - /url: /research/brisbane-customer-complaints/
+      - paragraph [ref=f3e332]:
+        - link "About" [ref=f3e333] [cursor=pointer]:
+          - /url: /about/
+        - text: "|"
+        - link "How it works" [ref=f3e334] [cursor=pointer]:
+          - /url: /how-it-works/
+        - text: "|"
+        - link "Contact" [ref=f3e335] [cursor=pointer]:
+          - /url: /contact/
+        - text: "|"
+        - link "Privacy" [ref=f3e336] [cursor=pointer]:
+          - /url: /privacy/
+  - generic [ref=f3e337]:
+    - link "Text Rob" [ref=f3e338] [cursor=pointer]:
+      - /url: sms:0450316345
+    - link "Call" [ref=f3e341] [cursor=pointer]:
+      - /url: tel:0450316345

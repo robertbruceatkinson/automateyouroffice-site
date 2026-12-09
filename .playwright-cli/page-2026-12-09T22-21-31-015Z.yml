@@ -1,0 +1,171 @@
+- generic [active] [ref=f5e1]:
+  - link "Skip to content" [ref=f5e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f5e3]:
+    - banner [ref=f5e4]:
+      - generic [ref=f5e5]: Rob Atkinson
+      - navigation "Main" [ref=f5e6]:
+        - link "About" [ref=f5e7] [cursor=pointer]:
+          - /url: /about/
+        - link "How it works" [ref=f5e8] [cursor=pointer]:
+          - /url: /how-it-works/
+      - link "0450 316 345" [ref=f5e9] [cursor=pointer]:
+        - /url: tel:0450316345
+    - navigation "Breadcrumb" [ref=f5e10]:
+      - link "Home" [ref=f5e11] [cursor=pointer]:
+        - /url: /
+      - text: / How it works
+    - main [ref=f5e12]:
+      - generic [ref=f5e13]:
+        - generic [ref=f5e14]:
+          - generic [ref=f5e16]: "Job:"
+          - generic [ref=f5e18]:
+            - figure [ref=f5e19]:
+              - img "Rob Atkinson smiling, in a black polo shirt" [ref=f5e21]
+              - link "Watch my short video" [ref=f5e22] [cursor=pointer]:
+                - /url: https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4
+            - heading "How it works, from first text to a running automation." [level=1] [ref=f5e26]
+            - paragraph [ref=f5e27]: You text me the job you hate most. We have a short chat, I build it, and the first fortnight is free. The monthly fee after that is agreed before I start.
+            - link "Text Rob on 0450 316 345" [ref=f5e29] [cursor=pointer]:
+              - /url: sms:0450316345
+        - paragraph [ref=f5e32]:
+          - link "Prefer to talk? Call 0450 316 345" [ref=f5e33] [cursor=pointer]:
+            - /url: tel:0450316345
+          - text: or
+          - link "email me" [ref=f5e34] [cursor=pointer]:
+            - /url: mailto:rob@automateyouroffice.com.au
+      - generic [ref=f5e35]:
+        - heading "The steps" [level=2] [ref=f5e36]
+        - list [ref=f5e37]:
+          - listitem [ref=f5e38]:
+            - text: 1. You text or call
+            - generic [ref=f5e42]: Say what business you run and the office job you would most like gone.
+          - listitem [ref=f5e43]:
+            - text: 2. A short chat
+            - generic [ref=f5e48]: "On the phone, about that one job: who does it, how often, and where it goes wrong."
+          - listitem [ref=f5e49]:
+            - text: 3. I look at how it is done today
+            - generic [ref=f5e54]: The spreadsheet, the inbox, the software. I ask which parts must stay in your hands.
+          - listitem [ref=f5e55]:
+            - text: 4. I build it
+            - generic [ref=f5e60]: It is set up on the tools you already use and tried on real examples before it touches a customer.
+          - listitem [ref=f5e61]:
+            - text: 5. The first fortnight is free
+            - generic [ref=f5e66]: It runs for two weeks at no charge. You see what it does and tell me what to change.
+          - listitem [ref=f5e67]:
+            - text: 6. A monthly fee, agreed first
+            - generic [ref=f5e72]: You know the monthly fee before I start building, so nothing changes when the free fortnight ends.
+      - generic [ref=f5e73]:
+        - heading "What you do" [level=2] [ref=f5e74]
+        - paragraph [ref=f5e75]: Answer the first text. Describe the job in one short chat. Give me access to the tools involved, or an exported report if you would rather not share a login. Read the first messages that go out and tell me what to change. That is all.
+      - generic [ref=f5e76]:
+        - heading "What stays manual" [level=2] [ref=f5e77]
+        - paragraph [ref=f5e78]: Decisions, and any conversation that needs judgement, stay with you. The automation sends the reminder. You ring the client who has still not paid. I flag the cases that need a person.
+      - generic [ref=f5e79]:
+        - heading "Two firms to start" [level=2] [ref=f5e80]
+        - paragraph [ref=f5e81]: I am taking two firms first. If you want to be one of them, text me.
+      - generic [ref=f5e82]:
+        - heading "Next" [level=2] [ref=f5e83]
+        - list [ref=f5e84]:
+          - listitem [ref=f5e85]:
+            - link "Contact Rob" [ref=f5e86] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=f5e87]:
+            - link "About Rob" [ref=f5e88] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=f5e89]:
+            - link "Guides to automating office jobs" [ref=f5e90] [cursor=pointer]:
+              - /url: /guides/
+      - generic [ref=f5e91]:
+        - heading "Questions people ask" [level=2] [ref=f5e92]
+        - generic [ref=f5e93]:
+          - heading "What does it cost?" [level=3] [ref=f5e94]
+          - paragraph [ref=f5e95]: The first fortnight is free. After that there is a monthly fee, agreed with you before I start work, so you know it before the free fortnight begins.
+        - generic [ref=f5e96]:
+          - heading "Do I have to give you my passwords?" [level=3] [ref=f5e97]
+          - paragraph [ref=f5e98]: No. Where a tool allows it, I connect through an account or access you set up for me and can remove at any time. Where it does not, the job can often run from an exported report instead.
+        - generic [ref=f5e99]:
+          - heading "What if it is not right?" [level=3] [ref=f5e100]
+          - paragraph [ref=f5e101]: Tell me during the fortnight and I change it. If it is still not right, you stop, and the fortnight has cost you nothing.
+      - generic [ref=f5e102]:
+        - heading "First fortnight free." [level=2] [ref=f5e103]
+        - paragraph [ref=f5e104]: I'm starting with two firms. The first two weeks cost you nothing. After that there's a monthly fee, agreed with you before any work starts. In return I ask for a testimonial and a case study, if I've earned one.
+        - list [ref=f5e105]:
+          - listitem [ref=f5e106]:
+            - generic [ref=f5e107]: What do I have to do?
+            - text: Text me the job and answer a few questions. I build it and you check it.
+          - listitem [ref=f5e108]:
+            - generic [ref=f5e109]: What if it breaks?
+            - text: Text me and I fix it. Nothing goes to your customers until you've seen it.
+          - listitem [ref=f5e110]:
+            - generic [ref=f5e111]: What does it cost?
+            - text: A monthly fee agreed before work starts. The first fortnight is free.
+        - link "Text Rob" [ref=f5e113] [cursor=pointer]:
+          - /url: sms:0450316345
+      - generic [ref=f5e116]:
+        - heading "Three steps" [level=2] [ref=f5e117]
+        - list [ref=f5e118]:
+          - listitem [ref=f5e119]:
+            - generic [ref=f5e120]:
+              - heading "A phone chat" [level=3] [ref=f5e121]
+              - paragraph [ref=f5e124]: You tell me which office job drags the most.
+          - listitem [ref=f5e125]:
+            - generic [ref=f5e126]:
+              - heading "I come to you" [level=3] [ref=f5e127]
+              - paragraph [ref=f5e131]: If it helps, I visit and talk to your staff. If the job isn't worth fixing, I'll tell you.
+          - listitem [ref=f5e132]:
+            - generic [ref=f5e133]:
+              - heading "A bit at a time" [level=3] [ref=f5e134]
+              - paragraph [ref=f5e139]: Changes go in one at a time, so your team learns one before the next. I run training when they need it.
+      - generic [ref=f5e142]:
+        - heading "Rob Atkinson, 21, Brisbane" [level=2] [ref=f5e143]
+        - paragraph [ref=f5e144]:
+          - text: I've built automations for other businesses, but not yet in your trade.
+          - link "Watch a short video of me on Loom" [ref=f5e145] [cursor=pointer]:
+            - /url: https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4
+          - text: .
+      - generic [ref=f5e146]:
+        - heading "Got a job in the office everyone avoids?" [level=2] [ref=f5e147]
+        - link "Text Rob on 0450 316 345" [ref=f5e149] [cursor=pointer]:
+          - /url: sms:0450316345
+        - paragraph [ref=f5e152]:
+          - link "Or call 0450 316 345" [ref=f5e153] [cursor=pointer]:
+            - /url: tel:0450316345
+          - text: ", or email"
+          - link "rob@automateyouroffice.com.au" [ref=f5e154] [cursor=pointer]:
+            - /url: mailto:rob@automateyouroffice.com.au
+    - contentinfo [ref=f5e155]:
+      - paragraph [ref=f5e156]: Rob Atkinson, Brisbane. ABN 98 492 469 875
+      - paragraph [ref=f5e157]: automateyouroffice.com.au
+      - paragraph [ref=f5e158]:
+        - link "Guides" [ref=f5e159] [cursor=pointer]:
+          - /url: /guides/
+        - text: "|"
+        - link "Software" [ref=f5e160] [cursor=pointer]:
+          - /url: /software/
+        - text: "|"
+        - link "Tools" [ref=f5e161] [cursor=pointer]:
+          - /url: /tools/
+        - text: "|"
+        - link "Problems" [ref=f5e162] [cursor=pointer]:
+          - /url: /problems/
+        - text: "|"
+        - link "Research" [ref=f5e163] [cursor=pointer]:
+          - /url: /research/brisbane-customer-complaints/
+      - paragraph [ref=f5e164]:
+        - link "About" [ref=f5e165] [cursor=pointer]:
+          - /url: /about/
+        - text: "|"
+        - link "How it works" [ref=f5e166] [cursor=pointer]:
+          - /url: /how-it-works/
+        - text: "|"
+        - link "Contact" [ref=f5e167] [cursor=pointer]:
+          - /url: /contact/
+        - text: "|"
+        - link "Privacy" [ref=f5e168] [cursor=pointer]:
+          - /url: /privacy/
+  - generic [ref=f5e169]:
+    - link "Text Rob" [ref=f5e170] [cursor=pointer]:
+      - /url: sms:0450316345
+    - link "Call" [ref=f5e173] [cursor=pointer]:
+      - /url: tel:0450316345

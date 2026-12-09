@@ -1,0 +1,531 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]: Rob Atkinson
+      - navigation "Main" [ref=e6]:
+        - link "About" [ref=e7] [cursor=pointer]:
+          - /url: /about/
+        - link "How it works" [ref=e8] [cursor=pointer]:
+          - /url: /how-it-works/
+      - link "0450 316 345" [ref=e9] [cursor=pointer]:
+        - /url: tel:0450316345
+    - main [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e14]: "Job:"
+          - generic [ref=e16]:
+            - figure [ref=e17]:
+              - img "Rob Atkinson smiling, in a black polo shirt" [ref=e19]
+              - link "Watch my short video" [ref=e20] [cursor=pointer]:
+                - /url: https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4
+            - heading [level=1] [ref=e24]:
+              - text: Tell me the office job you
+              - mark [ref=e25]: hate most
+              - text: . I'll fix it.
+            - paragraph [ref=e26]: For Brisbane owners of small firms. Name the office job you dread most and I'll set it up to run itself. Text me and the first fortnight is free.
+            - link "Text Rob on 0450 316 345" [ref=e28] [cursor=pointer]:
+              - /url: sms:0450316345
+        - paragraph [ref=e31]:
+          - link "Prefer to talk? Call 0450 316 345" [ref=e32] [cursor=pointer]:
+            - /url: tel:0450316345
+          - text: or
+          - link "email me" [ref=e33] [cursor=pointer]:
+            - /url: mailto:rob@automateyouroffice.com.au
+      - generic [ref=e34]:
+        - heading "Jobs I take off your desk" [level=2] [ref=e35]
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - text: Chasing unpaid invoices
+            - generic [ref=e42]: Reminders go out on their own, and you only hear about the ones that need a person.
+          - listitem [ref=e43]:
+            - text: Confirming bookings
+            - generic [ref=e48]: Customers get a confirmation and a reminder without anyone picking up the phone.
+          - listitem [ref=e49]:
+            - text: Typing the same details into two systems
+            - generic [ref=e56]: You enter it once and it lands in both.
+        - paragraph [ref=e57]: Which one costs you the most? Text me and I'll tell you if it's worth fixing.
+        - link "Text Rob" [ref=e59] [cursor=pointer]:
+          - /url: sms:0450316345
+      - generic [ref=e62]:
+        - heading "What I can build" [level=2] [ref=e63]
+        - list [ref=e64]:
+          - listitem [ref=e65]:
+            - text: Invoice reminders
+            - generic [ref=e70]: Overdue payments get chased politely until they're paid.
+          - listitem [ref=e71]:
+            - text: Quote follow-ups
+            - generic [ref=e76]: Every quote gets a nudge so none go quiet.
+          - listitem [ref=e77]:
+            - text: Booking reminders
+            - generic [ref=e82]: Confirmations and reminders go out on their own.
+          - listitem [ref=e83]:
+            - text: Data moved for you
+            - generic [ref=e90]: Details travel between systems so nobody retypes them.
+          - listitem [ref=e91]:
+            - text: Self-building reports
+            - generic [ref=e95]: Weekly numbers and dashboards that update themselves.
+          - listitem [ref=e96]:
+            - text: Shared inbox sorting
+            - generic [ref=e101]: Emails sorted, with replies drafted for you to check.
+          - listitem [ref=e102]:
+            - text: Fast enquiry replies
+            - generic [ref=e107]: New enquiries get a response while they're still warm.
+          - listitem [ref=e108]:
+            - text: Documents and forms
+            - generic [ref=e113]: Details you already typed once fill the forms for you.
+          - listitem [ref=e114]:
+            - text: Staff onboarding
+            - generic [ref=e119]: New starter paperwork sent, collected and filed.
+          - listitem [ref=e120]:
+            - text: Customer notifications
+            - generic [ref=e125]: Job and appointment updates sent to customers for you.
+          - listitem [ref=e126]:
+            - text: Missing paperwork chased
+            - generic [ref=e131]: Anything outstanding gets asked for again.
+          - listitem [ref=e132]:
+            - text: Customer questions answered
+            - generic [ref=e137]: The common questions get an answer straight away. The odd ones come to you.
+      - generic [ref=e138]:
+        - heading "Works with what you already use" [level=2] [ref=e139]
+        - generic [ref=e140]:
+          - heading "Accounts" [level=3] [ref=e141]
+          - list [ref=e142]:
+            - listitem [ref=e143]: Xero
+            - listitem [ref=e144]: MYOB
+            - listitem [ref=e145]: QuickBooks
+        - generic [ref=e146]:
+          - heading "Trades & jobs" [level=3] [ref=e147]
+          - list [ref=e148]:
+            - listitem [ref=e149]: ServiceM8
+            - listitem [ref=e150]: Tradify
+            - listitem [ref=e151]: simPRO
+            - listitem [ref=e152]: Fergus
+            - listitem [ref=e153]: AroFlo
+        - generic [ref=e154]:
+          - heading "Property" [level=3] [ref=e155]
+          - list [ref=e156]:
+            - listitem [ref=e157]: PropertyMe
+            - listitem [ref=e158]: Console Cloud
+            - listitem [ref=e159]: PropertyTree
+            - listitem [ref=e160]: REST Professional
+        - generic [ref=e161]:
+          - heading "Email & calendar" [level=3] [ref=e162]
+          - list [ref=e163]:
+            - listitem [ref=e164]: Gmail
+            - listitem [ref=e165]: Google Workspace
+            - listitem [ref=e166]: Outlook
+            - listitem [ref=e167]: Microsoft 365
+        - generic [ref=e168]:
+          - heading "Files & spreadsheets" [level=3] [ref=e169]
+          - list [ref=e170]:
+            - listitem [ref=e171]: Google Sheets
+            - listitem [ref=e172]: Excel
+            - listitem [ref=e173]: Dropbox
+            - listitem [ref=e174]: OneDrive
+            - listitem [ref=e175]: SharePoint
+        - generic [ref=e176]:
+          - heading "Payments & bookings" [level=3] [ref=e177]
+          - list [ref=e178]:
+            - listitem [ref=e179]: Square
+            - listitem [ref=e180]: Stripe
+            - listitem [ref=e181]: Calendly
+        - generic [ref=e182]:
+          - heading "CRM, marketing & chat" [level=3] [ref=e183]
+          - list [ref=e184]:
+            - listitem [ref=e185]: HubSpot
+            - listitem [ref=e186]: Mailchimp
+            - listitem [ref=e187]: Slack
+            - listitem [ref=e188]: Teams
+        - paragraph [ref=e189]: Not on the list? Text me and I'll tell you straight whether it connects.
+        - paragraph [ref=e190]: Names are the makers' trademarks. I'm not affiliated with them.
+      - generic [ref=e191]:
+        - heading "Who I work with" [level=2] [ref=e192]
+        - list [ref=e193]:
+          - listitem [ref=e194]:
+            - link "Property managers" [ref=e195] [cursor=pointer]:
+              - /url: /property-managers/
+          - listitem [ref=e196]:
+            - link "Dentists" [ref=e197] [cursor=pointer]:
+              - /url: /dentists/
+          - listitem [ref=e198]:
+            - link "Accountants" [ref=e199] [cursor=pointer]:
+              - /url: /accountants/
+          - listitem [ref=e200]:
+            - link "Physiotherapists" [ref=e201] [cursor=pointer]:
+              - /url: /physiotherapists/
+          - listitem [ref=e202]:
+            - link "Real estate agencies" [ref=e203] [cursor=pointer]:
+              - /url: /real-estate-agencies/
+          - listitem [ref=e204]:
+            - link "Bookkeepers" [ref=e205] [cursor=pointer]:
+              - /url: /bookkeepers/
+          - listitem [ref=e206]:
+            - link "Coaches" [ref=e207] [cursor=pointer]:
+              - /url: /coaches/
+          - listitem [ref=e208]:
+            - link "Law firms" [ref=e209] [cursor=pointer]:
+              - /url: /law-firms/
+          - listitem [ref=e210]:
+            - link "Independent shops" [ref=e211] [cursor=pointer]:
+              - /url: /independent-shops/
+          - listitem [ref=e212]:
+            - link "Plumbers" [ref=e213] [cursor=pointer]:
+              - /url: /plumbers/
+          - listitem [ref=e214]:
+            - link "Farm shops" [ref=e215] [cursor=pointer]:
+              - /url: /farm-shops/
+          - listitem [ref=e216]:
+            - link "Ecommerce brands" [ref=e217] [cursor=pointer]:
+              - /url: /ecommerce-brands/
+          - listitem [ref=e218]:
+            - link "Course creators" [ref=e219] [cursor=pointer]:
+              - /url: /course-creators/
+          - listitem [ref=e220]:
+            - link "Software companies" [ref=e221] [cursor=pointer]:
+              - /url: /software-companies/
+          - listitem [ref=e222]:
+            - link "Restaurants" [ref=e223] [cursor=pointer]:
+              - /url: /restaurants/
+          - listitem [ref=e224]:
+            - link "Solar installers" [ref=e225] [cursor=pointer]:
+              - /url: /solar-installers/
+          - listitem [ref=e226]:
+            - link "Marketing agencies" [ref=e227] [cursor=pointer]:
+              - /url: /marketing-agencies/
+          - listitem [ref=e228]:
+            - link "Electricians" [ref=e229] [cursor=pointer]:
+              - /url: /electricians/
+          - listitem [ref=e230]:
+            - link "Insurance brokers" [ref=e231] [cursor=pointer]:
+              - /url: /insurance-brokers/
+          - listitem [ref=e232]:
+            - link "Recruitment agencies" [ref=e233] [cursor=pointer]:
+              - /url: /recruitment-agencies/
+          - listitem [ref=e234]:
+            - link "Medical clinics" [ref=e235] [cursor=pointer]:
+              - /url: /medical-clinics/
+          - listitem [ref=e236]:
+            - link "Financial planners" [ref=e237] [cursor=pointer]:
+              - /url: /financial-planners/
+          - listitem [ref=e238]:
+            - link "Mortgage brokers" [ref=e239] [cursor=pointer]:
+              - /url: /mortgage-brokers/
+          - listitem [ref=e240]:
+            - link "Strata managers" [ref=e241] [cursor=pointer]:
+              - /url: /strata-managers/
+          - listitem [ref=e242]:
+            - link "Chiropractors" [ref=e243] [cursor=pointer]:
+              - /url: /chiropractors/
+          - listitem [ref=e244]:
+            - link "Pest control" [ref=e245] [cursor=pointer]:
+              - /url: /pest-control/
+          - listitem [ref=e246]:
+            - link "NDIS providers" [ref=e247] [cursor=pointer]:
+              - /url: /ndis-providers/
+          - listitem [ref=e248]:
+            - link "Gyms and studios" [ref=e249] [cursor=pointer]:
+              - /url: /gyms-and-studios/
+          - listitem [ref=e250]:
+            - link "Driving schools" [ref=e251] [cursor=pointer]:
+              - /url: /driving-schools/
+          - listitem [ref=e252]:
+            - link "Podiatrists" [ref=e253] [cursor=pointer]:
+              - /url: /podiatrists/
+          - listitem [ref=e254]:
+            - link "Cleaning businesses" [ref=e255] [cursor=pointer]:
+              - /url: /cleaning-businesses/
+          - listitem [ref=e256]:
+            - link "Psychologists" [ref=e257] [cursor=pointer]:
+              - /url: /psychologists/
+          - listitem [ref=e258]:
+            - link "Hair and beauty salons" [ref=e259] [cursor=pointer]:
+              - /url: /hair-and-beauty-salons/
+          - listitem [ref=e260]:
+            - link "Tutors" [ref=e261] [cursor=pointer]:
+              - /url: /tutors/
+          - listitem [ref=e262]:
+            - link "Massage therapists" [ref=e263] [cursor=pointer]:
+              - /url: /massage-therapists/
+          - listitem [ref=e264]:
+            - link "Conveyancers" [ref=e265] [cursor=pointer]:
+              - /url: /conveyancers/
+          - listitem [ref=e266]:
+            - link "Air-con and HVAC" [ref=e267] [cursor=pointer]:
+              - /url: /air-conditioning-installers/
+          - listitem [ref=e268]:
+            - link "Mechanics and auto repairers" [ref=e269] [cursor=pointer]:
+              - /url: /mechanics/
+          - listitem [ref=e270]:
+            - link "Childcare centres" [ref=e271] [cursor=pointer]:
+              - /url: /childcare-centres/
+          - listitem [ref=e272]:
+            - link "Architects" [ref=e273] [cursor=pointer]:
+              - /url: /architects/
+          - listitem [ref=e274]:
+            - link "Tax agents and BAS agents" [ref=e275] [cursor=pointer]:
+              - /url: /tax-agents/
+          - listitem [ref=e276]:
+            - link "Builders" [ref=e277] [cursor=pointer]:
+              - /url: /builders/
+          - listitem [ref=e278]:
+            - link "Landscapers" [ref=e279] [cursor=pointer]:
+              - /url: /landscapers/
+          - listitem [ref=e280]:
+            - link "Vets" [ref=e281] [cursor=pointer]:
+              - /url: /vets/
+          - listitem [ref=e282]:
+            - link "Migration agents" [ref=e283] [cursor=pointer]:
+              - /url: /migration-agents/
+          - listitem [ref=e284]:
+            - link "Dietitians" [ref=e285] [cursor=pointer]:
+              - /url: /dietitians/
+      - generic [ref=e286]:
+        - heading "Guides" [level=2] [ref=e287]
+        - list [ref=e288]:
+          - listitem [ref=e289]:
+            - link "How to automate invoice reminders" [ref=e290] [cursor=pointer]:
+              - /url: /guides/how-to-automate-invoice-reminders/
+          - listitem [ref=e291]:
+            - link "How to automate appointment reminders" [ref=e292] [cursor=pointer]:
+              - /url: /guides/how-to-automate-appointment-reminders/
+          - listitem [ref=e293]:
+            - link "How to automate client onboarding" [ref=e294] [cursor=pointer]:
+              - /url: /guides/how-to-automate-client-onboarding/
+          - listitem [ref=e295]:
+            - link "How to automate review requests" [ref=e296] [cursor=pointer]:
+              - /url: /guides/how-to-automate-review-requests/
+          - listitem [ref=e297]:
+            - link "How to automate missed call text back" [ref=e298] [cursor=pointer]:
+              - /url: /guides/how-to-automate-missed-call-text-back/
+          - listitem [ref=e299]:
+            - link "How to automate lead follow up" [ref=e300] [cursor=pointer]:
+              - /url: /guides/how-to-automate-lead-follow-up/
+          - listitem [ref=e301]:
+            - link "How to automate booking confirmations" [ref=e302] [cursor=pointer]:
+              - /url: /guides/how-to-automate-booking-confirmations/
+          - listitem [ref=e303]:
+            - link "How to automate payment reminders" [ref=e304] [cursor=pointer]:
+              - /url: /guides/how-to-automate-payment-reminders/
+          - listitem [ref=e305]:
+            - link "How to automate email replies" [ref=e306] [cursor=pointer]:
+              - /url: /guides/how-to-automate-email-replies/
+          - listitem [ref=e307]:
+            - link "How to automate bank reconciliation" [ref=e308] [cursor=pointer]:
+              - /url: /guides/how-to-automate-bank-reconciliation/
+          - listitem [ref=e309]:
+            - link "How to automate supplier orders" [ref=e310] [cursor=pointer]:
+              - /url: /guides/how-to-automate-supplier-orders/
+          - listitem [ref=e311]:
+            - link "How to automate customer enquiries" [ref=e312] [cursor=pointer]:
+              - /url: /guides/how-to-automate-customer-enquiries/
+          - listitem [ref=e313]:
+            - link "How to automate quote follow ups" [ref=e314] [cursor=pointer]:
+              - /url: /guides/how-to-automate-quote-follow-ups/
+          - listitem [ref=e315]:
+            - link "How to automate client reporting" [ref=e316] [cursor=pointer]:
+              - /url: /guides/how-to-automate-client-reporting/
+          - listitem [ref=e317]:
+            - link "How to automate staff rostering" [ref=e318] [cursor=pointer]:
+              - /url: /guides/how-to-automate-staff-rostering/
+      - generic [ref=e319]:
+        - heading "Software I have checked" [level=2] [ref=e320]
+        - list [ref=e321]:
+          - listitem [ref=e322]:
+            - link "PropertyMe" [ref=e323] [cursor=pointer]:
+              - /url: /software/propertyme/
+          - listitem [ref=e324]:
+            - link "Cliniko" [ref=e325] [cursor=pointer]:
+              - /url: /software/cliniko/
+          - listitem [ref=e326]:
+            - link "Nookal" [ref=e327] [cursor=pointer]:
+              - /url: /software/nookal/
+          - listitem [ref=e328]:
+            - link "Splose" [ref=e329] [cursor=pointer]:
+              - /url: /software/splose/
+          - listitem [ref=e330]:
+            - link "Halaxy" [ref=e331] [cursor=pointer]:
+              - /url: /software/halaxy/
+          - listitem [ref=e332]:
+            - link "Best Practice" [ref=e333] [cursor=pointer]:
+              - /url: /software/best-practice/
+          - listitem [ref=e334]:
+            - link "Xero" [ref=e335] [cursor=pointer]:
+              - /url: /software/xero/
+          - listitem [ref=e336]:
+            - link "Xero Practice Manager" [ref=e337] [cursor=pointer]:
+              - /url: /software/xero-practice-manager/
+          - listitem [ref=e338]:
+            - link "MYOB" [ref=e339] [cursor=pointer]:
+              - /url: /software/myob/
+          - listitem [ref=e340]:
+            - link "QuickBooks" [ref=e341] [cursor=pointer]:
+              - /url: /software/quickbooks/
+          - listitem [ref=e342]:
+            - link "Karbon" [ref=e343] [cursor=pointer]:
+              - /url: /software/karbon/
+          - listitem [ref=e344]:
+            - link "Dext" [ref=e345] [cursor=pointer]:
+              - /url: /software/dext/
+          - listitem [ref=e346]:
+            - link "ServiceM8" [ref=e347] [cursor=pointer]:
+              - /url: /software/servicem8/
+          - listitem [ref=e348]:
+            - link "Fergus" [ref=e349] [cursor=pointer]:
+              - /url: /software/fergus/
+          - listitem [ref=e350]:
+            - link "AroFlo" [ref=e351] [cursor=pointer]:
+              - /url: /software/aroflo/
+          - listitem [ref=e352]:
+            - link "Jobber" [ref=e353] [cursor=pointer]:
+              - /url: /software/jobber/
+          - listitem [ref=e354]:
+            - link "LEAP" [ref=e355] [cursor=pointer]:
+              - /url: /software/leap/
+          - listitem [ref=e356]:
+            - link "Actionstep" [ref=e357] [cursor=pointer]:
+              - /url: /software/actionstep/
+          - listitem [ref=e358]:
+            - link "Smokeball" [ref=e359] [cursor=pointer]:
+              - /url: /software/smokeball/
+          - listitem [ref=e360]:
+            - link "VaultRE" [ref=e361] [cursor=pointer]:
+              - /url: /software/vaultre/
+          - listitem [ref=e362]:
+            - link "Rex" [ref=e363] [cursor=pointer]:
+              - /url: /software/rex/
+          - listitem [ref=e364]:
+            - link "Bullhorn" [ref=e365] [cursor=pointer]:
+              - /url: /software/bullhorn/
+          - listitem [ref=e366]:
+            - link "Calendly" [ref=e367] [cursor=pointer]:
+              - /url: /software/calendly/
+          - listitem [ref=e368]:
+            - link "Shopify" [ref=e369] [cursor=pointer]:
+              - /url: /software/shopify/
+          - listitem [ref=e370]:
+            - link "Square" [ref=e371] [cursor=pointer]:
+              - /url: /software/square/
+          - listitem [ref=e372]:
+            - link "HubSpot" [ref=e373] [cursor=pointer]:
+              - /url: /software/hubspot/
+          - listitem [ref=e374]:
+            - link "Stripe" [ref=e375] [cursor=pointer]:
+              - /url: /software/stripe/
+          - listitem [ref=e376]:
+            - link "Mailchimp" [ref=e377] [cursor=pointer]:
+              - /url: /software/mailchimp/
+          - listitem [ref=e378]:
+            - link "Gmail" [ref=e379] [cursor=pointer]:
+              - /url: /software/gmail/
+          - listitem [ref=e380]:
+            - link "Outlook" [ref=e381] [cursor=pointer]:
+              - /url: /software/outlook/
+          - listitem [ref=e382]:
+            - link "Google Sheets" [ref=e383] [cursor=pointer]:
+              - /url: /software/google-sheets/
+          - listitem [ref=e384]:
+            - link "PropertyTree" [ref=e385] [cursor=pointer]:
+              - /url: /software/propertytree/
+          - listitem [ref=e386]:
+            - link "Core Practice" [ref=e387] [cursor=pointer]:
+              - /url: /software/core-practice/
+          - listitem [ref=e388]:
+            - link "Power Diary" [ref=e389] [cursor=pointer]:
+              - /url: /software/power-diary/
+          - listitem [ref=e390]:
+            - link "Mindbody" [ref=e391] [cursor=pointer]:
+              - /url: /software/mindbody/
+          - listitem [ref=e392]:
+            - link "Fresha" [ref=e393] [cursor=pointer]:
+              - /url: /software/fresha/
+      - generic [ref=e394]:
+        - heading "Questions, tools and research" [level=2] [ref=e395]
+        - list [ref=e396]:
+          - listitem [ref=e397]:
+            - link "Questions owners ask about office admin" [ref=e398] [cursor=pointer]:
+              - /url: /problems/
+          - listitem [ref=e399]:
+            - link "Free tools" [ref=e400] [cursor=pointer]:
+              - /url: /tools/
+          - listitem [ref=e401]:
+            - link "What Brisbane customers complain about" [ref=e402] [cursor=pointer]:
+              - /url: /research/brisbane-customer-complaints/
+      - generic [ref=e403]:
+        - heading "First fortnight free." [level=2] [ref=e404]
+        - paragraph [ref=e405]: I'm starting with two firms. The first two weeks cost you nothing. After that there's a monthly fee, agreed with you before any work starts. In return I ask for a testimonial and a case study, if I've earned one.
+        - list [ref=e406]:
+          - listitem [ref=e407]:
+            - generic [ref=e408]: What do I have to do?
+            - text: Text me the job and answer a few questions. I build it and you check it.
+          - listitem [ref=e409]:
+            - generic [ref=e410]: What if it breaks?
+            - text: Text me and I fix it. Nothing goes to your customers until you've seen it.
+          - listitem [ref=e411]:
+            - generic [ref=e412]: What does it cost?
+            - text: A monthly fee agreed before work starts. The first fortnight is free.
+        - link "Text Rob" [ref=e414] [cursor=pointer]:
+          - /url: sms:0450316345
+      - generic [ref=e417]:
+        - heading "Three steps" [level=2] [ref=e418]
+        - list [ref=e419]:
+          - listitem [ref=e420]:
+            - generic [ref=e421]:
+              - heading "A phone chat" [level=3] [ref=e422]
+              - paragraph [ref=e425]: You tell me which office job drags the most.
+          - listitem [ref=e426]:
+            - generic [ref=e427]:
+              - heading "I come to you" [level=3] [ref=e428]
+              - paragraph [ref=e432]: If it helps, I visit and talk to your staff. If the job isn't worth fixing, I'll tell you.
+          - listitem [ref=e433]:
+            - generic [ref=e434]:
+              - heading "A bit at a time" [level=3] [ref=e435]
+              - paragraph [ref=e440]: Changes go in one at a time, so your team learns one before the next. I run training when they need it.
+      - generic [ref=e443]:
+        - heading "Rob Atkinson, 21, Brisbane" [level=2] [ref=e444]
+        - paragraph [ref=e445]:
+          - text: I've built automations for other businesses, but not yet in your trade.
+          - link "Watch a short video of me on Loom" [ref=e446] [cursor=pointer]:
+            - /url: https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4
+          - text: .
+      - generic [ref=e447]:
+        - heading "Got a job in the office everyone avoids?" [level=2] [ref=e448]
+        - link "Text Rob on 0450 316 345" [ref=e450] [cursor=pointer]:
+          - /url: sms:0450316345
+        - paragraph [ref=e453]:
+          - link "Or call 0450 316 345" [ref=e454] [cursor=pointer]:
+            - /url: tel:0450316345
+          - text: ", or email"
+          - link "rob@automateyouroffice.com.au" [ref=e455] [cursor=pointer]:
+            - /url: mailto:rob@automateyouroffice.com.au
+    - contentinfo [ref=e456]:
+      - paragraph [ref=e457]: Rob Atkinson, Brisbane. ABN 98 492 469 875
+      - paragraph [ref=e458]: automateyouroffice.com.au
+      - paragraph [ref=e459]:
+        - link "Guides" [ref=e460] [cursor=pointer]:
+          - /url: /guides/
+        - text: "|"
+        - link "Software" [ref=e461] [cursor=pointer]:
+          - /url: /software/
+        - text: "|"
+        - link "Tools" [ref=e462] [cursor=pointer]:
+          - /url: /tools/
+        - text: "|"
+        - link "Problems" [ref=e463] [cursor=pointer]:
+          - /url: /problems/
+        - text: "|"
+        - link "Research" [ref=e464] [cursor=pointer]:
+          - /url: /research/brisbane-customer-complaints/
+      - paragraph [ref=e465]:
+        - link "About" [ref=e466] [cursor=pointer]:
+          - /url: /about/
+        - text: "|"
+        - link "How it works" [ref=e467] [cursor=pointer]:
+          - /url: /how-it-works/
+        - text: "|"
+        - link "Contact" [ref=e468] [cursor=pointer]:
+          - /url: /contact/
+        - text: "|"
+        - link "Privacy" [ref=e469] [cursor=pointer]:
+          - /url: /privacy/
