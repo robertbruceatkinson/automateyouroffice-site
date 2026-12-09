@@ -163,6 +163,7 @@ def page(t):
 
  <section class="hero" id="top">
   <div class="card"><div class="job" aria-hidden="true"><span>Job:</span><i></i></div><div class="in">
+  <figure class="me"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson smiling, in a black polo shirt" fetchpriority="high" decoding="async"><a class="vid" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch my short video</a></figure>
   <h1>{mark2(e(t['h1']))}</h1>
   <p class="lede">{e(t['lede'])}</p>
   <div class="btns">
