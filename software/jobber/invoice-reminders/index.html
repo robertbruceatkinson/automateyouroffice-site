@@ -144,13 +144,13 @@ main>section.offer{background:var(--dark);box-shadow:none;clip-path:none}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&display=swap">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a paid Jobber plan?", "acceptedAnswer": {"@type": "Answer", "text": "The built-in follow-ups need Connect, Grow or Plus."}}, {"@type": "Question", "name": "Can I use Zapier instead?", "acceptedAnswer": {"@type": "Answer", "text": "Jobber has a Zapier connector with invoice-updated triggers. Simple jobs can use that."}}, {"@type": "Question", "name": "Will it double up with Jobber's reminders?", "acceptedAnswer": {"@type": "Answer", "text": "No. Mine starts after theirs."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Jobber", "item": "https://automateyouroffice.com.au/software/jobber/"}, {"@type": "ListItem", "position": 3, "name": "Cleaning businesses"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Jobber", "item": "https://automateyouroffice.com.au/software/jobber/"}, {"@type": "ListItem", "position": 3, "name": "Invoice reminders"}]}</script>
 </head>
 <body class="tp">
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
  <header class="top"><span>Rob Atkinson</span><a href="tel:0450316345">0450 316 345</a></header>
- <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/software/jobber/">Jobber</a> / <span aria-current="page">Cleaning businesses</span></nav>
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/software/jobber/">Jobber</a> / <span aria-current="page">Invoice reminders</span></nav>
  <main id="main">
 
  <section class="hero" id="top">
@@ -166,7 +166,7 @@ main>section.offer{background:var(--dark);box-shadow:none;clip-path:none}
 
  <section>
   <h2>How I connect to Jobber</h2>
-  <p>Jobber has a GraphQL API with a single endpoint and webhooks set per app in its Developer Center. An invoice update event fires twice when a payment is added, so I de-duplicate. Payloads are thin and carry the topic, account and object ID.</p>
+  <p>Jobber lets approved tools read your jobs and invoices, and tells them when something changes. When a payment is added to an invoice the alert arrives twice, so I ignore the repeat. Each alert is brief and only names the account and the item that changed, so I look up the details.</p>
  </section>
 
  <section>

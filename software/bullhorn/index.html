@@ -157,7 +157,7 @@ main>section.offer{background:var(--dark);box-shadow:none;clip-path:none}
   <div class="card"><div class="job" aria-hidden="true"><span>Job:</span><i></i></div><div class="in">
   <figure class="me"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson smiling, in a black polo shirt" fetchpriority="high" decoding="async"><a class="vid" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch my short video</a></figure>
   <h1>Bullhorn automation: what is actually possible</h1>
-  <p class="lede">Bullhorn&#x27;s REST API uses OAuth 2.0 to get an access token, then a login call to receive a session key and data centre address.</p>
+  <p class="lede">Bullhorn&#x27;s connection starts with an approval screen, then a login step that gives the tool a session and the address of Bullhorn&#x27;s data centre for that account.</p>
   <div class="btns">
    <a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
   </div></div></div>
@@ -166,7 +166,7 @@ main>section.offer{background:var(--dark);box-shadow:none;clip-path:none}
 
  <section>
   <h2>What Bullhorn lets an outside tool do</h2>
-  <p>Bullhorn&#x27;s REST API uses OAuth 2.0 to get an access token, then a login call to receive a session key and data centre address. Events are pulled: you create a subscription listing entities and event types, such as inserted, updated and deleted, then fetch events. Access follows the user&#x27;s entitlements.</p>
+  <p>Bullhorn&#x27;s connection starts with an approval screen, then a login step that gives the tool a session and the address of Bullhorn&#x27;s data centre for that account. A tool is not told about changes. It lists the records and kinds of change it cares about, such as added, updated or deleted, then collects them. What it can see follows the user&#x27;s permissions.</p>
  </section>
 
  <section>

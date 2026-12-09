@@ -144,13 +144,13 @@ main>section.offer{background:var(--dark);box-shadow:none;clip-path:none}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&display=swap">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Stripe's retry enough?", "acceptedAnswer": {"@type": "Answer", "text": "For many, yes. The gap is the personal note and the list."}}, {"@type": "Question", "name": "What do I need to give you?", "acceptedAnswer": {"@type": "Answer", "text": "A restricted key or an approved connection in Stripe, with read access to invoices and customers."}}, {"@type": "Question", "name": "Can I keep Stripe's own email?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mine is an extra message from you."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Stripe", "item": "https://automateyouroffice.com.au/software/stripe/"}, {"@type": "ListItem", "position": 3, "name": "Coaches"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Stripe", "item": "https://automateyouroffice.com.au/software/stripe/"}, {"@type": "ListItem", "position": 3, "name": "Failed payment reminders"}]}</script>
 </head>
 <body class="tp">
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
  <header class="top"><span>Rob Atkinson</span><a href="tel:0450316345">0450 316 345</a></header>
- <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/software/stripe/">Stripe</a> / <span aria-current="page">Coaches</span></nav>
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/software/stripe/">Stripe</a> / <span aria-current="page">Failed payment reminders</span></nav>
  <main id="main">
 
  <section class="hero" id="top">
@@ -166,7 +166,7 @@ main>section.offer{background:var(--dark);box-shadow:none;clip-path:none}
 
  <section>
   <h2>How I connect to Stripe</h2>
-  <p>Stripe&#x27;s invoice payment failed webhook fires on subscription failures and each retry, with an attempt count. Smart Retries is on by default for new accounts and can retry up to 8 times in two weeks, and a dashboard setting emails the customer after each failed card payment with a link to update the card. The customer portal lets customers update their payment method and download invoices. Each Stripe event is signed, so I verify before acting. Hard declines are not retried until a new method is added.</p>
+  <p>Stripe tells an outside tool each time a subscription payment fails, and again on every retry, with a count of attempts. Smart Retries is on by default for new accounts and can retry up to 8 times in two weeks, and a dashboard setting emails the customer after each failed card payment with a link to update the card. A customer page lets them change their card and download invoices. Every alert from Stripe is signed, so I check it is genuine before acting, and hard declines are not retried until a new card is added.</p>
  </section>
 
  <section>
