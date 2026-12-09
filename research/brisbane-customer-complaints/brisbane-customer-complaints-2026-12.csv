@@ -1,0 +1,132 @@
+group,measure,base,base_n,matching_n,percent
+All businesses,Slow or no reply,1-3 star reviews with text,1184,98,8.3
+All businesses,Phone calls not answered,1-3 star reviews with text,1184,17,1.4
+All businesses,Billing or invoice dispute,1-3 star reviews with text,1184,69,5.8
+All businesses,Booking or appointment mix-up,1-3 star reviews with text,1184,20,1.7
+All businesses,Quote or estimate mentioned,1-3 star reviews with text,1184,89,7.5
+All businesses,Quote or estimate never arrived,1-3 star reviews with text,1184,3,0.3
+All businesses,Had to chase repeatedly,1-3 star reviews with text,1184,32,2.7
+All businesses,Late or missing invoice,1-3 star reviews with text,1184,4,0.3
+All businesses,Any admin complaint,1-3 star reviews with text,1184,207,17.5
+Coaches,Slow or no reply,1-3 star reviews with text,4,0,0.0
+Coaches,Phone calls not answered,1-3 star reviews with text,4,0,0.0
+Coaches,Billing or invoice dispute,1-3 star reviews with text,4,0,0.0
+Coaches,Booking or appointment mix-up,1-3 star reviews with text,4,0,0.0
+Coaches,Quote or estimate mentioned,1-3 star reviews with text,4,0,0.0
+Coaches,Quote or estimate never arrived,1-3 star reviews with text,4,0,0.0
+Coaches,Had to chase repeatedly,1-3 star reviews with text,4,0,0.0
+Coaches,Late or missing invoice,1-3 star reviews with text,4,0,0.0
+Coaches,Any admin complaint,1-3 star reviews with text,4,0,0.0
+Electricians,Slow or no reply,1-3 star reviews with text,76,5,6.6
+Electricians,Phone calls not answered,1-3 star reviews with text,76,0,0.0
+Electricians,Billing or invoice dispute,1-3 star reviews with text,76,9,11.8
+Electricians,Booking or appointment mix-up,1-3 star reviews with text,76,1,1.3
+Electricians,Quote or estimate mentioned,1-3 star reviews with text,76,31,40.8
+Electricians,Quote or estimate never arrived,1-3 star reviews with text,76,0,0.0
+Electricians,Had to chase repeatedly,1-3 star reviews with text,76,5,6.6
+Electricians,Late or missing invoice,1-3 star reviews with text,76,0,0.0
+Electricians,Any admin complaint,1-3 star reviews with text,76,18,23.7
+Farm shops,Slow or no reply,1-3 star reviews with text,187,6,3.2
+Farm shops,Phone calls not answered,1-3 star reviews with text,187,0,0.0
+Farm shops,Billing or invoice dispute,1-3 star reviews with text,187,4,2.1
+Farm shops,Booking or appointment mix-up,1-3 star reviews with text,187,0,0.0
+Farm shops,Quote or estimate mentioned,1-3 star reviews with text,187,3,1.6
+Farm shops,Quote or estimate never arrived,1-3 star reviews with text,187,0,0.0
+Farm shops,Had to chase repeatedly,1-3 star reviews with text,187,7,3.7
+Farm shops,Late or missing invoice,1-3 star reviews with text,187,0,0.0
+Farm shops,Any admin complaint,1-3 star reviews with text,187,16,8.6
+Independent shops,Slow or no reply,1-3 star reviews with text,21,1,4.8
+Independent shops,Phone calls not answered,1-3 star reviews with text,21,0,0.0
+Independent shops,Billing or invoice dispute,1-3 star reviews with text,21,0,0.0
+Independent shops,Booking or appointment mix-up,1-3 star reviews with text,21,0,0.0
+Independent shops,Quote or estimate mentioned,1-3 star reviews with text,21,0,0.0
+Independent shops,Quote or estimate never arrived,1-3 star reviews with text,21,0,0.0
+Independent shops,Had to chase repeatedly,1-3 star reviews with text,21,0,0.0
+Independent shops,Late or missing invoice,1-3 star reviews with text,21,0,0.0
+Independent shops,Any admin complaint,1-3 star reviews with text,21,1,4.8
+Insurance brokers,Slow or no reply,1-3 star reviews with text,9,1,11.1
+Insurance brokers,Phone calls not answered,1-3 star reviews with text,9,1,11.1
+Insurance brokers,Billing or invoice dispute,1-3 star reviews with text,9,0,0.0
+Insurance brokers,Booking or appointment mix-up,1-3 star reviews with text,9,0,0.0
+Insurance brokers,Quote or estimate mentioned,1-3 star reviews with text,9,0,0.0
+Insurance brokers,Quote or estimate never arrived,1-3 star reviews with text,9,0,0.0
+Insurance brokers,Had to chase repeatedly,1-3 star reviews with text,9,0,0.0
+Insurance brokers,Late or missing invoice,1-3 star reviews with text,9,0,0.0
+Insurance brokers,Any admin complaint,1-3 star reviews with text,9,2,22.2
+Law firms,Slow or no reply,1-3 star reviews with text,58,3,5.2
+Law firms,Phone calls not answered,1-3 star reviews with text,58,0,0.0
+Law firms,Billing or invoice dispute,1-3 star reviews with text,58,7,12.1
+Law firms,Booking or appointment mix-up,1-3 star reviews with text,58,0,0.0
+Law firms,Quote or estimate mentioned,1-3 star reviews with text,58,1,1.7
+Law firms,Quote or estimate never arrived,1-3 star reviews with text,58,0,0.0
+Law firms,Had to chase repeatedly,1-3 star reviews with text,58,0,0.0
+Law firms,Late or missing invoice,1-3 star reviews with text,58,2,3.4
+Law firms,Any admin complaint,1-3 star reviews with text,58,10,17.2
+Marketing agencies,Slow or no reply,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Phone calls not answered,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Billing or invoice dispute,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Booking or appointment mix-up,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Quote or estimate mentioned,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Quote or estimate never arrived,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Had to chase repeatedly,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Late or missing invoice,1-3 star reviews with text,2,0,0.0
+Marketing agencies,Any admin complaint,1-3 star reviews with text,2,0,0.0
+Plumbers,Slow or no reply,1-3 star reviews with text,104,11,10.6
+Plumbers,Phone calls not answered,1-3 star reviews with text,104,4,3.8
+Plumbers,Billing or invoice dispute,1-3 star reviews with text,104,19,18.3
+Plumbers,Booking or appointment mix-up,1-3 star reviews with text,104,3,2.9
+Plumbers,Quote or estimate mentioned,1-3 star reviews with text,104,39,37.5
+Plumbers,Quote or estimate never arrived,1-3 star reviews with text,104,2,1.9
+Plumbers,Had to chase repeatedly,1-3 star reviews with text,104,2,1.9
+Plumbers,Late or missing invoice,1-3 star reviews with text,104,0,0.0
+Plumbers,Any admin complaint,1-3 star reviews with text,104,32,30.8
+Recruitment agencies,Slow or no reply,1-3 star reviews with text,137,25,18.2
+Recruitment agencies,Phone calls not answered,1-3 star reviews with text,137,4,2.9
+Recruitment agencies,Billing or invoice dispute,1-3 star reviews with text,137,0,0.0
+Recruitment agencies,Booking or appointment mix-up,1-3 star reviews with text,137,1,0.7
+Recruitment agencies,Quote or estimate mentioned,1-3 star reviews with text,137,0,0.0
+Recruitment agencies,Quote or estimate never arrived,1-3 star reviews with text,137,0,0.0
+Recruitment agencies,Had to chase repeatedly,1-3 star reviews with text,137,4,2.9
+Recruitment agencies,Late or missing invoice,1-3 star reviews with text,137,0,0.0
+Recruitment agencies,Any admin complaint,1-3 star reviews with text,137,31,22.6
+Restaurants,Slow or no reply,1-3 star reviews with text,269,8,3.0
+Restaurants,Phone calls not answered,1-3 star reviews with text,269,2,0.7
+Restaurants,Billing or invoice dispute,1-3 star reviews with text,269,9,3.3
+Restaurants,Booking or appointment mix-up,1-3 star reviews with text,269,5,1.9
+Restaurants,Quote or estimate mentioned,1-3 star reviews with text,269,0,0.0
+Restaurants,Quote or estimate never arrived,1-3 star reviews with text,269,0,0.0
+Restaurants,Had to chase repeatedly,1-3 star reviews with text,269,2,0.7
+Restaurants,Late or missing invoice,1-3 star reviews with text,269,0,0.0
+Restaurants,Any admin complaint,1-3 star reviews with text,269,24,8.9
+Software companies,Slow or no reply,1-3 star reviews with text,7,0,0.0
+Software companies,Phone calls not answered,1-3 star reviews with text,7,0,0.0
+Software companies,Billing or invoice dispute,1-3 star reviews with text,7,1,14.3
+Software companies,Booking or appointment mix-up,1-3 star reviews with text,7,0,0.0
+Software companies,Quote or estimate mentioned,1-3 star reviews with text,7,1,14.3
+Software companies,Quote or estimate never arrived,1-3 star reviews with text,7,1,14.3
+Software companies,Had to chase repeatedly,1-3 star reviews with text,7,0,0.0
+Software companies,Late or missing invoice,1-3 star reviews with text,7,0,0.0
+Software companies,Any admin complaint,1-3 star reviews with text,7,2,28.6
+Solar installers,Slow or no reply,1-3 star reviews with text,38,6,15.8
+Solar installers,Phone calls not answered,1-3 star reviews with text,38,1,2.6
+Solar installers,Billing or invoice dispute,1-3 star reviews with text,38,1,2.6
+Solar installers,Booking or appointment mix-up,1-3 star reviews with text,38,0,0.0
+Solar installers,Quote or estimate mentioned,1-3 star reviews with text,38,3,7.9
+Solar installers,Quote or estimate never arrived,1-3 star reviews with text,38,0,0.0
+Solar installers,Had to chase repeatedly,1-3 star reviews with text,38,3,7.9
+Solar installers,Late or missing invoice,1-3 star reviews with text,38,0,0.0
+Solar installers,Any admin complaint,1-3 star reviews with text,38,9,23.7
+"Property managers, accountants, dentists, physios, agents (mixed set)",Slow or no reply,1-3 star reviews with text,272,32,11.8
+"Property managers, accountants, dentists, physios, agents (mixed set)",Phone calls not answered,1-3 star reviews with text,272,5,1.8
+"Property managers, accountants, dentists, physios, agents (mixed set)",Billing or invoice dispute,1-3 star reviews with text,272,19,7.0
+"Property managers, accountants, dentists, physios, agents (mixed set)",Booking or appointment mix-up,1-3 star reviews with text,272,10,3.7
+"Property managers, accountants, dentists, physios, agents (mixed set)",Quote or estimate mentioned,1-3 star reviews with text,272,11,4.0
+"Property managers, accountants, dentists, physios, agents (mixed set)",Quote or estimate never arrived,1-3 star reviews with text,272,0,0.0
+"Property managers, accountants, dentists, physios, agents (mixed set)",Had to chase repeatedly,1-3 star reviews with text,272,9,3.3
+"Property managers, accountants, dentists, physios, agents (mixed set)",Late or missing invoice,1-3 star reviews with text,272,2,0.7
+"Property managers, accountants, dentists, physios, agents (mixed set)",Any admin complaint,1-3 star reviews with text,272,62,22.8
+Owner questions,"Invoices, statements and chasing late payment",owner question clusters,3861,986,25.5
+Owner questions,"Emails, replies and follow-ups",owner question clusters,3861,404,10.5
+Owner questions,"Bookings, appointments and reminders",owner question clusters,3861,270,7.0
+Owner questions,Quotes,owner question clusters,3861,133,3.4
+Owner questions,Missed calls and text messages,owner question clusters,3861,38,1.0
