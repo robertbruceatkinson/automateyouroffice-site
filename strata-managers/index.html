@@ -135,6 +135,8 @@ main>section:nth-of-type(4),main>section:nth-of-type(7){background:var(--wm);box
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}.js .rv,.js .hero *{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}.btn,.caps li{transition:none!important}}
 .me{margin:0;display:flex;flex-direction:column;gap:8px;max-width:150px}.me img{display:block;width:100%;height:auto;aspect-ratio:61/62;object-fit:cover;border:2px solid var(--ink);border-radius:2px;background:var(--tint)}.vid{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--blue,#1f4fd1);white-space:nowrap}.vid svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.in{display:grid;gap:18px;align-content:start}@media(min-width:760px){.in{grid-template-columns:minmax(0,1fr) 240px;column-gap:40px}.me{grid-column:2;grid-row:1/span 3;max-width:none}}
 footer a{color:#fff;display:inline-block;padding:10px 4px;min-height:44px}
+.obj{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}.obj b{display:block}.c1{margin:16px 0 8px}
+.top{flex-wrap:wrap}.mn{display:flex;gap:18px;font-weight:600;font-size:16px}@media(max-width:600px){.mn{order:3;flex-basis:100%}}
 
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
@@ -157,7 +159,7 @@ main>section:nth-of-type(2),main>section:nth-of-type(4),main>section:nth-of-type
 <body class="tp">
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
- <header class="top"><span>Rob Atkinson</span><a href="tel:0450316345">0450 316 345</a></header>
+ <header class="top"><span>Rob Atkinson</span><nav class="mn" aria-label="Main"><a href="/about/">About</a><a href="/how-it-works/">How it works</a></nav><a href="tel:0450316345">0450 316 345</a></header>
  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Strata managers</span></nav>
  <main id="main">
 
@@ -165,9 +167,9 @@ main>section:nth-of-type(2),main>section:nth-of-type(4),main>section:nth-of-type
   <div class="card"><div class="job" aria-hidden="true"><span>Job:</span><i></i></div><div class="in">
   <figure class="me"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="150px"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson smiling, in a black polo shirt" fetchpriority="high" decoding="async"></picture><a class="vid" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch my short video</a></figure>
   <h1>Take levy chasing and request tracking off your team.</h1>
-  <p class="lede">I automate the repetitive admin for strata managers: levy reminders, maintenance requests and meeting notices across many schemes. I&#x27;m Rob, 21, Brisbane.</p>
+  <p class="lede">Brisbane strata managers: I set up levy reminders, maintenance requests and meeting notices across many schemes so they run on their own. Text me the job you&#x27;d most like gone.</p>
   <div class="btns">
-   <a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
+   <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%2C%20I%20run%20a%20strata%20management%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
   </div></div></div>
   <p class="tel"><a href="tel:0450316345">Prefer to talk? Call 0450 316 345</a> or <a href="mailto:rob@automateyouroffice.com.au">email me</a></p>
  </section>
@@ -180,6 +182,8 @@ main>section:nth-of-type(2),main>section:nth-of-type(4),main>section:nth-of-type
  <section>
   <h2>Where the time goes for strata managers</h2>
   <ul class="jobs"><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Levies paid late<span>A reminder goes to each owner whose levy is overdue, with the scheme name and amount, and a list goes to the manager.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></i>Maintenance requests across many lots<span>Each request is logged, assigned and followed up so none sits unseen.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></i>Meeting notice deadlines<span>A countdown tells the manager when notices for each scheme must go out.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></i>Owners asking the same questions<span>Common questions get a saved answer drafted for you to send.</span></li></ul>
+  <p class="c1">Which of these costs you the most? Text me and I'll tell you if it's worth fixing.</p>
+  <div class="btns"><a class="btn p" href="sms:0450316345?&body=Hi%20Rob%2C%20I%20run%20a%20strata%20management%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a></div>
  </section>
 
  <section>
@@ -214,16 +218,17 @@ main>section:nth-of-type(2),main>section:nth-of-type(4),main>section:nth-of-type
 
  <section class="offer">
   <h2>First fortnight free.</h2>
-  <p>Two firms to start. The first two weeks cost you nothing, then it's paid. In return I ask for a testimonial and a case study, if I've earned one.</p>
-  <div class="btns"><a class="btn p inv" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a></div>
+  <p>I'm starting with two firms. The first two weeks cost you nothing. After that there's a monthly fee, agreed with you before any work starts. In return I ask for a testimonial and a case study, if I've earned one.</p>
+  <ul class="obj"><li><b>What do I have to do?</b> Text me the job and answer a few questions. I build it and you check it.</li><li><b>What if it breaks?</b> Text me and I fix it. Nothing goes to your customers until you've seen it.</li><li><b>What does it cost?</b> A monthly fee agreed before work starts. The first fortnight is free.</li></ul>
+  <div class="btns"><a class="btn p inv" href="sms:0450316345?&body=Hi%20Rob%2C%20I%20run%20a%20strata%20management%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a></div>
  </section>
 
  <section>
   <h2>Three steps</h2>
   <ol class="steps">
-   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>A phone chat</h3><p>You tell me what's going on in the office and which job drags the most.</p></div></li>
-   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>I come to you</h3><p>If it makes sense, I visit and talk to your staff. If the numbers don't stack up, I'll say so.</p></div></li>
-   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>A bit at a time</h3><p>New systems go in slowly so nobody is overwhelmed. I run training sessions when your team needs them.</p></div></li>
+   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>A phone chat</h3><p>You tell me which office job drags the most.</p></div></li>
+   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>I come to you</h3><p>If it helps, I visit and talk to your staff. If the job isn't worth fixing, I'll tell you.</p></div></li>
+   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>A bit at a time</h3><p>Changes go in one at a time, so your team learns one before the next. I run training when they need it.</p></div></li>
   </ol>
  </section>
 
@@ -240,7 +245,7 @@ main>section:nth-of-type(2),main>section:nth-of-type(4),main>section:nth-of-type
  <section class="final">
   <h2>Got a job in the office everyone avoids?</h2>
   <div class="btns">
-   <a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
+   <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%2C%20I%20run%20a%20strata%20management%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
   </div>
   <p class="tel"><a href="tel:0450316345">Or call 0450 316 345</a>, or email <a href="mailto:rob@automateyouroffice.com.au">rob@automateyouroffice.com.au</a></p>
  </section>
@@ -249,10 +254,11 @@ main>section:nth-of-type(2),main>section:nth-of-type(4),main>section:nth-of-type
 <footer>
   <p>Rob Atkinson, Brisbane. ABN 98 492 469 875</p>
   <p>automateyouroffice.com.au</p>
-  <p><a href="/guides/">Guides</a> | <a href="/software/">Software</a> | <a href="/tools/">Tools</a></p>
+  <p><a href="/guides/">Guides</a> | <a href="/software/">Software</a> | <a href="/tools/">Tools</a> | <a href="/problems/">Problems</a> | <a href="/research/brisbane-customer-complaints/">Research</a></p>
+ <p><a href="/about/">About</a> | <a href="/how-it-works/">How it works</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
 </footer>
 </div>
-<div class="bar"><a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div>
+<div class="bar"><a class="btn p" href="sms:0450316345?&body=Hi%20Rob%2C%20I%20run%20a%20strata%20management%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div>
 <script id="rv">
 (function(){var r=matchMedia("(prefers-reduced-motion:reduce)").matches;if(r||!("IntersectionObserver"in window))return;
 var q=".hero~section:not(.offer) h2,.hero~section>p,.jobs li,.caps li,.chips li,.steps li,.faq div,.who>*,.final .btns,.offer>*,.grp h3";
