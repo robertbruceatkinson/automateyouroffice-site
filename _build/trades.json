@@ -83,46 +83,46 @@
   "name": "Dentists",
   "title": "Dental Practice Automation in Brisbane | Rob Atkinson",
   "desc": "Recall lists, missed appointments and unpaid accounts take front-desk time. Rob Atkinson, Brisbane, automates them. First fortnight free for two practices.",
-  "h1": "Your front desk shouldn't spend the day on recalls and reminders.",
+  "h1": "Tell patients the cost, the change and the delay before they arrive.",
   "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for dentists.",
   "jobs": [
    [
-    "Overdue recall lists",
-    "Patients due for a check-up get a prompt, and your team sees only the ones who haven't replied."
+    "Quotes and fees that surprise patients",
+    "Quotes and payment plans go out in writing, and an itemised receipt follows each visit."
    ],
    [
-    "Missed and unconfirmed appointments",
-    "Confirmations go out ahead of time, and an empty chair triggers a note to the waitlist."
+    "Appointments moved or cancelled without a word",
+    "Any change to a booking sends the patient a message straight away."
    ],
    [
-    "New patient paperwork",
-    "Forms are sent before the visit and chased if they haven't come back."
+    "Running late with no warning",
+    "Waiting patients get a text when the dentist is running behind."
    ]
   ],
   "caps": [
+   [
+    "Written quotes and plans",
+    "Quotes follow the consult and are chased if nobody has answered."
+   ],
+   [
+    "Itemised receipts",
+    "Each payment gets a clear receipt listing what was charged."
+   ],
+   [
+    "Booking change notices",
+    "A cancelled or moved appointment triggers a message to the patient."
+   ],
+   [
+    "Running-late texts",
+    "Patients in the waiting room or on the way are told about the delay."
+   ],
    [
     "Recall reminders",
     "Check-up and hygiene prompts go out on a schedule you set."
    ],
    [
-    "Confirmation follow-ups",
-    "Anyone who hasn't confirmed gets a second nudge before the day."
-   ],
-   [
     "Waitlist fill",
     "A cancellation sends a message to patients who asked for an earlier time."
-   ],
-   [
-    "Treatment-plan follow-ups",
-    "Patients who were quoted work and went quiet get a gentle check-in."
-   ],
-   [
-    "Review requests",
-    "A short request goes to patients after a visit, with the ones who had a problem kept for you."
-   ],
-   [
-    "Unpaid account chasers",
-    "Outstanding balances get reminded without a front-desk phone call."
    ]
   ],
   "software": [
@@ -242,46 +242,46 @@
   "name": "Physiotherapists",
   "title": "Physio Clinic Automation in Brisbane | Rob Atkinson",
   "desc": "Rebooking, no-shows and unpaid invoices drain a physio clinic's admin time. Rob Atkinson, Brisbane, automates them. First fortnight free for two clinics.",
-  "h1": "Fill the diary without your reception chasing every follow-up.",
+  "h1": "Confirm the fee, the length and the funding before the first visit.",
   "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for physiotherapists.",
   "jobs": [
    [
-    "Patients who stop rebooking",
-    "Someone partway through a plan gets a prompt when their next booking is missing."
+    "Fees and funding not explained",
+    "Each booking confirmation states the fee, the session length and who is paying."
    ],
    [
-    "No-shows and late cancellations",
-    "A same-day gap goes out to your waitlist."
+    "Booking details that change",
+    "A change to the time, length or practitioner is messaged to the patient."
    ],
    [
-    "Health fund and invoice follow-up",
-    "Unpaid accounts are reminded without a phone call."
+    "Emails patients didn't ask for",
+    "Recall and follow-up messages go only to patients who agreed, with a clear way to stop."
    ]
   ],
   "caps": [
    [
+    "Booking confirmations",
+    "Fee, length and funding details go out with each confirmation."
+   ],
+   [
+    "Booking change notices",
+    "Patients hear about any change to their appointment straight away."
+   ],
+   [
     "Rebooking prompts",
-    "Patients without a next appointment get a nudge."
-   ],
-   [
-    "No-show follow-ups",
-    "A friendly message goes out to people who missed a visit."
-   ],
-   [
-    "Waitlist messages",
-    "A cancelled slot is offered to people who asked for an earlier time."
+    "Patients who agreed to reminders and have no next appointment get a nudge."
    ],
    [
     "Intake form chasers",
     "New patients are asked to finish their forms before the first visit."
    ],
    [
-    "Review requests",
-    "A short request goes out after a visit, kept private if the patient was unhappy."
+    "Waitlist messages",
+    "A cancelled slot is offered to people who asked for an earlier time."
    ],
    [
-    "Exercise program emails",
-    "Home program details sent after the visit, drafted for the clinician to approve."
+    "Review requests",
+    "A short request goes out after a visit, kept private if the patient was unhappy."
    ]
   ],
   "software": [
@@ -321,20 +321,20 @@
   "name": "Real estate agencies",
   "title": "Real Estate Agency Automation in Brisbane | Rob Atkinson",
   "desc": "Enquiries, open-home follow-ups and vendor updates eat agents' days. Rob Atkinson, Brisbane, automates them. First fortnight free for two agencies.",
-  "h1": "Reply to every buyer enquiry before it goes cold.",
+  "h1": "Reply to every enquiry and call-back before it goes cold.",
   "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for real estate agencies.",
   "jobs": [
    [
-    "Enquiries that wait for an agent",
-    "A first reply goes out straight away, and the agent gets the details."
+    "Enquiries and calls left unanswered",
+    "A first reply goes out straight away, and any missed call or message is logged for an agent."
    ],
    [
-    "Open-home follow-up",
-    "Everyone who signed in hears from you the same day, with the next step."
+    "Promised updates that don't arrive",
+    "Vendors and applicants get the update you promised, drafted for the agent to check and send."
    ],
    [
-    "Weekly vendor updates",
-    "A summary of enquiries and inspections is drafted for the agent to check and send."
+    "Contact and data requests",
+    "Opt-outs and 'where did you get my number' questions are logged and answered, so nobody is contacted again."
    ]
   ],
   "caps": [
@@ -343,24 +343,24 @@
     "Portal and website enquiries get an immediate, accurate first answer."
    ],
    [
-    "Open home follow-ups",
-    "Attendees receive a message after each inspection."
+    "Missed call and message log",
+    "Anything unanswered is listed for an agent with how long it has waited."
    ],
    [
     "Vendor campaign reports",
     "A weekly update with enquiries and inspection numbers pulled from your system."
    ],
    [
-    "Appraisal booking reminders",
-    "Booked appraisals get a confirmation and a reminder."
+    "Open home follow-ups",
+    "People who agreed to be contacted get a message after each inspection."
+   ],
+   [
+    "Do-not-contact tracker",
+    "Opt-outs and data requests are recorded and checked before any send."
    ],
    [
     "Contract and paperwork chasers",
     "Outstanding signatures are asked for again."
-   ],
-   [
-    "Buyer database tagging",
-    "New contacts are tagged by what they're looking for."
    ]
   ],
   "software": [
@@ -400,23 +400,31 @@
   "name": "Bookkeepers",
   "title": "Bookkeeping Business Automation in Brisbane | Rob Atkinson",
   "desc": "Chasing receipts, bank feeds and late client replies take hours each month. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
-  "h1": "Stop chasing clients for receipts before every BAS.",
+  "h1": "Stop clients waiting on a reply while you chase their receipts.",
   "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for bookkeepers.",
   "jobs": [
    [
+    "Client messages that wait",
+    "Every email gets an acknowledgement and a draft reply for you to check."
+   ],
+   [
+    "Clients asking where things are up to",
+    "A short status message goes out when each job moves a stage."
+   ],
+   [
     "Missing receipts and invoices",
     "Each client gets a short list of what's outstanding, and a reminder until it's sent."
-   ],
-   [
-    "Unreconciled transactions",
-    "Questions about bank lines go to the client in one tidy message."
-   ],
-   [
-    "Monthly reporting",
-    "A summary is prepared for each client from the numbers already in the file."
    ]
   ],
   "caps": [
+   [
+    "Inbox acknowledgements",
+    "New client emails get a prompt receipt and are sorted for your reply."
+   ],
+   [
+    "Job status updates",
+    "Clients are told when their BAS or reconciliation moves a stage."
+   ],
    [
     "Receipt chasers",
     "Clients are asked about anything missing on a set schedule."
@@ -426,20 +434,12 @@
     "Unclear transactions are grouped into a single question."
    ],
    [
+    "Fee and scope confirmations",
+    "A written scope and fee goes to each client before work starts."
+   ],
+   [
     "Month-end checklists",
     "Each client's close steps are tracked and shown in one place."
-   ],
-   [
-    "Invoice reminders for your clients",
-    "Their overdue invoices are chased from their own accounting file."
-   ],
-   [
-    "Client onboarding",
-    "New clients receive forms and access steps, and are reminded until done."
-   ],
-   [
-    "Monthly report emails",
-    "A plain-English summary is drafted for you to review."
    ]
   ],
   "software": [
