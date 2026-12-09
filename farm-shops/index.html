@@ -6,6 +6,7 @@
 <title>Farm Shop Automation in Brisbane | Rob Atkinson</title>
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#ffffff">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="description" content="Orders, pickups and stock updates for farm shops are handled by hand. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.">
 <link rel="canonical" href="https://automateyouroffice.com.au/farm-shops/">
 <meta property="og:type" content="website">
@@ -18,7 +19,7 @@
 <meta name="twitter:title" content="Farm Shop Automation in Brisbane | Rob Atkinson">
 <meta name="twitter:description" content="Orders, pickups and stock updates for farm shops are handled by hand. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.">
 <style>
-:root{--bg:#fff;--ink:#0b0f1a;--mute:#4a5160;--line:#cfd4de;--acc:#1f4fd1;--acc-d:#1a41ad;--tint:#eef2fd;--dark:#1f4fd1}
+:root{--y:#ffd23f;--bl:#eef3ff;--wm:#fff8e1;--e:cubic-bezier(.2,.8,.2,1);--bg:#fff;--ink:#0b0f1a;--mute:#4a5160;--line:#cfd4de;--acc:#1f4fd1;--acc-d:#1a41ad;--tint:#eef2fd;--dark:#1f4fd1}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;color-scheme:light}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
@@ -33,7 +34,7 @@ h2{font-size:clamp(28px,5vw,42px);margin-bottom:22px}
 .top a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .hero{border:0;padding:24px 0 64px}
 .card{border:2px solid var(--ink);background:#fff}
-.card .job{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;border-bottom:2px solid var(--ink);background:var(--tint);font:700 14px/1.2 "Archivo",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.card .job{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;border-bottom:2px solid var(--ink);background:var(--y);font:700 14px/1.2 "Archivo",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 .card .job i{font-style:normal;flex:1;max-width:260px;border-bottom:2px solid var(--ink);margin-left:8px;height:1em}
 .card .in{padding:28px 18px 30px}
 @media(min-width:760px){.card .in{padding:44px 40px 48px}}
@@ -42,12 +43,12 @@ h1{line-height:1.05;font-size:clamp(38px,8.5vw,76px);max-width:15ch;margin-botto
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btns .btn.p{flex:1 1 auto}
 @media(min-width:760px){.btns .btn.p{flex:0 0 auto}}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:2px;font:700 18px/1 "Archivo",system-ui,sans-serif;text-decoration:none;border:2px solid var(--acc);transition:background-color .15s ease-out,transform .15s ease-out}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:2px;font:700 18px/1 "Archivo",system-ui,sans-serif;text-decoration:none;border:2px solid var(--acc);gap:10px;transition:background-color .15s ease-out,transform .15s var(--e),box-shadow .15s ease-out}
 .btn.p{background:var(--acc);color:#fff}
 .btn.p:hover{background:var(--acc-d);border-color:var(--acc-d)}
 .btn.s{background:transparent;color:var(--acc-d)}
 .btn.s:hover{background:var(--tint)}
-.btn:active{transform:scale(.96)}
+.btn:active{transform:scale(.97)}
 .btn,a{touch-action:manipulation}
 .skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:2px;z-index:10;transition:top .15s ease-out}
 .skip:focus{top:12px}
@@ -62,15 +63,15 @@ h1{line-height:1.05;font-size:clamp(38px,8.5vw,76px);max-width:15ch;margin-botto
 .jobs li{padding:20px 0;border-top:1px solid var(--line);font:800 clamp(21px,3.4vw,28px)/1.3 "Archivo",system-ui,sans-serif;letter-spacing:-.01em}
 .jobs li:last-child{border-bottom:1px solid var(--line)}
 .jobs span{display:block;font:400 17px/1.5 system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-top:4px}
-.caps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 16px}
-.caps li{padding:16px 0;border-top:1px solid var(--line);font:800 18px/1.3 "Archivo",system-ui,sans-serif;letter-spacing:-.01em;overflow-wrap:anywhere}
+.caps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.caps li{padding:16px;border:1px solid var(--line);border-left:4px solid var(--c1);background:#fff;border-radius:2px;font:800 18px/1.3 "Archivo",system-ui,sans-serif;letter-spacing:-.01em;overflow-wrap:anywhere}
 .caps span{display:block;font:400 16px/1.45 system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-top:4px}
-@media(min-width:760px){.caps{grid-template-columns:repeat(3,1fr);gap:0 32px}.caps li{font-size:20px}}
+@media(min-width:760px){.caps{grid-template-columns:repeat(3,1fr);gap:16px}.caps li{font-size:20px}}
 @media(min-width:1000px){.caps{grid-template-columns:repeat(4,1fr)}}
 .grp{margin:0 0 18px}
 .grp h3{font:700 13px/1.3 "Archivo",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{border:1px solid var(--ink);border-radius:2px;padding:6px 12px;font:600 16px/1.3 system-ui,sans-serif;background:#fff}
+.chips li{border:1px solid rgba(11,15,26,.3);border-radius:2px;padding:6px 12px;font:600 16px/1.3 system-ui,sans-serif;background:var(--g,#fff);color:var(--ink)}
 .tm{font-size:14px;color:var(--mute);margin:8px 0 0}
 .offer{background:var(--dark);color:#fff;border:0;padding:56px 24px;border-radius:2px;margin:24px 0}
 @media(min-width:760px){.offer{padding:72px 56px}}
@@ -78,14 +79,14 @@ h1{line-height:1.05;font-size:clamp(38px,8.5vw,76px);max-width:15ch;margin-botto
 .offer a{color:#fff}
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:28px;counter-reset:s}
 .steps li{counter-increment:s;display:grid;align-content:start;grid-template-columns:56px 1fr;gap:14px}
-.steps li:before{content:counter(s);font:800 44px/1 "Archivo",system-ui,sans-serif;color:var(--acc)}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--y);color:var(--ink);font:800 24px/1 "Archivo",system-ui,sans-serif}
 .steps h3{font-size:24px;margin-bottom:6px}
 .steps p{margin:0}
 .who{display:grid;gap:28px}
 .photo{aspect-ratio:4/5;max-width:300px;width:100%;border:2px dashed #5b6272;border-radius:2px;display:grid;place-items:center;text-align:center;color:var(--mute);background:var(--tint);font-size:16px;padding:20px}
 .final{text-align:left}
 .final h2{font-size:clamp(32px,6vw,54px);max-width:16ch}
-footer{border-top:2px solid var(--ink);padding:28px 0 40px;font-size:15px;color:var(--mute)}
+footer{border-top:2px solid var(--ink);padding:28px 0 40px;font-size:15px;color:#d5dae6;background:var(--ink);box-shadow:0 0 0 100vmax var(--ink);clip-path:inset(0 -100vmax)}
 footer p{margin:0 0 4px}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;z-index:5}
 .bar .btn{flex:1;min-height:52px;padding:0 12px}
@@ -96,7 +97,37 @@ footer p{margin:0 0 4px}
  .who{grid-template-columns:300px 1fr;gap:56px;align-items:start}
  section{padding:80px 0}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+
+mark{background:linear-gradient(transparent 58%,var(--y) 58%);color:inherit;padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+main>section:nth-of-type(2),main>section:nth-of-type(5),main>section:nth-of-type(9){background:var(--bl);box-shadow:0 0 0 100vmax var(--bl);clip-path:inset(0 -100vmax)}
+main>section:nth-of-type(4),main>section:nth-of-type(7){background:var(--wm);box-shadow:0 0 0 100vmax var(--wm);clip-path:inset(0 -100vmax)}
+.ic{grid-row:1/3;display:grid;place-items:center;width:40px;height:40px;border-radius:4px;background:var(--bl);color:var(--acc);flex:none}
+.ic svg,.btn svg,.steps h3 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn svg{width:20px;height:20px}
+.caps li,.jobs li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:start}
+.caps li:not(:has(.ic)),.jobs li:not(:has(.ic)){display:block}
+.caps li:not(:has(.ic)) a{display:block;font-weight:800;padding:6px 0}
+.caps li:nth-child(4n+1){--c1:var(--acc)}.caps li:nth-child(4n+2){--c1:var(--y)}.caps li:nth-child(4n+3){--c1:#1f9d6b}.caps li:nth-child(4n){--c1:#e8743b}
+.caps li:nth-child(4n+2) .ic{background:var(--y);color:var(--ink)}
+.caps li:nth-child(4n+3) .ic{background:#dcf3e4;color:#14684a}
+.caps li:nth-child(4n) .ic{background:#ffe3d0;color:#a24215}
+.jobs li:nth-child(2) .ic{background:var(--y);color:var(--ink)}
+.jobs li .ic{background:#fff}
+.jobs li:nth-child(2) .ic{background:var(--y)}
+.steps h3{display:flex;align-items:center;gap:8px}.steps h3 svg{color:var(--acc)}
+.grp:nth-of-type(1){--g:#e3ebff}.grp:nth-of-type(2){--g:#fff1b8}.grp:nth-of-type(3){--g:#dcf3e4}.grp:nth-of-type(4){--g:#ffe3d0}.grp:nth-of-type(5){--g:#d9f1f3}.grp:nth-of-type(6){--g:#fde2e6}.grp:nth-of-type(7){--g:#ece6d8}
+.grp h3{color:#3d4452}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}.btn.p:hover{box-shadow:0 6px 14px rgba(31,79,209,.28)}.btn.inv:hover{box-shadow:0 6px 14px rgba(0,0,0,.25)}.btn:active{transform:scale(.97)}.caps li{transition:transform .2s var(--e),box-shadow .2s ease-out}.caps li:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(11,15,26,.1)}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.js .hero .card{animation:up .6s var(--e) both}
+.js .hero h1{animation:up .6s var(--e) .1s both}
+.js .hero .lede{animation:up .6s var(--e) .18s both}
+.js .hero .btns{animation:up .6s var(--e) .26s both}
+.js .hero .tel{animation:up .6s var(--e) .34s both}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .5s var(--e),transform .5s var(--e);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}.js .rv,.js .hero *{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}.btn,.caps li{transition:none!important}}
 
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
@@ -121,30 +152,30 @@ footer p{margin:0 0 4px}
 
  <section class="hero" id="top">
   <div class="card"><div class="job" aria-hidden="true"><span>Job:</span><i></i></div><div class="in">
-  <h1>Take orders and pickup messages off your farm shop phone.</h1>
-  <p class="lede">I&#x27;m Rob, 21, in Brisbane. A farm shop has produce that changes weekly and customers who want to know what&#x27;s in. I build the messages and order handling that stop that taking over the day.</p>
+  <h1>Take orders and pickup messages off your farm <mark>shop phone.</mark></h1>
+  <p class="lede">I&#x27;m Rob, 21, Brisbane. I automate the repetitive office work for farm shops.</p>
   <div class="btns">
-   <a class="btn p" href="sms:0450316345">Text Rob on 0450 316 345</a>
+   <a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
   </div></div></div>
   <p class="tel"><a href="tel:0450316345">Prefer to talk? Call 0450 316 345</a> or <a href="mailto:rob@automateyouroffice.com.au">email me</a></p>
  </section>
 
  <section>
   <h2>Where the time goes for farm shops</h2>
-  <p>What&#x27;s available changes with the harvest, and every customer wants to know. So someone answers the same &#x27;do you have eggs this week?&#x27; by phone, Facebook and email, takes orders, then packs and tells people when they&#x27;re ready.</p>
-  <ul class="jobs"><li>&#x27;What&#x27;s in this week?&#x27;<span>One weekly list goes to your customers by email or text.</span></li><li>Order and pickup confirmation<span>Customers are told when an order is received and when it&#x27;s ready.</span></li><li>Subscription boxes and repeat orders<span>Regular customers are reminded and invoiced.</span></li></ul>
+  <ul class="jobs"><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></i>&#x27;What&#x27;s in this week?&#x27;<span>One weekly list goes to your customers by email or text.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></i>Order and pickup confirmation<span>Customers are told when an order is received and when it&#x27;s ready.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></i>Subscription boxes and repeat orders<span>Regular customers are reminded and invoiced.</span></li></ul>
  </section>
 
  <section>
   <h2>What I can set up for farm shops</h2>
-  <ul class="caps"><li>Weekly availability email<span>The list is built from a simple sheet and sent to your subscribers.</span></li><li>Order confirmations<span>Customers get a confirmation after ordering.</span></li><li>Pickup-ready messages<span>A text goes out when an order is packed.</span></li><li>Repeat order reminders<span>Regulars are nudged before the cut-off.</span></li><li>Wholesale invoice reminders<span>Cafes and stockists are chased for payment.</span></li><li>Event and market notices<span>Customers hear where you&#x27;ll be this weekend.</span></li></ul>
+  <ul class="caps"><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></i>Weekly availability email<span>The list is built from a simple sheet and sent to your subscribers.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></i>Order confirmations<span>Customers get a confirmation after ordering.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></i>Pickup-ready messages<span>A text goes out when an order is packed.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>Repeat order reminders<span>Regulars are nudged before the cut-off.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Wholesale invoice reminders<span>Cafes and stockists are chased for payment.</span></li><li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></i>Event and market notices<span>Customers hear where you&#x27;ll be this weekend.</span></li></ul>
  </section>
 
  <section>
   <h2>Works with what you already use</h2>
   <div class="grp"><h3>Used by farm shops</h3><ul class="chips"><li>Shopify</li><li>WooCommerce</li><li>Square</li><li>Xero</li><li>Mailchimp</li></ul></div>
   <div class="grp"><h3>Everyday tools</h3><ul class="chips"><li>Gmail</li><li>Google Sheets</li><li>Stripe</li><li>Facebook Pages</li></ul></div>
-  <p class="note">If your software has a login, I can usually connect to it. Not on the list? Text me and ask.</p>
+  <p class="note">Not on the list? Text me and ask.</p>
+  <p>If it has a login, I can usually connect to it. Not listed? Text me.</p>
   <p class="tm">Names are the makers&#x27; trademarks. I&#x27;m not affiliated with them.</p>
  </section>
 
@@ -155,16 +186,16 @@ footer p{margin:0 0 4px}
 
  <section class="offer">
   <h2>First fortnight free.</h2>
-  <p>I'm taking on two firms to start. The first two weeks cost you nothing. After that it's a paid arrangement. In return I ask for a testimonial and a case study, if I've earned one.</p>
-  <div class="btns"><a class="btn p inv" href="sms:0450316345">Text Rob</a></div>
+  <p>Two firms to start. The first two weeks cost you nothing, then it's paid. In return I ask for a testimonial and a case study, if I've earned one.</p>
+  <div class="btns"><a class="btn p inv" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a></div>
  </section>
 
  <section>
   <h2>Three steps</h2>
   <ol class="steps">
-   <li><div><h3>A phone chat</h3><p>You tell me what's going on in the office and which job drags the most.</p></div></li>
-   <li><div><h3>I come to you</h3><p>If it makes sense, I visit and talk to your staff. If the numbers don't stack up, I'll say so.</p></div></li>
-   <li><div><h3>A bit at a time</h3><p>New systems go in slowly so nobody is overwhelmed. I run training sessions when your team needs them.</p></div></li>
+   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>A phone chat</h3><p>You tell me what's going on in the office and which job drags the most.</p></div></li>
+   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>I come to you</h3><p>If it makes sense, I visit and talk to your staff. If the numbers don't stack up, I'll say so.</p></div></li>
+   <li><div><h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>A bit at a time</h3><p>New systems go in slowly so nobody is overwhelmed. I run training sessions when your team needs them.</p></div></li>
   </ol>
  </section>
 
@@ -173,17 +204,15 @@ footer p{margin:0 0 4px}
    <div class="photo" role="img" aria-label="Placeholder for a photo of Rob">Photo of Rob<br>(placeholder)</div>
    <div>
     <h2>Rob Atkinson, 21, Brisbane</h2>
-    <p>I've built automations for other businesses. I haven't done it in your trade yet, so you'd be one of my first clients here. That's why the first fortnight is free, and why I want to see how your office really runs before I change anything.</p>
-    <p>You can check me out first: <a href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener">watch a short video of me on Loom</a>.</p>
+    <p>I've built automations for other businesses, but not yet in your trade. <a href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener">Watch a short video of me on Loom</a>.</p>
    </div>
   </div>
  </section>
 
  <section class="final">
   <h2>Got a job in the office everyone avoids?</h2>
-  <p>Send me a text and say what it is. I reply myself.</p>
   <div class="btns">
-   <a class="btn p" href="sms:0450316345">Text Rob on 0450 316 345</a>
+   <a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob on 0450 316 345</a>
   </div>
   <p class="tel"><a href="tel:0450316345">Or call 0450 316 345</a>, or email <a href="mailto:rob@automateyouroffice.com.au">rob@automateyouroffice.com.au</a></p>
  </section>
@@ -194,6 +223,14 @@ footer p{margin:0 0 4px}
   <p>automateyouroffice.com.au</p>
  </footer>
 </div>
-<div class="bar"><a class="btn p" href="sms:0450316345">Text Rob</a><a class="btn s" href="mailto:rob@automateyouroffice.com.au">Email</a></div>
+<div class="bar"><a class="btn p" href="sms:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="mailto:rob@automateyouroffice.com.au"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a></div>
+<script id="rv">
+(function(){var r=matchMedia("(prefers-reduced-motion:reduce)").matches;if(r||!("IntersectionObserver"in window))return;
+var q=".hero~section:not(.offer) h2,.hero~section>p,.jobs li,.caps li,.chips li,.steps li,.faq div,.who>*,.final .btns,.offer>*,.grp h3";
+var els=[].slice.call(document.querySelectorAll(q));
+els.forEach(function(e){var p=e.parentNode,i=[].indexOf.call(p.children,e);e.style.setProperty("--d",Math.min(i,8)*50+"ms");e.classList.add("rv");e.addEventListener("transitionend",function(){e.classList.remove("rv","in");e.style.removeProperty("--d")},{once:true})});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+els.forEach(function(e){io.observe(e)})})();
+</script>
 </body>
 </html>

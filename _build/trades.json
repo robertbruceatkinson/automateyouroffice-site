@@ -1,201 +1,1583 @@
 [
-{"slug":"property-managers","name":"Property managers","title":"Property Management Automation in Brisbane | Rob Atkinson",
-"desc":"Slow replies, repair chasing and bond paperwork eat a property team's week. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
-"h1":"Stop answering the same tenant and owner emails by hand.",
-"lede":"Public reviews of rental agencies keep describing the same things: slow replies, repairs that drag, bonds and references left hanging. I'm Rob, a Brisbane 21-year-old, and I build the follow-up that stops that happening.",
-"pain":"Read what tenants and owners say about agencies online and the themes repeat. A tenant wrote that replies were slow. An owner wanted requests actioned. An applicant heard nothing about their application. Most of it comes from a property manager with a full inbox and nobody watching the clock on each request.",
-"jobs":[["Repair requests that sit","Each request gets a logged acknowledgement, a reminder to the tradie, and a nudge to you if it's been quiet too long."],["Applicants left guessing","Everyone who applies hears where they stand, without you writing forty individual updates."],["Owners asking what's happening","A short status email goes to the owner on a schedule, so they don't have to ring and ask."]],
-"caps":[["Maintenance request tracker","New requests land in one list with an owner, a due date and automatic follow-ups."],["Application status updates","Applicants get a message at each stage of the process."],["Arrears reminders","A polite first notice goes out from your arrears report, and you see only the ones that stay unpaid."],["Bond and reference chasers","Anything outstanding gets asked for again until it arrives."],["Inspection scheduling notes","Entry notices and reminders go out ahead of routine inspections."],["Owner summary emails","Rent received, jobs open and what's coming, drafted for you to check and send."]],
-"software":["PropertyMe","Console Cloud","PropertyTree","REST Professional","Ailo"],"common":["Gmail","Outlook","Google Sheets","Excel"],
-"faqs":[["Will it work with PropertyMe?","Partly, and I'll be straight about how. PropertyMe only gives its API to approved partners, so I'm not able to plug in directly. What I can usually do is work from the reports and notification emails it already produces, then send the follow-ups from your own email."],["What about Console Cloud, PropertyTree and REST?","The same approach. I haven't seen a public connection for those either, so I'd start from scheduled report exports and the emails each one sends. I'd check with you and the vendor before promising anything."],["Is tenant and owner data safe?","I keep the data in your own systems and email wherever I can. Before I build anything I'll write out exactly what touches what, including any tool that stores a copy, and you decide if that's acceptable."],["I'm busy at month end. Will this add work?","The first conversation is a phone call. I'd learn how your team handles requests before changing anything, and new steps go in one at a time so nobody has to learn a new system overnight."]]},
-
-{"slug":"dentists","name":"Dentists","title":"Dental Practice Automation in Brisbane | Rob Atkinson",
-"desc":"Recall lists, missed appointments and unpaid accounts take front-desk time. Rob Atkinson, Brisbane, automates them. First fortnight free for two practices.",
-"h1":"Your front desk shouldn't spend the day on recalls and reminders.",
-"lede":"I'm Rob, 21, in Brisbane. In a dental practice the same small jobs repeat all day: who is overdue for a check-up, who didn't show, who hasn't paid. I automate the ones that wear your reception team down.",
-"pain":"A practice runs on a diary, and the diary only works if patients turn up and come back. Someone has to work through the recall list, ring the ones who didn't confirm and chase unpaid balances. That work is steady, repetitive and easy to put off when the waiting room is full.",
-"jobs":[["Overdue recall lists","Patients due for a check-up get a prompt, and your team sees only the ones who haven't replied."],["Missed and unconfirmed appointments","Confirmations go out ahead of time, and an empty chair triggers a note to the waitlist."],["New patient paperwork","Forms are sent before the visit and chased if they haven't come back."]],
-"caps":[["Recall reminders","Check-up and hygiene prompts go out on a schedule you set."],["Confirmation follow-ups","Anyone who hasn't confirmed gets a second nudge before the day."],["Waitlist fill","A cancellation sends a message to patients who asked for an earlier time."],["Treatment-plan follow-ups","Patients who were quoted work and went quiet get a gentle check-in."],["Review requests","A short request goes to patients after a visit, with the ones who had a problem kept for you."],["Unpaid account chasers","Outstanding balances get reminded without a front-desk phone call."]],
-"software":["Dental4Windows (Centaur)","Praktika","Core Practice","Xero","MYOB"],"common":["Gmail","Outlook","Microsoft 365","Excel"],
-"faqs":[["Will it work with Dental4Windows, Praktika or Core Practice?","I haven't seen public connections for those, so I'd usually work from exports and from the SMS or recall tool your practice already pays for. I'd check what your plan allows before promising anything."],["Is patient data safe?","Health information is sensitive, so I keep identifiable detail inside your practice system wherever possible. A reminder might only carry a first name, a time and a link. No clinical notes go through any automation, and I'd put the arrangement in writing."],["Do you replace our reception team?","No. The aim is fewer repeat phone calls for them, so they have more time for the patients in front of them."],["What does it cost after the free fortnight?","I'm taking on two firms for free for the first two weeks. After that it's a paid arrangement, and we agree the price before the fortnight ends, never after."]]},
-
-{"slug":"accountants","name":"Accountants","title":"Accounting Firm Automation in Brisbane | Rob Atkinson",
-"desc":"Chasing clients for documents, answering status emails and returning calls take hours. Rob Atkinson, Brisbane, automates them. First fortnight free.",
-"h1":"Stop chasing clients for documents and answering 'where's my return?'",
-"lede":"Clients' public complaints about accountants are rarely about the tax work. They're about emails that went unanswered, calls that weren't returned and turnaround that crept up. I'm Rob, 21, in Brisbane, and I build the follow-up that keeps those from piling up.",
-"pain":"Online, clients of accounting firms describe a return phone call asked for three times, or emails about a BAS going unanswered until it was overdue. In both cases nobody had time to say 'we've got it, here's where it's at'.",
-"jobs":[["Chasing missing documents","Each client gets a checklist and a reminder until the bank statements and receipts arrive."],["Status questions by phone and email","Clients see where their return or BAS is up to without ringing the office."],["Deadline season pile-ups","Reminders go out in good time so lodgements don't all land in the last week."]],
-"caps":[["Document request reminders","Clients are asked again, politely, for anything still missing."],["Return and BAS status updates","A short message goes out when the job moves a stage."],["Lodgement deadline notices","Clients hear about due dates early, with what you need from them."],["Engagement letter follow-up","Unsigned letters and new-client forms are chased for you."],["Overdue invoice reminders","Unpaid fees get reminded from your own billing system."],["Inbox sorting","Client emails are sorted by type, with draft replies for you to check."]],
-"software":["Xero","MYOB","QuickBooks","Karbon","FYI","Xero Practice Manager"],"common":["Gmail","Outlook","Dropbox","OneDrive"],
-"faqs":[["Will it work with Xero Practice Manager, Karbon or FYI?","Xero is the easiest for me to connect to. For Karbon, FYI and Practice Manager I'd check what each one lets me reach on your plan. Where there's no direct way in, I'd work from email and exports instead."],["Is client financial data safe?","I keep it in your own systems and accounts wherever I can, and I'd send links rather than attachments. Before building I'll tell you exactly what touches what, including any tool that keeps a copy."],["Can it reply to clients for me?","It can draft replies for you to check. I wouldn't send anything about tax advice without a person approving it."],["I'm mid-tax-season. Is now a bad time?","Possibly. We'd start with a phone call, and if it makes more sense to wait until things quieten, I'll say so."]]},
-
-{"slug":"physiotherapists","name":"Physiotherapists","title":"Physio Clinic Automation in Brisbane | Rob Atkinson",
-"desc":"Rebooking, no-shows and unpaid invoices drain a physio clinic's admin time. Rob Atkinson, Brisbane, automates them. First fortnight free for two clinics.",
-"h1":"Fill the diary without your reception chasing every follow-up.",
-"lede":"I'm Rob, 21, in Brisbane. A physio clinic lives on rebookings and attendance, and a lot of that is somebody remembering to send a message. I take the repeat messages off your desk.",
-"pain":"A treatment plan only works if patients come back for the next visit. Between sessions, someone has to notice who hasn't rebooked, who skipped, and whose invoice is still open. The clinicians are treating, so the follow-up falls to whoever is at the front desk.",
-"jobs":[["Patients who stop rebooking","Someone partway through a plan gets a prompt when their next booking is missing."],["No-shows and late cancellations","A same-day gap goes out to your waitlist."],["Health fund and invoice follow-up","Unpaid accounts are reminded without a phone call."]],
-"caps":[["Rebooking prompts","Patients without a next appointment get a nudge."],["No-show follow-ups","A friendly message goes out to people who missed a visit."],["Waitlist messages","A cancelled slot is offered to people who asked for an earlier time."],["Intake form chasers","New patients are asked to finish their forms before the first visit."],["Review requests","A short request goes out after a visit, kept private if the patient was unhappy."],["Exercise program emails","Home program details sent after the visit, drafted for the clinician to approve."]],
-"software":["Cliniko","Nookal","Splose","Xero","Stripe"],"common":["Gmail","Google Workspace","Microsoft 365","Google Sheets"],
-"faqs":[["Will it work with Cliniko?","Yes, there is a documented way in with Cliniko, so it's one of the easier ones. It doesn't push changes out instantly, so some jobs run on a schedule and check for updates."],["What about Nookal and Splose?","Nookal has a documented connection, though I'd test it for reliability first. For Splose I haven't found public documentation, so I'd ask them or work from exports."],["Is patient data safe?","Health information is sensitive. I keep identifiable detail inside your clinic system, send only what's needed such as a first name, a time and a link, and keep clinical notes out of any automation. I'd confirm where any extra tool stores its logs before you agree."],["Does Cliniko not already send reminders?","It does, and I wouldn't duplicate that. The extra jobs are the ones it doesn't do for you, such as recalls, rebooking prompts and review requests."]]},
-
-{"slug":"real-estate-agencies","name":"Real estate agencies","title":"Real Estate Agency Automation in Brisbane | Rob Atkinson",
-"desc":"Enquiries, open-home follow-ups and vendor updates eat agents' days. Rob Atkinson, Brisbane, automates them. First fortnight free for two agencies.",
-"h1":"Reply to every buyer enquiry before it goes cold.",
-"lede":"I'm Rob, 21, in Brisbane. A sales agency loses momentum when enquiries wait for an agent who's at an inspection. I build the follow-up that keeps buyers and vendors answered while your agents are out.",
-"pain":"An agent's day is open homes, appraisals and calls, which means the inbox waits. A buyer who asked about a property on Saturday has often moved on by Monday. Vendors also want to hear how the campaign is going, and writing that update for each listing takes time agents don't have.",
-"jobs":[["Enquiries that wait for an agent","A first reply goes out straight away, and the agent gets the details."],["Open-home follow-up","Everyone who signed in hears from you the same day, with the next step."],["Weekly vendor updates","A summary of enquiries and inspections is drafted for the agent to check and send."]],
-"caps":[["Instant enquiry replies","Portal and website enquiries get an immediate, accurate first answer."],["Open home follow-ups","Attendees receive a message after each inspection."],["Vendor campaign reports","A weekly update with enquiries and inspection numbers pulled from your system."],["Appraisal booking reminders","Booked appraisals get a confirmation and a reminder."],["Contract and paperwork chasers","Outstanding signatures are asked for again."],["Buyer database tagging","New contacts are tagged by what they're looking for."]],
-"software":["Rex","Agentbox","VaultRE","Gmail","HubSpot"],"common":["Outlook","Google Sheets","Mailchimp","Slack"],
-"faqs":[["Will it work with Rex, Agentbox or VaultRE?","Each one handles outside connections differently and I haven't built against them yet. I'd check what your plan lets me reach, and where there's no direct way in, work from the enquiry emails and exports."],["Will it message buyers without me seeing it?","Only if you want that. The first version can draft messages for an agent to approve, and we loosen it once you trust it."],["Is client data safe?","I keep contact details in your own CRM and email wherever possible. Before I build anything I'll set out what touches what, so you can say yes or no to each piece."],["I sell, I don't manage rentals. Is this still relevant?","Yes. The jobs here are about sales, enquiries, open homes and vendors, and they're separate from the property management work."]]},
-
-{"slug":"bookkeepers","name":"Bookkeepers","title":"Bookkeeping Business Automation in Brisbane | Rob Atkinson",
-"desc":"Chasing receipts, bank feeds and late client replies take hours each month. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
-"h1":"Stop chasing clients for receipts before every BAS.",
-"lede":"I'm Rob, 21, in Brisbane. A bookkeeper's month is held up by whichever client hasn't sent their receipts. I build the reminders so that waiting stops being your job.",
-"pain":"The books can't close until the last client replies. So the week before every lodgement is spent sending the same 'did you get a chance to look at this?' to the same people, and noting down who answered. That repetition is the cost nobody charges for.",
-"jobs":[["Missing receipts and invoices","Each client gets a short list of what's outstanding, and a reminder until it's sent."],["Unreconciled transactions","Questions about bank lines go to the client in one tidy message."],["Monthly reporting","A summary is prepared for each client from the numbers already in the file."]],
-"caps":[["Receipt chasers","Clients are asked about anything missing on a set schedule."],["Bank query batches","Unclear transactions are grouped into a single question."],["Month-end checklists","Each client's close steps are tracked and shown in one place."],["Invoice reminders for your clients","Their overdue invoices are chased from their own accounting file."],["Client onboarding","New clients receive forms and access steps, and are reminded until done."],["Monthly report emails","A plain-English summary is drafted for you to review."]],
-"software":["Xero","MYOB","QuickBooks","Dext","Karbon"],"common":["Gmail","Outlook","Dropbox","Google Sheets"],
-"faqs":[["Will it work with Xero, MYOB and QuickBooks?","Xero is the cleanest. QuickBooks has a good way in as well. MYOB is workable, but a bit harder, especially for the desktop file. I'd confirm what your version allows."],["Is client data safe?","I keep it in your accounting software and your email wherever I can, and I'd rather send links than copy figures into another tool. You'd see what touches what before anything is built."],["Will clients know it's automated?","Messages go out from your email in your tone. We'd agree on the wording together, and you can have a draft stage first."],["I only have a few clients. Is it worth it?","Perhaps, perhaps not. If the numbers don't stack up, I'll tell you on the first call."]]},
-
-{"slug":"coaches","name":"Coaches","title":"Coaching Business Automation in Brisbane | Rob Atkinson",
-"desc":"Discovery calls, session reminders and invoice chasing eat a coach's week. Rob Atkinson, Brisbane, automates them. First fortnight free for two coaches.",
-"h1":"Spend your week coaching, not scheduling and chasing.",
-"lede":"I'm Rob, 21, in Brisbane. A solo coach is also the receptionist, the bookkeeper and the sales team. I automate the admin around your sessions so your time goes on clients.",
-"pain":"Most coaches I've seen online sell a session and then lose hours around it. There are enquiries to answer, times to agree, reminders to send, invoices to follow up and notes to file. None of it is coaching, and all of it has to happen.",
-"jobs":[["Enquiry to booked call","Someone who asks about coaching is offered times and booked in without a back-and-forth."],["Session reminders and no-shows","Clients get a confirmation and a reminder, with a rebooking link if they miss."],["Unpaid invoices","Reminders go out until the payment lands."]],
-"caps":[["Discovery call booking","A new enquiry gets a reply with a booking link."],["Session reminders","Confirmations and reminders go out automatically."],["Post-session follow-up","A recap and next step are sent after each call, drafted for you."],["Payment reminders","Late payments are chased kindly."],["Onboarding for new clients","Forms, agreements and welcome emails go out in order."],["Testimonial requests","Happy clients are asked for a review at the right time."]],
-"software":["Calendly","Stripe","Kajabi","Xero","Zoom"],"common":["Gmail","Google Calendar","Google Sheets","Notion"],
-"faqs":[["Will it work with Calendly and Stripe?","Yes, both are common and I can connect to them. Calendly bookings can start a chain of emails, and Stripe payments can trigger or stop reminders."],["Will clients feel they're talking to a robot?","Messages go out from your email in your voice, and we write them together. Anything personal stays with you."],["Is client information safe?","Coaching notes can be private, so I keep them out of any automation unless you ask. I'd explain exactly what each tool can see before building."],["I use spreadsheets and a lot of manual steps. Is that a problem?","No, it's a normal starting point. I'd see how you work first and change one step at a time."]]},
-
-{"slug":"law-firms","name":"Law firms","title":"Law Firm Automation in Brisbane | Rob Atkinson",
-"desc":"Client updates, document chasing and time entry slow small law firms. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
-"h1":"Answer 'what's happening with my matter?' without a phone call.",
-"lede":"I'm Rob, 21, in Brisbane. In a small firm the lawyers and the support staff spend a lot of the day telling clients where things are up to. I build the updates and reminders that cut those calls down.",
-"pain":"Clients rarely know what stage their matter is at, so they ring. Each call interrupts someone, and each is a small chance for a promise to be forgotten. On top of that, documents arrive late and have to be asked for again.",
-"jobs":[["Client status calls","Clients get a plain update when a matter moves a step."],["Missing documents and ID","Requests go out with a checklist and are repeated until complete."],["Billing and time entries","Unpaid invoices get reminded, and gaps in time recording are flagged."]],
-"caps":[["Matter status updates","A short message goes to the client at set milestones."],["Document request chasers","Outstanding items are asked for again."],["Intake forms","New clients complete one form, and the details flow into your system."],["Appointment reminders","Consultations get a confirmation and a reminder."],["Invoice reminders","Overdue bills are followed up politely."],["Enquiry triage","New enquiries are sorted by type, with drafts for a person to review."]],
-"software":["LEAP","Actionstep","Smokeball","Xero","MYOB"],"common":["Outlook","Microsoft 365","SharePoint","Gmail"],
-"faqs":[["Will it work with LEAP, Actionstep or Smokeball?","I haven't built against them yet. Each has its own rules about outside connections, so I'd check what your plan allows. If there's no direct way in, I'd work from exports and email."],["Is client confidentiality protected?","I'd keep matter details in your practice system and send only minimal information, such as a link or a status word. Trust accounts and legal advice stay out of any automation. I'd show you what touches what before I build anything."],["Can it give legal advice?","No. It sends updates and reminders you've approved. Anything that's advice stays with a lawyer."],["Do I need to tell clients about the automation?","That's a call for you and your professional obligations, and I'm not a lawyer. I'd keep it simple enough that you can explain it in a sentence."]]},
-
-{"slug":"independent-shops","name":"Independent shops","title":"Independent Shop Automation in Brisbane | Rob Atkinson",
-"desc":"Stock counts, supplier orders and customer emails take an owner's evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two shops.",
-"h1":"Stop doing the stock and supplier paperwork after closing.",
-"lede":"I'm Rob, 21, in Brisbane. In a small shop the owner serves customers all day, then does ordering and email at night. I take repeat paperwork off that evening list.",
-"pain":"A shop can look busy and still leave the owner behind. Low stock needs reordering, supplier invoices need entering, and customer questions come in by email, Instagram and phone at once. It all waits until the doors close.",
-"jobs":[["Reorder and low stock","A list of what's running low goes to you, or a draft order goes to the supplier."],["Supplier invoices","Details are entered into your accounts from the invoice email."],["Customer questions","Common ones get a draft answer for you to check."]],
-"caps":[["Low stock alerts","You hear when a line drops below the level you set."],["Draft supplier orders","A list is built from sales so ordering is a quick check."],["Invoice entry","Supplier bills are read from emails and entered into your accounts."],["Gift card and click-and-collect notices","Customers are told when their order is ready."],["Back-in-stock messages","People who asked are told when an item returns."],["Weekly sales summary","A short report arrives by email without you building it."]],
-"software":["Square","Lightspeed","Shopify","Xero","MYOB"],"common":["Gmail","Google Sheets","Mailchimp","Excel"],
-"faqs":[["Will it work with Square or Lightspeed?","Both are common and have ways in for connecting other tools. I'd check what your plan includes, since some features depend on the tier."],["I'm a tiny shop. Is this overkill?","It might be. I'd ask what takes your evenings, and if the answer is a ten-minute job, I'll say it's not worth building."],["Is my customer and sales data safe?","I keep it in your own POS and accounts wherever I can. I'd explain what touches what before anything is built, including any tool that stores a copy."],["Will it change how my till works?","No. Your till and your staff routine stay as they are. The automation works behind them."]]},
-
-{"slug":"plumbers","name":"Plumbers","title":"Plumber Admin Automation in Brisbane | Rob Atkinson",
-"desc":"Quotes, job reminders and invoice chasing take plumbers' evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
-"h1":"Quote and invoice from the van, not the kitchen table at 9pm.",
-"lede":"I'm Rob, 21, in Brisbane. A plumber's day is on the tools, and the quotes, invoices and call-backs get done at night. I build the follow-up so they happen without you.",
-"pain":"The work is done on site and the paperwork follows you home. Quotes go out late and then go quiet, invoices sit unpaid, and customers ring to ask when you're coming. Each is small, and together they fill an evening.",
-"jobs":[["Quotes that go quiet","Every quote gets a follow-up after a few days until it's accepted or declined."],["Unpaid invoices","Reminders go out so you don't have to ring."],["'When are you coming?' calls","Customers get an on-the-way message and a reminder the day before."]],
-"caps":[["Quote follow-ups","Sent quotes are chased on a schedule."],["Invoice reminders","Overdue jobs get a polite reminder."],["Booking confirmations","Customers are confirmed and reminded."],["On-my-way messages","A text goes out when you head to the job."],["Review requests","Happy customers are asked for a Google review after the job."],["Missed call replies","A missed call gets an instant text asking what the job is."]],
-"software":["ServiceM8","Tradify","simPRO","Fergus","AroFlo"],"common":["Xero","MYOB","Gmail","Google Sheets"],
-"faqs":[["Will it work with ServiceM8, Tradify or Fergus?","ServiceM8, Fergus and simPRO have documented ways in, so they're the easier ones. Tradify and AroFlo I'd check, since what's open can depend on the plan."],["I'm one man with a ute. Is it worth it?","It depends on how many quotes and invoices are going quiet. I'd count them with you on the first call and say so if it won't pay off."],["Is customer data safe?","I keep job and customer details in your job software and email wherever I can. I'd tell you what touches what before building."],["Will customers get spammed?","No. You choose how many messages and when, and we keep them short and useful."]]},
-
-{"slug":"farm-shops","name":"Farm shops","title":"Farm Shop Automation in Brisbane | Rob Atkinson",
-"desc":"Orders, pickups and stock updates for farm shops are handled by hand. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
-"h1":"Take orders and pickup messages off your farm shop phone.",
-"lede":"I'm Rob, 21, in Brisbane. A farm shop has produce that changes weekly and customers who want to know what's in. I build the messages and order handling that stop that taking over the day.",
-"pain":"What's available changes with the harvest, and every customer wants to know. So someone answers the same 'do you have eggs this week?' by phone, Facebook and email, takes orders, then packs and tells people when they're ready.",
-"jobs":[["'What's in this week?'","One weekly list goes to your customers by email or text."],["Order and pickup confirmation","Customers are told when an order is received and when it's ready."],["Subscription boxes and repeat orders","Regular customers are reminded and invoiced."]],
-"caps":[["Weekly availability email","The list is built from a simple sheet and sent to your subscribers."],["Order confirmations","Customers get a confirmation after ordering."],["Pickup-ready messages","A text goes out when an order is packed."],["Repeat order reminders","Regulars are nudged before the cut-off."],["Wholesale invoice reminders","Cafes and stockists are chased for payment."],["Event and market notices","Customers hear where you'll be this weekend."]],
-"software":["Shopify","WooCommerce","Square","Xero","Mailchimp"],"common":["Gmail","Google Sheets","Stripe","Facebook Pages"],
-"faqs":[["Will it work with Shopify, WooCommerce or Square?","Yes, all three can be connected. I'd start with whichever takes your orders now."],["I just use a spreadsheet and Facebook. Can you work with that?","Yes. A shared sheet can drive the weekly email, and I wouldn't ask you to change platforms."],["Is customer data safe?","Customer details stay in your own store, sheet or email wherever I can. I'd explain what touches what before building."],["It's seasonal. Can it flex?","The weekly list is the point, so it changes as your produce does. You'd update one sheet and the rest follows."]]},
-
-{"slug":"ecommerce-brands","name":"Ecommerce brands","title":"Ecommerce Brand Automation in Brisbane | Rob Atkinson",
-"desc":"Order updates, customer emails and stock reports take online sellers' time. Rob Atkinson, Brisbane, automates them. First fortnight free for two brands.",
-"h1":"Answer 'where's my order?' before the customer asks.",
-"lede":"I'm Rob, 21, in Brisbane. An online brand owner often packs orders, replies to emails and posts content as well. I automate the order and customer messages so they stop landing on you.",
-"pain":"After the sale the work continues. Customers ask where the parcel is, want to swap a size, or never got the email. Meanwhile stock changes, wholesale buyers want invoices, and the owner is the only one who knows how it all fits.",
-"jobs":[["'Where's my order?' emails","Customers get shipping updates without writing in."],["Returns and exchanges","Requests get a first reply and a label or instructions."],["Abandoned carts and repeat buyers","A short reminder goes to people who left something behind."]],
-"caps":[["Shipping update messages","Customers are told when their order is sent and when it's due."],["Return request handling","The first reply and steps go out automatically."],["Abandoned cart reminders","One or two messages go to people who didn't check out."],["Stock level alerts","You hear when a product is low."],["Wholesale invoice reminders","Stockists are chased on overdue accounts."],["Weekly sales report","Numbers arrive by email without a spreadsheet session."]],
-"software":["Shopify","WooCommerce","Klaviyo","Stripe","Xero"],"common":["Gmail","Mailchimp","Google Sheets","Slack"],
-"faqs":[["Will it work with Shopify, WooCommerce and Klaviyo?","Yes, all three are well connected. Often Shopify or WooCommerce already does some of this, so I'd look at what you've switched on before building anything."],["Do I need all this if my platform has built-in emails?","Possibly not. I'd check what's already running and only build what's missing."],["Is customer data safe?","I keep it in your store, your email platform and your accounts wherever I can. I'd tell you what touches what and where a tool stores logs before building."],["Will it sound like me?","We'd write the messages together in your tone, and I can start with drafts you approve."]]},
-
-{"slug":"course-creators","name":"Course creators","title":"Course Creator Automation in Brisbane | Rob Atkinson",
-"desc":"Enrolments, student questions and class reminders take course creators' time. Rob Atkinson, Brisbane, automates them. First fortnight free.",
-"h1":"Enrol students and answer the same questions without doing it by hand.",
-"lede":"I'm Rob, 21, in Brisbane. Running classes, workshops and online programs means a stream of enrolments, payments and reminders. I build the system around them so you can teach.",
-"pain":"A class fills up and then the admin begins. People enrol, pay late, ask where to find things and miss the start. Between runs you're answering the same question for the fiftieth time.",
-"jobs":[["Enrolment and payment chasing","New students get a welcome, and unpaid places are chased."],["'Where do I find...?' questions","Common questions get an answer straight away."],["Class and workshop reminders","Students receive details ahead of time, and those who miss one get the replay."]],
-"caps":[["Welcome sequence","Each new student receives joining details in order."],["Payment reminders","Unpaid enrolments are chased kindly."],["Class reminders","Date, time and link go out before each session."],["Missed session follow-up","Absent students get a link to catch up."],["Student question answers","Common questions get a drafted reply."],["Feedback and testimonial requests","Students are asked after the course ends."]],
-"software":["Kajabi","Teachable","Thinkific","Calendly","Stripe"],"common":["Gmail","Zoom","Mailchimp","Google Sheets"],
-"faqs":[["Will it work with Kajabi or Teachable?","Both can be connected in some way, though what's open depends on your plan. I'd check before promising a particular job."],["I teach in person. Does this apply?","Yes. Reminders, payment chasing and waitlists work the same whether the class is online or in a hall."],["Is student data safe?","I keep names and payments in the platform you already use wherever possible. I'd tell you what touches what before building."],["I run workshops with children. Any extra care?","Yes. I'd treat that as more sensitive, send less detail and ask you what you want kept out of the automation."]]},
-
-{"slug":"software-companies","name":"Software companies","title":"Software Company Ops Automation in Brisbane | Rob Atkinson",
-"desc":"Support triage, onboarding and billing chasers eat a software team's week. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
-"h1":"Your developers shouldn't be doing support triage and invoice chasing.",
-"lede":"I'm Rob, 21, in Brisbane. Small software businesses end up with a developer answering support or a founder sorting invoices. I automate the operations work around the product.",
-"pain":"The product is what the business is for, but a lot of days go on sorting inbound requests, onboarding customers by hand and following up payments. Whoever does it is usually the person you'd rather have building.",
-"jobs":[["Support inbox triage","Messages are labelled by type and urgency, with a draft reply for known questions."],["Customer onboarding steps","New customers receive the same steps and checks in the same order."],["Billing and renewals","Failed payments and upcoming renewals trigger a reminder."]],
-"caps":[["Support triage","Emails are sorted and routed to the right person."],["Onboarding checklists","Each new customer is tracked through setup."],["Failed payment notices","Customers hear about a failed charge and how to fix it."],["Renewal reminders","Upcoming renewals get a message and a task."],["Bug report intake","Reports are logged with the details your team needs."],["Weekly ops summary","A short report of tickets, signups and payments."]],
-"software":["HubSpot","Stripe","Slack","Jira","Xero"],"common":["Gmail","Google Workspace","Notion","Google Sheets"],
-"faqs":[["You're 21 and we write software. Why would we use you?","Fair question. I'm not the right fit for your core product. The operations work around it is where I'd help, and I'd tell you quickly if you're better served by tooling you have."],["Will it connect to our stack?","Anything with a login and a documented way in is usually workable. I'd read your tools' documentation with you before promising a job."],["Is customer data safe?","I'd keep it in your own systems and only connect what's needed. Before building I'd write out what touches what, and your team can review it."],["Do you build the product too?","No. I focus on internal admin and operations. Feature work belongs with your developers."]]},
-
-{"slug":"restaurants","name":"Restaurants","title":"Restaurant Admin Automation in Brisbane | Rob Atkinson",
-"desc":"Bookings, supplier orders and staff rosters take restaurant owners' evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two venues.",
-"h1":"Stop answering booking messages and chasing suppliers during service.",
-"lede":"I'm Rob, 21, in Brisbane. A restaurant has bookings arriving on every channel and a kitchen that needs ordering done. I automate the admin around service.",
-"pain":"A venue takes bookings by phone, Instagram message, email and a booking widget, and someone has to keep it all in one diary. Meanwhile the owner orders from suppliers, handles roster changes and chases function enquiries, usually between services.",
-"jobs":[["Booking messages everywhere","Requests from email and messages are logged in one diary."],["Supplier orders","Standing orders are drafted from what's been used."],["Function and catering enquiries","A first reply with your menu and next step goes out the same day."]],
-"caps":[["Booking confirmations and reminders","Guests receive a confirmation, and a reminder with a way to cancel."],["No-show follow-ups","Guests who didn't turn up are contacted, and waitlisted guests fill the gap."],["Function enquiry replies","A quick answer with packages and a form."],["Supplier order drafts","Orders are prepared for you to approve."],["Roster change notices","Staff are told about shift changes."],["Review requests","Diners are asked for a review after a visit."]],
-"software":["Square","Lightspeed","me&u","SevenRooms","Xero"],"common":["Gmail","Google Sheets","Mailchimp","Instagram"],
-"faqs":[["Will it work with Square, Lightspeed, me&u or SevenRooms?","I'd check each. Square and Lightspeed have ways in for other tools. me&u and SevenRooms I'd look at together with what your plan allows."],["I'm too busy to learn new software.","Nothing changes on the floor. The automation runs in the background, and new steps go in one at a time."],["Is guest data safe?","I'd keep guest details in your booking system wherever possible, and tell you what touches what before building anything."],["Can it take bookings?","Your booking system should keep doing that. I'd add the messages around it, such as reminders and gap-filling."]]},
-
-{"slug":"solar-installers","name":"Solar installers","title":"Solar Installer Automation in Brisbane | Rob Atkinson",
-"desc":"Quotes, site-visit scheduling and paperwork chasing slow solar installers. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
-"h1":"Follow up every solar quote and chase every form without doing it by hand.",
-"lede":"I'm Rob, 21, in Brisbane. Solar installs have a long paper trail from quote to switch-on. I build the follow-up for the steps where jobs stall.",
-"pain":"A solar job has a lot of steps between the first enquiry and a working system. Quotes go out and wait, customers need to send bills and photos, and approvals have to be chased. When one step stalls the whole job waits.",
-"jobs":[["Quotes that go quiet","Every quote gets a follow-up until the customer decides."],["Documents and site photos","Customers are asked for bills and photos, and reminded until they arrive."],["Install-day and handover messages","People are told when the crew is coming and what happens next."]],
-"caps":[["Quote follow-ups","Sent quotes are chased on a schedule."],["Document request chasers","Bills, photos and ID are asked for again."],["Site visit scheduling","Customers pick a time and get a reminder."],["Install-day notices","A message goes out the day before, with the crew details."],["Post-install check-ins","Customers hear from you after the switch-on."],["Review requests","Happy customers are asked for a review."]],
-"software":["OpenSolar","simPRO","Tradify","Xero","HubSpot"],"common":["Gmail","Google Sheets","Outlook","Calendly"],
-"faqs":[["Will it work with OpenSolar or simPRO?","Both have ways in that I can look at, although what's open depends on your plan. I'd check before promising a job."],["Do you deal with grid and rebate paperwork?","No. I'd only handle reminders and chasing around it. The compliance forms themselves stay with you."],["Is customer data safe?","I'd keep it in your quoting and job software wherever I can, and I'd tell you what touches what before building."],["We only do a few installs a month. Does it pay off?","It might not. I'd look at where jobs stall and tell you straight."]]},
-
-{"slug":"marketing-agencies","name":"Marketing agencies","title":"Marketing Agency Automation in Brisbane | Rob Atkinson",
-"desc":"Client reporting, approvals and invoice chasing take an agency's hours. Rob Atkinson, Brisbane, automates them. First fortnight free for two agencies.",
-"h1":"Stop building client reports by hand every month.",
-"lede":"I'm Rob, 21, in Brisbane. Agencies sell creative thinking, and staff spend hours on reports, approvals and chasing assets. I automate those so the team can do the work.",
-"pain":"Delivering the work is one part. Then the monthly report has to be built, clients have to approve things, and assets have to be chased. It repeats for every client and eats time that isn't billable.",
-"jobs":[["Monthly client reports","Numbers are pulled together into a draft for the account manager."],["Approvals that stall","Clients are reminded when something is waiting for sign-off."],["Briefs and assets","New clients get a form and a reminder until it's complete."]],
-"caps":[["Report drafts","Figures from your tools gathered into a monthly summary."],["Approval reminders","Clients are nudged on pending sign-offs."],["Client onboarding","Forms and access requests go out in order."],["Content calendar reminders","Teams and clients are told what's due."],["Invoice chasers","Overdue retainers get a reminder."],["Lead follow-up","New enquiries receive a first reply the same day."]],
-"software":["HubSpot","Asana","Slack","Xero","Google Analytics"],"common":["Gmail","Google Sheets","Notion","Meta Business Suite"],
-"faqs":[["Will it connect to our tools?","Most agency tools have documented ways in, so it's usually workable. I'd list what you use and check each one before promising anything."],["Can it write the reports?","It can collect the numbers and draft a summary. An account manager still reads it and adds the judgment."],["Is client data safe?","I'd keep it in your existing tools and accounts where I can. I'd explain what touches what, and where a tool keeps a copy, before building."],["We're a marketing firm. Aren't you competing?","No. I don't do marketing or advertising. I only handle your internal admin."]]},
-
-{"slug":"electricians","name":"Electricians","title":"Electrician Admin Automation in Brisbane | Rob Atkinson",
-"desc":"Quotes, compliance paperwork and invoicing take electricians' evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
-"h1":"Stop writing quotes and chasing invoices when you've finished work.",
-"lede":"I'm Rob, 21, in Brisbane. An electrician finishes the day on site and starts the paperwork at home. I build the follow-up so quotes and invoices keep moving without you.",
-"pain":"Sparkies are on the tools until late, and then the quotes, certificates and invoices wait for the evening. Customers go quiet after a quote, pay late after the job, and ring in the middle of a job to ask when you'll be there.",
-"jobs":[["Quotes and callbacks","Sent quotes are chased until accepted or declined."],["Certificates and paperwork","Customers receive their documents automatically after a job."],["Invoices and payment","Unpaid invoices are reminded, and you see only the stuck ones."]],
-"caps":[["Quote follow-ups","Quotes are chased on a schedule."],["Invoice reminders","Late payers get a polite nudge."],["Customer job updates","A booking confirmation and arrival message."],["Paperwork delivery","Certificates and invoices sent after the job."],["Missed call text-back","An instant message goes to a caller you couldn't answer."],["Review requests","Customers are asked for a Google review."]],
-"software":["ServiceM8","Tradify","simPRO","Fergus","AroFlo"],"common":["Xero","MYOB","Gmail","Google Sheets"],
-"faqs":[["Will it work with ServiceM8, simPRO or Tradify?","ServiceM8, Fergus and simPRO have documented ways in, so they're the easier ones. For Tradify and AroFlo I'd check what your plan allows."],["Can it do the compliance certificates?","No. I'd handle delivering them and the reminders around them. The certificates and regulatory side stay with you."],["Is customer data safe?","I keep it in your job software and email wherever possible, and I'd tell you what touches what before building."],["I'm a one-person business. Is it worth it?","It depends on how much of your evening goes to follow-ups. I'd count with you and say if it won't pay."]]},
-
-{"slug":"insurance-brokers","name":"Insurance brokers","title":"Insurance Broker Automation in Brisbane | Rob Atkinson",
-"desc":"Renewals, document chasing and client updates take brokers' time. Rob Atkinson, Brisbane, automates them. First fortnight free for two brokerages.",
-"h1":"Chase renewals and missing documents without a spreadsheet and a reminder list.",
-"lede":"I'm Rob, 21, in Brisbane. A brokerage depends on renewals arriving on time and clients sending what's needed. I build the reminders so nothing slips between the diary and the inbox.",
-"pain":"A broker's book is full of dates. Renewals approach, clients owe information, and insurers want things back. Tracking it in a spreadsheet works until the week gets busy, and then someone's cover is the thing that slips.",
-"jobs":[["Upcoming renewals","Clients hear well before the date, and you see who hasn't replied."],["Missing information","Requests for details and documents are repeated until complete."],["Claims and policy updates","Clients are told where their claim or change request is up to."]],
-"caps":[["Renewal notices","Clients are contacted ahead of each renewal date."],["Information chasers","Outstanding details are requested again."],["Quote comparison follow-up","Clients with a quote waiting hear from you."],["Claim status messages","Updates go out at each stage."],["Client onboarding","New clients get forms and a checklist."],["Review requests","Satisfied clients are asked for a review."]],
-"software":["Insight","WinBEAT","Xero","HubSpot","Microsoft 365"],"common":["Outlook","Gmail","SharePoint","Excel"],
-"faqs":[["Will it work with Insight or WinBEAT?","I haven't built against either. Broker systems are often closed, so I'd likely work from exports and email. I'd check with you and the vendor first."],["Is client data safe?","Insurance files hold personal and financial details. I'd keep them in your broking system and send only minimal information. I'd explain what touches what before building."],["Can it give advice?","No. It sends reminders and updates you've approved. Advice stays with a licensed person."],["Do I need to change how I record things?","No. I'd work around your system as it is."]]},
-
-{"slug":"recruitment-agencies","name":"Recruitment agencies","title":"Recruitment Agency Automation in Brisbane | Rob Atkinson",
-"desc":"Candidate updates, timesheet chasing and client follow-up fill a recruiter's day. Rob Atkinson, Brisbane, automates them. First fortnight free.",
-"h1":"Update candidates and chase timesheets without a daily to-do list.",
-"lede":"I'm Rob, 21, in Brisbane. A recruiter's day is mostly follow-up: candidates wanting news, clients wanting shortlists and contractors owing timesheets. I automate the repeat messages.",
-"pain":"Candidates apply and then wait. Clients want a shortlist. Contractors forget timesheets, which delays pay and invoicing. Each of those is a message somebody has to remember to send.",
-"jobs":[["Candidates waiting for news","They get a status message at each stage, including a polite no."],["Timesheet chasing","Contractors are reminded until the hours are in."],["Client shortlists and feedback","Clients are asked for feedback after each interview."]],
-"caps":[["Application acknowledgement","Each applicant hears that their details arrived."],["Candidate status updates","A message at each step of the process."],["Timesheet reminders","Contractors are chased until submitted."],["Interview feedback requests","Clients are asked for a reply within a set time."],["Reference check chasers","Referees are asked again if they haven't answered."],["Placement invoice reminders","Overdue fees get a follow-up."]],
-"software":["JobAdder","Bullhorn","Xero","Seek","LinkedIn"],"common":["Outlook","Gmail","Microsoft 365","Google Sheets"],
-"faqs":[["Will it work with JobAdder or Bullhorn?","Both have documented ways in for other tools, though what's open depends on your plan. I'd check before promising a job."],["Is candidate data safe?","Candidate files are personal information. I'd keep them in your recruitment system and email wherever possible. I'd tell you what touches what, and where any tool keeps logs, before building."],["Can it decide who to shortlist?","No. It sends updates and reminders. Choosing candidates stays with your recruiters."],["Will candidates know it's automatic?","Messages come from your email in your tone, and we'd write them together."]]}
+ {
+  "slug": "property-managers",
+  "name": "Property managers",
+  "title": "Property Management Automation in Brisbane | Rob Atkinson",
+  "desc": "Slow replies, repair chasing and bond paperwork eat a property team's week. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
+  "h1": "Stop answering the same tenant and owner emails by hand.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for property managers.",
+  "jobs": [
+   [
+    "Repair requests that sit",
+    "Each request gets a logged acknowledgement, a reminder to the tradie, and a nudge to you if it's been quiet too long."
+   ],
+   [
+    "Applicants left guessing",
+    "Everyone who applies hears where they stand, without you writing forty individual updates."
+   ],
+   [
+    "Owners asking what's happening",
+    "A short status email goes to the owner on a schedule, so they don't have to ring and ask."
+   ]
+  ],
+  "caps": [
+   [
+    "Maintenance request tracker",
+    "New requests land in one list with an owner, a due date and automatic follow-ups."
+   ],
+   [
+    "Application status updates",
+    "Applicants get a message at each stage of the process."
+   ],
+   [
+    "Arrears reminders",
+    "A polite first notice goes out from your arrears report, and you see only the ones that stay unpaid."
+   ],
+   [
+    "Bond and reference chasers",
+    "Anything outstanding gets asked for again until it arrives."
+   ],
+   [
+    "Inspection scheduling notes",
+    "Entry notices and reminders go out ahead of routine inspections."
+   ],
+   [
+    "Owner summary emails",
+    "Rent received, jobs open and what's coming, drafted for you to check and send."
+   ]
+  ],
+  "software": [
+   "PropertyMe",
+   "Console Cloud",
+   "PropertyTree",
+   "REST Professional",
+   "Ailo"
+  ],
+  "common": [
+   "Gmail",
+   "Outlook",
+   "Google Sheets",
+   "Excel"
+  ],
+  "faqs": [
+   [
+    "Will it work with PropertyMe?",
+    "Partly, and I'll be straight about how. PropertyMe only gives its API to approved partners, so I'm not able to plug in directly."
+   ],
+   [
+    "What about Console Cloud, PropertyTree and REST?",
+    "The same approach. I haven't seen a public connection for those either, so I'd start from scheduled report exports and the emails each one sends."
+   ],
+   [
+    "Is tenant and owner data safe?",
+    "I keep the data in your own systems and email wherever I can."
+   ],
+   [
+    "I'm busy at month end. Will this add work?",
+    "The first conversation is a phone call. I'd learn how your team handles requests before changing anything, and new steps go in one at a time so nobody has to learn a new system overnight."
+   ]
+  ]
+ },
+ {
+  "slug": "dentists",
+  "name": "Dentists",
+  "title": "Dental Practice Automation in Brisbane | Rob Atkinson",
+  "desc": "Recall lists, missed appointments and unpaid accounts take front-desk time. Rob Atkinson, Brisbane, automates them. First fortnight free for two practices.",
+  "h1": "Your front desk shouldn't spend the day on recalls and reminders.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for dentists.",
+  "jobs": [
+   [
+    "Overdue recall lists",
+    "Patients due for a check-up get a prompt, and your team sees only the ones who haven't replied."
+   ],
+   [
+    "Missed and unconfirmed appointments",
+    "Confirmations go out ahead of time, and an empty chair triggers a note to the waitlist."
+   ],
+   [
+    "New patient paperwork",
+    "Forms are sent before the visit and chased if they haven't come back."
+   ]
+  ],
+  "caps": [
+   [
+    "Recall reminders",
+    "Check-up and hygiene prompts go out on a schedule you set."
+   ],
+   [
+    "Confirmation follow-ups",
+    "Anyone who hasn't confirmed gets a second nudge before the day."
+   ],
+   [
+    "Waitlist fill",
+    "A cancellation sends a message to patients who asked for an earlier time."
+   ],
+   [
+    "Treatment-plan follow-ups",
+    "Patients who were quoted work and went quiet get a gentle check-in."
+   ],
+   [
+    "Review requests",
+    "A short request goes to patients after a visit, with the ones who had a problem kept for you."
+   ],
+   [
+    "Unpaid account chasers",
+    "Outstanding balances get reminded without a front-desk phone call."
+   ]
+  ],
+  "software": [
+   "Dental4Windows (Centaur)",
+   "Praktika",
+   "Core Practice",
+   "Xero",
+   "MYOB"
+  ],
+  "common": [
+   "Gmail",
+   "Outlook",
+   "Microsoft 365",
+   "Excel"
+  ],
+  "faqs": [
+   [
+    "Will it work with Dental4Windows, Praktika or Core Practice?",
+    "I haven't seen public connections for those, so I'd usually work from exports and from the SMS or recall tool your practice already pays for. I'd check what your plan allows before promising anything."
+   ],
+   [
+    "Is patient data safe?",
+    "Health information is sensitive, so I keep identifiable detail inside your practice system wherever possible. A reminder might only carry a first name, a time and a link."
+   ],
+   [
+    "Do you replace our reception team?",
+    "No. The aim is fewer repeat phone calls for them, so they have more time for the patients in front of them."
+   ],
+   [
+    "What does it cost after the free fortnight?",
+    "I'm taking on two firms for free for the first two weeks. After that it's a paid arrangement, and we agree the price before the fortnight ends, never after."
+   ]
+  ]
+ },
+ {
+  "slug": "accountants",
+  "name": "Accountants",
+  "title": "Accounting Firm Automation in Brisbane | Rob Atkinson",
+  "desc": "Chasing clients for documents, answering status emails and returning calls take hours. Rob Atkinson, Brisbane, automates them. First fortnight free.",
+  "h1": "Stop chasing clients for documents and answering 'where's my return?'",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for accountants.",
+  "jobs": [
+   [
+    "Chasing missing documents",
+    "Each client gets a checklist and a reminder until the bank statements and receipts arrive."
+   ],
+   [
+    "Status questions by phone and email",
+    "Clients see where their return or BAS is up to without ringing the office."
+   ],
+   [
+    "Deadline season pile-ups",
+    "Reminders go out in good time so lodgements don't all land in the last week."
+   ]
+  ],
+  "caps": [
+   [
+    "Document request reminders",
+    "Clients are asked again, politely, for anything still missing."
+   ],
+   [
+    "Return and BAS status updates",
+    "A short message goes out when the job moves a stage."
+   ],
+   [
+    "Lodgement deadline notices",
+    "Clients hear about due dates early, with what you need from them."
+   ],
+   [
+    "Engagement letter follow-up",
+    "Unsigned letters and new-client forms are chased for you."
+   ],
+   [
+    "Overdue invoice reminders",
+    "Unpaid fees get reminded from your own billing system."
+   ],
+   [
+    "Inbox sorting",
+    "Client emails are sorted by type, with draft replies for you to check."
+   ]
+  ],
+  "software": [
+   "Xero",
+   "MYOB",
+   "QuickBooks",
+   "Karbon",
+   "FYI",
+   "Xero Practice Manager"
+  ],
+  "common": [
+   "Gmail",
+   "Outlook",
+   "Dropbox",
+   "OneDrive"
+  ],
+  "faqs": [
+   [
+    "Will it work with Xero Practice Manager, Karbon or FYI?",
+    "Xero is the easiest for me to connect to. For Karbon, FYI and Practice Manager I'd check what each one lets me reach on your plan."
+   ],
+   [
+    "Is client financial data safe?",
+    "I keep it in your own systems and accounts wherever I can, and I'd send links rather than attachments. Before building I'll tell you exactly what touches what, including any tool that keeps a copy."
+   ],
+   [
+    "Can it reply to clients for me?",
+    "It can draft replies for you to check. I wouldn't send anything about tax advice without a person approving it."
+   ],
+   [
+    "I'm mid-tax-season. Is now a bad time?",
+    "Possibly. We'd start with a phone call, and if it makes more sense to wait until things quieten, I'll say so."
+   ]
+  ]
+ },
+ {
+  "slug": "physiotherapists",
+  "name": "Physiotherapists",
+  "title": "Physio Clinic Automation in Brisbane | Rob Atkinson",
+  "desc": "Rebooking, no-shows and unpaid invoices drain a physio clinic's admin time. Rob Atkinson, Brisbane, automates them. First fortnight free for two clinics.",
+  "h1": "Fill the diary without your reception chasing every follow-up.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for physiotherapists.",
+  "jobs": [
+   [
+    "Patients who stop rebooking",
+    "Someone partway through a plan gets a prompt when their next booking is missing."
+   ],
+   [
+    "No-shows and late cancellations",
+    "A same-day gap goes out to your waitlist."
+   ],
+   [
+    "Health fund and invoice follow-up",
+    "Unpaid accounts are reminded without a phone call."
+   ]
+  ],
+  "caps": [
+   [
+    "Rebooking prompts",
+    "Patients without a next appointment get a nudge."
+   ],
+   [
+    "No-show follow-ups",
+    "A friendly message goes out to people who missed a visit."
+   ],
+   [
+    "Waitlist messages",
+    "A cancelled slot is offered to people who asked for an earlier time."
+   ],
+   [
+    "Intake form chasers",
+    "New patients are asked to finish their forms before the first visit."
+   ],
+   [
+    "Review requests",
+    "A short request goes out after a visit, kept private if the patient was unhappy."
+   ],
+   [
+    "Exercise program emails",
+    "Home program details sent after the visit, drafted for the clinician to approve."
+   ]
+  ],
+  "software": [
+   "Cliniko",
+   "Nookal",
+   "Splose",
+   "Xero",
+   "Stripe"
+  ],
+  "common": [
+   "Gmail",
+   "Google Workspace",
+   "Microsoft 365",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "Will it work with Cliniko?",
+    "Yes, there is a documented way in with Cliniko, so it's one of the easier ones. It doesn't push changes out instantly, so some jobs run on a schedule and check for updates."
+   ],
+   [
+    "What about Nookal and Splose?",
+    "Nookal has a documented connection, though I'd test it for reliability first. For Splose I haven't found public documentation, so I'd ask them or work from exports."
+   ],
+   [
+    "Is patient data safe?",
+    "Health information is sensitive. I keep identifiable detail inside your clinic system, send only what's needed such as a first name, a time and a link, and keep clinical notes out of any automation."
+   ],
+   [
+    "Does Cliniko not already send reminders?",
+    "It does, and I wouldn't duplicate that. The extra jobs are the ones it doesn't do for you, such as recalls, rebooking prompts and review requests."
+   ]
+  ]
+ },
+ {
+  "slug": "real-estate-agencies",
+  "name": "Real estate agencies",
+  "title": "Real Estate Agency Automation in Brisbane | Rob Atkinson",
+  "desc": "Enquiries, open-home follow-ups and vendor updates eat agents' days. Rob Atkinson, Brisbane, automates them. First fortnight free for two agencies.",
+  "h1": "Reply to every buyer enquiry before it goes cold.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for real estate agencies.",
+  "jobs": [
+   [
+    "Enquiries that wait for an agent",
+    "A first reply goes out straight away, and the agent gets the details."
+   ],
+   [
+    "Open-home follow-up",
+    "Everyone who signed in hears from you the same day, with the next step."
+   ],
+   [
+    "Weekly vendor updates",
+    "A summary of enquiries and inspections is drafted for the agent to check and send."
+   ]
+  ],
+  "caps": [
+   [
+    "Instant enquiry replies",
+    "Portal and website enquiries get an immediate, accurate first answer."
+   ],
+   [
+    "Open home follow-ups",
+    "Attendees receive a message after each inspection."
+   ],
+   [
+    "Vendor campaign reports",
+    "A weekly update with enquiries and inspection numbers pulled from your system."
+   ],
+   [
+    "Appraisal booking reminders",
+    "Booked appraisals get a confirmation and a reminder."
+   ],
+   [
+    "Contract and paperwork chasers",
+    "Outstanding signatures are asked for again."
+   ],
+   [
+    "Buyer database tagging",
+    "New contacts are tagged by what they're looking for."
+   ]
+  ],
+  "software": [
+   "Rex",
+   "Agentbox",
+   "VaultRE",
+   "Gmail",
+   "HubSpot"
+  ],
+  "common": [
+   "Outlook",
+   "Google Sheets",
+   "Mailchimp",
+   "Slack"
+  ],
+  "faqs": [
+   [
+    "Will it work with Rex, Agentbox or VaultRE?",
+    "Each one handles outside connections differently and I haven't built against them yet."
+   ],
+   [
+    "Will it message buyers without me seeing it?",
+    "Only if you want that. The first version can draft messages for an agent to approve, and we loosen it once you trust it."
+   ],
+   [
+    "Is client data safe?",
+    "I keep contact details in your own CRM and email wherever possible. Before I build anything I'll set out what touches what, so you can say yes or no to each piece."
+   ],
+   [
+    "I sell, I don't manage rentals. Is this still relevant?",
+    "Yes. The jobs here are about sales, enquiries, open homes and vendors, and they're separate from the property management work."
+   ]
+  ]
+ },
+ {
+  "slug": "bookkeepers",
+  "name": "Bookkeepers",
+  "title": "Bookkeeping Business Automation in Brisbane | Rob Atkinson",
+  "desc": "Chasing receipts, bank feeds and late client replies take hours each month. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
+  "h1": "Stop chasing clients for receipts before every BAS.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for bookkeepers.",
+  "jobs": [
+   [
+    "Missing receipts and invoices",
+    "Each client gets a short list of what's outstanding, and a reminder until it's sent."
+   ],
+   [
+    "Unreconciled transactions",
+    "Questions about bank lines go to the client in one tidy message."
+   ],
+   [
+    "Monthly reporting",
+    "A summary is prepared for each client from the numbers already in the file."
+   ]
+  ],
+  "caps": [
+   [
+    "Receipt chasers",
+    "Clients are asked about anything missing on a set schedule."
+   ],
+   [
+    "Bank query batches",
+    "Unclear transactions are grouped into a single question."
+   ],
+   [
+    "Month-end checklists",
+    "Each client's close steps are tracked and shown in one place."
+   ],
+   [
+    "Invoice reminders for your clients",
+    "Their overdue invoices are chased from their own accounting file."
+   ],
+   [
+    "Client onboarding",
+    "New clients receive forms and access steps, and are reminded until done."
+   ],
+   [
+    "Monthly report emails",
+    "A plain-English summary is drafted for you to review."
+   ]
+  ],
+  "software": [
+   "Xero",
+   "MYOB",
+   "QuickBooks",
+   "Dext",
+   "Karbon"
+  ],
+  "common": [
+   "Gmail",
+   "Outlook",
+   "Dropbox",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "Will it work with Xero, MYOB and QuickBooks?",
+    "Xero is the cleanest. QuickBooks has a good way in as well."
+   ],
+   [
+    "Is client data safe?",
+    "I keep it in your accounting software and your email wherever I can, and I'd rather send links than copy figures into another tool. You'd see what touches what before anything is built."
+   ],
+   [
+    "Will clients know it's automated?",
+    "Messages go out from your email in your tone. We'd agree on the wording together, and you can have a draft stage first."
+   ],
+   [
+    "I only have a few clients. Is it worth it?",
+    "Perhaps, perhaps not. If the numbers don't stack up, I'll tell you on the first call."
+   ]
+  ]
+ },
+ {
+  "slug": "coaches",
+  "name": "Coaches",
+  "title": "Coaching Business Automation in Brisbane | Rob Atkinson",
+  "desc": "Discovery calls, session reminders and invoice chasing eat a coach's week. Rob Atkinson, Brisbane, automates them. First fortnight free for two coaches.",
+  "h1": "Spend your week coaching, not scheduling and chasing.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for coaches.",
+  "jobs": [
+   [
+    "Enquiry to booked call",
+    "Someone who asks about coaching is offered times and booked in without a back-and-forth."
+   ],
+   [
+    "Session reminders and no-shows",
+    "Clients get a confirmation and a reminder, with a rebooking link if they miss."
+   ],
+   [
+    "Unpaid invoices",
+    "Reminders go out until the payment lands."
+   ]
+  ],
+  "caps": [
+   [
+    "Discovery call booking",
+    "A new enquiry gets a reply with a booking link."
+   ],
+   [
+    "Session reminders",
+    "Confirmations and reminders go out automatically."
+   ],
+   [
+    "Post-session follow-up",
+    "A recap and next step are sent after each call, drafted for you."
+   ],
+   [
+    "Payment reminders",
+    "Late payments are chased kindly."
+   ],
+   [
+    "Onboarding for new clients",
+    "Forms, agreements and welcome emails go out in order."
+   ],
+   [
+    "Testimonial requests",
+    "Happy clients are asked for a review at the right time."
+   ]
+  ],
+  "software": [
+   "Calendly",
+   "Stripe",
+   "Kajabi",
+   "Xero",
+   "Zoom"
+  ],
+  "common": [
+   "Gmail",
+   "Google Calendar",
+   "Google Sheets",
+   "Notion"
+  ],
+  "faqs": [
+   [
+    "Will it work with Calendly and Stripe?",
+    "Yes, both are common and I can connect to them. Calendly bookings can start a chain of emails, and Stripe payments can trigger or stop reminders."
+   ],
+   [
+    "Will clients feel they're talking to a robot?",
+    "Messages go out from your email in your voice, and we write them together. Anything personal stays with you."
+   ],
+   [
+    "Is client information safe?",
+    "Coaching notes can be private, so I keep them out of any automation unless you ask. I'd explain exactly what each tool can see before building."
+   ],
+   [
+    "I use spreadsheets and a lot of manual steps. Is that a problem?",
+    "No, it's a normal starting point. I'd see how you work first and change one step at a time."
+   ]
+  ]
+ },
+ {
+  "slug": "law-firms",
+  "name": "Law firms",
+  "title": "Law Firm Automation in Brisbane | Rob Atkinson",
+  "desc": "Client updates, document chasing and time entry slow small law firms. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
+  "h1": "Answer 'what's happening with my matter?' without a phone call.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for law firms.",
+  "jobs": [
+   [
+    "Client status calls",
+    "Clients get a plain update when a matter moves a step."
+   ],
+   [
+    "Missing documents and ID",
+    "Requests go out with a checklist and are repeated until complete."
+   ],
+   [
+    "Billing and time entries",
+    "Unpaid invoices get reminded, and gaps in time recording are flagged."
+   ]
+  ],
+  "caps": [
+   [
+    "Matter status updates",
+    "A short message goes to the client at set milestones."
+   ],
+   [
+    "Document request chasers",
+    "Outstanding items are asked for again."
+   ],
+   [
+    "Intake forms",
+    "New clients complete one form, and the details flow into your system."
+   ],
+   [
+    "Appointment reminders",
+    "Consultations get a confirmation and a reminder."
+   ],
+   [
+    "Invoice reminders",
+    "Overdue bills are followed up politely."
+   ],
+   [
+    "Enquiry triage",
+    "New enquiries are sorted by type, with drafts for a person to review."
+   ]
+  ],
+  "software": [
+   "LEAP",
+   "Actionstep",
+   "Smokeball",
+   "Xero",
+   "MYOB"
+  ],
+  "common": [
+   "Outlook",
+   "Microsoft 365",
+   "SharePoint",
+   "Gmail"
+  ],
+  "faqs": [
+   [
+    "Will it work with LEAP, Actionstep or Smokeball?",
+    "I haven't built against them yet. Each has its own rules about outside connections, so I'd check what your plan allows."
+   ],
+   [
+    "Is client confidentiality protected?",
+    "I'd keep matter details in your practice system and send only minimal information, such as a link or a status word. Trust accounts and legal advice stay out of any automation."
+   ],
+   [
+    "Can it give legal advice?",
+    "No. It sends updates and reminders you've approved."
+   ],
+   [
+    "Do I need to tell clients about the automation?",
+    "That's a call for you and your professional obligations, and I'm not a lawyer. I'd keep it simple enough that you can explain it in a sentence."
+   ]
+  ]
+ },
+ {
+  "slug": "independent-shops",
+  "name": "Independent shops",
+  "title": "Independent Shop Automation in Brisbane | Rob Atkinson",
+  "desc": "Stock counts, supplier orders and customer emails take an owner's evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two shops.",
+  "h1": "Stop doing the stock and supplier paperwork after closing.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for independent shops.",
+  "jobs": [
+   [
+    "Reorder and low stock",
+    "A list of what's running low goes to you, or a draft order goes to the supplier."
+   ],
+   [
+    "Supplier invoices",
+    "Details are entered into your accounts from the invoice email."
+   ],
+   [
+    "Customer questions",
+    "Common ones get a draft answer for you to check."
+   ]
+  ],
+  "caps": [
+   [
+    "Low stock alerts",
+    "You hear when a line drops below the level you set."
+   ],
+   [
+    "Draft supplier orders",
+    "A list is built from sales so ordering is a quick check."
+   ],
+   [
+    "Invoice entry",
+    "Supplier bills are read from emails and entered into your accounts."
+   ],
+   [
+    "Gift card and click-and-collect notices",
+    "Customers are told when their order is ready."
+   ],
+   [
+    "Back-in-stock messages",
+    "People who asked are told when an item returns."
+   ],
+   [
+    "Weekly sales summary",
+    "A short report arrives by email without you building it."
+   ]
+  ],
+  "software": [
+   "Square",
+   "Lightspeed",
+   "Shopify",
+   "Xero",
+   "MYOB"
+  ],
+  "common": [
+   "Gmail",
+   "Google Sheets",
+   "Mailchimp",
+   "Excel"
+  ],
+  "faqs": [
+   [
+    "Will it work with Square or Lightspeed?",
+    "Both are common and have ways in for connecting other tools. I'd check what your plan includes, since some features depend on the tier."
+   ],
+   [
+    "I'm a tiny shop. Is this overkill?",
+    "It might be. I'd ask what takes your evenings, and if the answer is a ten-minute job, I'll say it's not worth building."
+   ],
+   [
+    "Is my customer and sales data safe?",
+    "I keep it in your own POS and accounts wherever I can. I'd explain what touches what before anything is built, including any tool that stores a copy."
+   ],
+   [
+    "Will it change how my till works?",
+    "No. Your till and your staff routine stay as they are."
+   ]
+  ]
+ },
+ {
+  "slug": "plumbers",
+  "name": "Plumbers",
+  "title": "Plumber Admin Automation in Brisbane | Rob Atkinson",
+  "desc": "Quotes, job reminders and invoice chasing take plumbers' evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
+  "h1": "Quote and invoice from the van, not the kitchen table at 9pm.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for plumbers.",
+  "jobs": [
+   [
+    "Quotes that go quiet",
+    "Every quote gets a follow-up after a few days until it's accepted or declined."
+   ],
+   [
+    "Unpaid invoices",
+    "Reminders go out so you don't have to ring."
+   ],
+   [
+    "'When are you coming?' calls",
+    "Customers get an on-the-way message and a reminder the day before."
+   ]
+  ],
+  "caps": [
+   [
+    "Quote follow-ups",
+    "Sent quotes are chased on a schedule."
+   ],
+   [
+    "Invoice reminders",
+    "Overdue jobs get a polite reminder."
+   ],
+   [
+    "Booking confirmations",
+    "Customers are confirmed and reminded."
+   ],
+   [
+    "On-my-way messages",
+    "A text goes out when you head to the job."
+   ],
+   [
+    "Review requests",
+    "Happy customers are asked for a Google review after the job."
+   ],
+   [
+    "Missed call replies",
+    "A missed call gets an instant text asking what the job is."
+   ]
+  ],
+  "software": [
+   "ServiceM8",
+   "Tradify",
+   "simPRO",
+   "Fergus",
+   "AroFlo"
+  ],
+  "common": [
+   "Xero",
+   "MYOB",
+   "Gmail",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "Will it work with ServiceM8, Tradify or Fergus?",
+    "ServiceM8, Fergus and simPRO have documented ways in, so they're the easier ones. Tradify and AroFlo I'd check, since what's open can depend on the plan."
+   ],
+   [
+    "I'm one man with a ute. Is it worth it?",
+    "It depends on how many quotes and invoices are going quiet. I'd count them with you on the first call and say so if it won't pay off."
+   ],
+   [
+    "Is customer data safe?",
+    "I keep job and customer details in your job software and email wherever I can. I'd tell you what touches what before building."
+   ],
+   [
+    "Will customers get spammed?",
+    "No. You choose how many messages and when, and we keep them short and useful."
+   ]
+  ]
+ },
+ {
+  "slug": "farm-shops",
+  "name": "Farm shops",
+  "title": "Farm Shop Automation in Brisbane | Rob Atkinson",
+  "desc": "Orders, pickups and stock updates for farm shops are handled by hand. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
+  "h1": "Take orders and pickup messages off your farm shop phone.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for farm shops.",
+  "jobs": [
+   [
+    "'What's in this week?'",
+    "One weekly list goes to your customers by email or text."
+   ],
+   [
+    "Order and pickup confirmation",
+    "Customers are told when an order is received and when it's ready."
+   ],
+   [
+    "Subscription boxes and repeat orders",
+    "Regular customers are reminded and invoiced."
+   ]
+  ],
+  "caps": [
+   [
+    "Weekly availability email",
+    "The list is built from a simple sheet and sent to your subscribers."
+   ],
+   [
+    "Order confirmations",
+    "Customers get a confirmation after ordering."
+   ],
+   [
+    "Pickup-ready messages",
+    "A text goes out when an order is packed."
+   ],
+   [
+    "Repeat order reminders",
+    "Regulars are nudged before the cut-off."
+   ],
+   [
+    "Wholesale invoice reminders",
+    "Cafes and stockists are chased for payment."
+   ],
+   [
+    "Event and market notices",
+    "Customers hear where you'll be this weekend."
+   ]
+  ],
+  "software": [
+   "Shopify",
+   "WooCommerce",
+   "Square",
+   "Xero",
+   "Mailchimp"
+  ],
+  "common": [
+   "Gmail",
+   "Google Sheets",
+   "Stripe",
+   "Facebook Pages"
+  ],
+  "faqs": [
+   [
+    "Will it work with Shopify, WooCommerce or Square?",
+    "Yes, all three can be connected. I'd start with whichever takes your orders now."
+   ],
+   [
+    "I just use a spreadsheet and Facebook. Can you work with that?",
+    "Yes. A shared sheet can drive the weekly email, and I wouldn't ask you to change platforms."
+   ],
+   [
+    "Is customer data safe?",
+    "Customer details stay in your own store, sheet or email wherever I can. I'd explain what touches what before building."
+   ],
+   [
+    "It's seasonal. Can it flex?",
+    "The weekly list is the point, so it changes as your produce does. You'd update one sheet and the rest follows."
+   ]
+  ]
+ },
+ {
+  "slug": "ecommerce-brands",
+  "name": "Ecommerce brands",
+  "title": "Ecommerce Brand Automation in Brisbane | Rob Atkinson",
+  "desc": "Order updates, customer emails and stock reports take online sellers' time. Rob Atkinson, Brisbane, automates them. First fortnight free for two brands.",
+  "h1": "Answer 'where's my order?' before the customer asks.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for ecommerce brands.",
+  "jobs": [
+   [
+    "'Where's my order?' emails",
+    "Customers get shipping updates without writing in."
+   ],
+   [
+    "Returns and exchanges",
+    "Requests get a first reply and a label or instructions."
+   ],
+   [
+    "Abandoned carts and repeat buyers",
+    "A short reminder goes to people who left something behind."
+   ]
+  ],
+  "caps": [
+   [
+    "Shipping update messages",
+    "Customers are told when their order is sent and when it's due."
+   ],
+   [
+    "Return request handling",
+    "The first reply and steps go out automatically."
+   ],
+   [
+    "Abandoned cart reminders",
+    "One or two messages go to people who didn't check out."
+   ],
+   [
+    "Stock level alerts",
+    "You hear when a product is low."
+   ],
+   [
+    "Wholesale invoice reminders",
+    "Stockists are chased on overdue accounts."
+   ],
+   [
+    "Weekly sales report",
+    "Numbers arrive by email without a spreadsheet session."
+   ]
+  ],
+  "software": [
+   "Shopify",
+   "WooCommerce",
+   "Klaviyo",
+   "Stripe",
+   "Xero"
+  ],
+  "common": [
+   "Gmail",
+   "Mailchimp",
+   "Google Sheets",
+   "Slack"
+  ],
+  "faqs": [
+   [
+    "Will it work with Shopify, WooCommerce and Klaviyo?",
+    "Yes, all three are well connected. Often Shopify or WooCommerce already does some of this, so I'd look at what you've switched on before building anything."
+   ],
+   [
+    "Do I need all this if my platform has built-in emails?",
+    "Possibly not. I'd check what's already running and only build what's missing."
+   ],
+   [
+    "Is customer data safe?",
+    "I keep it in your store, your email platform and your accounts wherever I can. I'd tell you what touches what and where a tool stores logs before building."
+   ],
+   [
+    "Will it sound like me?",
+    "We'd write the messages together in your tone, and I can start with drafts you approve."
+   ]
+  ]
+ },
+ {
+  "slug": "course-creators",
+  "name": "Course creators",
+  "title": "Course Creator Automation in Brisbane | Rob Atkinson",
+  "desc": "Enrolments, student questions and class reminders take course creators' time. Rob Atkinson, Brisbane, automates them. First fortnight free.",
+  "h1": "Enrol students and answer the same questions without doing it by hand.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for course creators.",
+  "jobs": [
+   [
+    "Enrolment and payment chasing",
+    "New students get a welcome, and unpaid places are chased."
+   ],
+   [
+    "'Where do I find...?' questions",
+    "Common questions get an answer straight away."
+   ],
+   [
+    "Class and workshop reminders",
+    "Students receive details ahead of time, and those who miss one get the replay."
+   ]
+  ],
+  "caps": [
+   [
+    "Welcome sequence",
+    "Each new student receives joining details in order."
+   ],
+   [
+    "Payment reminders",
+    "Unpaid enrolments are chased kindly."
+   ],
+   [
+    "Class reminders",
+    "Date, time and link go out before each session."
+   ],
+   [
+    "Missed session follow-up",
+    "Absent students get a link to catch up."
+   ],
+   [
+    "Student question answers",
+    "Common questions get a drafted reply."
+   ],
+   [
+    "Feedback and testimonial requests",
+    "Students are asked after the course ends."
+   ]
+  ],
+  "software": [
+   "Kajabi",
+   "Teachable",
+   "Thinkific",
+   "Calendly",
+   "Stripe"
+  ],
+  "common": [
+   "Gmail",
+   "Zoom",
+   "Mailchimp",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "Will it work with Kajabi or Teachable?",
+    "Both can be connected in some way, though what's open depends on your plan. I'd check before promising a particular job."
+   ],
+   [
+    "I teach in person. Does this apply?",
+    "Yes. Reminders, payment chasing and waitlists work the same whether the class is online or in a hall."
+   ],
+   [
+    "Is student data safe?",
+    "I keep names and payments in the platform you already use wherever possible. I'd tell you what touches what before building."
+   ],
+   [
+    "I run workshops with children. Any extra care?",
+    "Yes. I'd treat that as more sensitive, send less detail and ask you what you want kept out of the automation."
+   ]
+  ]
+ },
+ {
+  "slug": "software-companies",
+  "name": "Software companies",
+  "title": "Software Company Ops Automation in Brisbane | Rob Atkinson",
+  "desc": "Support triage, onboarding and billing chasers eat a software team's week. Rob Atkinson, Brisbane, automates them. First fortnight free for two firms.",
+  "h1": "Your developers shouldn't be doing support triage and invoice chasing.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for software companies.",
+  "jobs": [
+   [
+    "Support inbox triage",
+    "Messages are labelled by type and urgency, with a draft reply for known questions."
+   ],
+   [
+    "Customer onboarding steps",
+    "New customers receive the same steps and checks in the same order."
+   ],
+   [
+    "Billing and renewals",
+    "Failed payments and upcoming renewals trigger a reminder."
+   ]
+  ],
+  "caps": [
+   [
+    "Support triage",
+    "Emails are sorted and routed to the right person."
+   ],
+   [
+    "Onboarding checklists",
+    "Each new customer is tracked through setup."
+   ],
+   [
+    "Failed payment notices",
+    "Customers hear about a failed charge and how to fix it."
+   ],
+   [
+    "Renewal reminders",
+    "Upcoming renewals get a message and a task."
+   ],
+   [
+    "Bug report intake",
+    "Reports are logged with the details your team needs."
+   ],
+   [
+    "Weekly ops summary",
+    "A short report of tickets, signups and payments."
+   ]
+  ],
+  "software": [
+   "HubSpot",
+   "Stripe",
+   "Slack",
+   "Jira",
+   "Xero"
+  ],
+  "common": [
+   "Gmail",
+   "Google Workspace",
+   "Notion",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "You're 21 and we write software. Why would we use you?",
+    "Fair question. I'm not the right fit for your core product."
+   ],
+   [
+    "Will it connect to our stack?",
+    "Anything with a login and a documented way in is usually workable. I'd read your tools' documentation with you before promising a job."
+   ],
+   [
+    "Is customer data safe?",
+    "I'd keep it in your own systems and only connect what's needed. Before building I'd write out what touches what, and your team can review it."
+   ],
+   [
+    "Do you build the product too?",
+    "No. I focus on internal admin and operations."
+   ]
+  ]
+ },
+ {
+  "slug": "restaurants",
+  "name": "Restaurants",
+  "title": "Restaurant Admin Automation in Brisbane | Rob Atkinson",
+  "desc": "Bookings, supplier orders and staff rosters take restaurant owners' evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two venues.",
+  "h1": "Stop answering booking messages and chasing suppliers during service.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for restaurants.",
+  "jobs": [
+   [
+    "Booking messages everywhere",
+    "Requests from email and messages are logged in one diary."
+   ],
+   [
+    "Supplier orders",
+    "Standing orders are drafted from what's been used."
+   ],
+   [
+    "Function and catering enquiries",
+    "A first reply with your menu and next step goes out the same day."
+   ]
+  ],
+  "caps": [
+   [
+    "Booking confirmations and reminders",
+    "Guests receive a confirmation, and a reminder with a way to cancel."
+   ],
+   [
+    "No-show follow-ups",
+    "Guests who didn't turn up are contacted, and waitlisted guests fill the gap."
+   ],
+   [
+    "Function enquiry replies",
+    "A quick answer with packages and a form."
+   ],
+   [
+    "Supplier order drafts",
+    "Orders are prepared for you to approve."
+   ],
+   [
+    "Roster change notices",
+    "Staff are told about shift changes."
+   ],
+   [
+    "Review requests",
+    "Diners are asked for a review after a visit."
+   ]
+  ],
+  "software": [
+   "Square",
+   "Lightspeed",
+   "me&u",
+   "SevenRooms",
+   "Xero"
+  ],
+  "common": [
+   "Gmail",
+   "Google Sheets",
+   "Mailchimp",
+   "Instagram"
+  ],
+  "faqs": [
+   [
+    "Will it work with Square, Lightspeed, me&u or SevenRooms?",
+    "I'd check each. Square and Lightspeed have ways in for other tools."
+   ],
+   [
+    "I'm too busy to learn new software.",
+    "Nothing changes on the floor. The automation runs in the background, and new steps go in one at a time."
+   ],
+   [
+    "Is guest data safe?",
+    "I'd keep guest details in your booking system wherever possible, and tell you what touches what before building anything."
+   ],
+   [
+    "Can it take bookings?",
+    "Your booking system should keep doing that. I'd add the messages around it, such as reminders and gap-filling."
+   ]
+  ]
+ },
+ {
+  "slug": "solar-installers",
+  "name": "Solar installers",
+  "title": "Solar Installer Automation in Brisbane | Rob Atkinson",
+  "desc": "Quotes, site-visit scheduling and paperwork chasing slow solar installers. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
+  "h1": "Follow up every solar quote and chase every form without doing it by hand.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for solar installers.",
+  "jobs": [
+   [
+    "Quotes that go quiet",
+    "Every quote gets a follow-up until the customer decides."
+   ],
+   [
+    "Documents and site photos",
+    "Customers are asked for bills and photos, and reminded until they arrive."
+   ],
+   [
+    "Install-day and handover messages",
+    "People are told when the crew is coming and what happens next."
+   ]
+  ],
+  "caps": [
+   [
+    "Quote follow-ups",
+    "Sent quotes are chased on a schedule."
+   ],
+   [
+    "Document request chasers",
+    "Bills, photos and ID are asked for again."
+   ],
+   [
+    "Site visit scheduling",
+    "Customers pick a time and get a reminder."
+   ],
+   [
+    "Install-day notices",
+    "A message goes out the day before, with the crew details."
+   ],
+   [
+    "Post-install check-ins",
+    "Customers hear from you after the switch-on."
+   ],
+   [
+    "Review requests",
+    "Happy customers are asked for a review."
+   ]
+  ],
+  "software": [
+   "OpenSolar",
+   "simPRO",
+   "Tradify",
+   "Xero",
+   "HubSpot"
+  ],
+  "common": [
+   "Gmail",
+   "Google Sheets",
+   "Outlook",
+   "Calendly"
+  ],
+  "faqs": [
+   [
+    "Will it work with OpenSolar or simPRO?",
+    "Both have ways in that I can look at, although what's open depends on your plan. I'd check before promising a job."
+   ],
+   [
+    "Do you deal with grid and rebate paperwork?",
+    "No. I'd only handle reminders and chasing around it."
+   ],
+   [
+    "Is customer data safe?",
+    "I'd keep it in your quoting and job software wherever I can, and I'd tell you what touches what before building."
+   ],
+   [
+    "We only do a few installs a month. Does it pay off?",
+    "It might not. I'd look at where jobs stall and tell you straight."
+   ]
+  ]
+ },
+ {
+  "slug": "marketing-agencies",
+  "name": "Marketing agencies",
+  "title": "Marketing Agency Automation in Brisbane | Rob Atkinson",
+  "desc": "Client reporting, approvals and invoice chasing take an agency's hours. Rob Atkinson, Brisbane, automates them. First fortnight free for two agencies.",
+  "h1": "Stop building client reports by hand every month.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for marketing agencies.",
+  "jobs": [
+   [
+    "Monthly client reports",
+    "Numbers are pulled together into a draft for the account manager."
+   ],
+   [
+    "Approvals that stall",
+    "Clients are reminded when something is waiting for sign-off."
+   ],
+   [
+    "Briefs and assets",
+    "New clients get a form and a reminder until it's complete."
+   ]
+  ],
+  "caps": [
+   [
+    "Report drafts",
+    "Figures from your tools gathered into a monthly summary."
+   ],
+   [
+    "Approval reminders",
+    "Clients are nudged on pending sign-offs."
+   ],
+   [
+    "Client onboarding",
+    "Forms and access requests go out in order."
+   ],
+   [
+    "Content calendar reminders",
+    "Teams and clients are told what's due."
+   ],
+   [
+    "Invoice chasers",
+    "Overdue retainers get a reminder."
+   ],
+   [
+    "Lead follow-up",
+    "New enquiries receive a first reply the same day."
+   ]
+  ],
+  "software": [
+   "HubSpot",
+   "Asana",
+   "Slack",
+   "Xero",
+   "Google Analytics"
+  ],
+  "common": [
+   "Gmail",
+   "Google Sheets",
+   "Notion",
+   "Meta Business Suite"
+  ],
+  "faqs": [
+   [
+    "Will it connect to our tools?",
+    "Most agency tools have documented ways in, so it's usually workable. I'd list what you use and check each one before promising anything."
+   ],
+   [
+    "Can it write the reports?",
+    "It can collect the numbers and draft a summary. An account manager still reads it and adds the judgment."
+   ],
+   [
+    "Is client data safe?",
+    "I'd keep it in your existing tools and accounts where I can. I'd explain what touches what, and where a tool keeps a copy, before building."
+   ],
+   [
+    "We're a marketing firm. Aren't you competing?",
+    "No. I don't do marketing or advertising."
+   ]
+  ]
+ },
+ {
+  "slug": "electricians",
+  "name": "Electricians",
+  "title": "Electrician Admin Automation in Brisbane | Rob Atkinson",
+  "desc": "Quotes, compliance paperwork and invoicing take electricians' evenings. Rob Atkinson, Brisbane, automates them. First fortnight free for two businesses.",
+  "h1": "Stop writing quotes and chasing invoices when you've finished work.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for electricians.",
+  "jobs": [
+   [
+    "Quotes and callbacks",
+    "Sent quotes are chased until accepted or declined."
+   ],
+   [
+    "Certificates and paperwork",
+    "Customers receive their documents automatically after a job."
+   ],
+   [
+    "Invoices and payment",
+    "Unpaid invoices are reminded, and you see only the stuck ones."
+   ]
+  ],
+  "caps": [
+   [
+    "Quote follow-ups",
+    "Quotes are chased on a schedule."
+   ],
+   [
+    "Invoice reminders",
+    "Late payers get a polite nudge."
+   ],
+   [
+    "Customer job updates",
+    "A booking confirmation and arrival message."
+   ],
+   [
+    "Paperwork delivery",
+    "Certificates and invoices sent after the job."
+   ],
+   [
+    "Missed call text-back",
+    "An instant message goes to a caller you couldn't answer."
+   ],
+   [
+    "Review requests",
+    "Customers are asked for a Google review."
+   ]
+  ],
+  "software": [
+   "ServiceM8",
+   "Tradify",
+   "simPRO",
+   "Fergus",
+   "AroFlo"
+  ],
+  "common": [
+   "Xero",
+   "MYOB",
+   "Gmail",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "Will it work with ServiceM8, simPRO or Tradify?",
+    "ServiceM8, Fergus and simPRO have documented ways in, so they're the easier ones. For Tradify and AroFlo I'd check what your plan allows."
+   ],
+   [
+    "Can it do the compliance certificates?",
+    "No. I'd handle delivering them and the reminders around them."
+   ],
+   [
+    "Is customer data safe?",
+    "I keep it in your job software and email wherever possible, and I'd tell you what touches what before building."
+   ],
+   [
+    "I'm a one-person business. Is it worth it?",
+    "It depends on how much of your evening goes to follow-ups. I'd count with you and say if it won't pay."
+   ]
+  ]
+ },
+ {
+  "slug": "insurance-brokers",
+  "name": "Insurance brokers",
+  "title": "Insurance Broker Automation in Brisbane | Rob Atkinson",
+  "desc": "Renewals, document chasing and client updates take brokers' time. Rob Atkinson, Brisbane, automates them. First fortnight free for two brokerages.",
+  "h1": "Chase renewals and missing documents without a spreadsheet and a reminder list.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for insurance brokers.",
+  "jobs": [
+   [
+    "Upcoming renewals",
+    "Clients hear well before the date, and you see who hasn't replied."
+   ],
+   [
+    "Missing information",
+    "Requests for details and documents are repeated until complete."
+   ],
+   [
+    "Claims and policy updates",
+    "Clients are told where their claim or change request is up to."
+   ]
+  ],
+  "caps": [
+   [
+    "Renewal notices",
+    "Clients are contacted ahead of each renewal date."
+   ],
+   [
+    "Information chasers",
+    "Outstanding details are requested again."
+   ],
+   [
+    "Quote comparison follow-up",
+    "Clients with a quote waiting hear from you."
+   ],
+   [
+    "Claim status messages",
+    "Updates go out at each stage."
+   ],
+   [
+    "Client onboarding",
+    "New clients get forms and a checklist."
+   ],
+   [
+    "Review requests",
+    "Satisfied clients are asked for a review."
+   ]
+  ],
+  "software": [
+   "Insight",
+   "WinBEAT",
+   "Xero",
+   "HubSpot",
+   "Microsoft 365"
+  ],
+  "common": [
+   "Outlook",
+   "Gmail",
+   "SharePoint",
+   "Excel"
+  ],
+  "faqs": [
+   [
+    "Will it work with Insight or WinBEAT?",
+    "I haven't built against either. Broker systems are often closed, so I'd likely work from exports and email."
+   ],
+   [
+    "Is client data safe?",
+    "Insurance files hold personal and financial details. I'd keep them in your broking system and send only minimal information."
+   ],
+   [
+    "Can it give advice?",
+    "No. It sends reminders and updates you've approved."
+   ],
+   [
+    "Do I need to change how I record things?",
+    "No. I'd work around your system as it is."
+   ]
+  ]
+ },
+ {
+  "slug": "recruitment-agencies",
+  "name": "Recruitment agencies",
+  "title": "Recruitment Agency Automation in Brisbane | Rob Atkinson",
+  "desc": "Candidate updates, timesheet chasing and client follow-up fill a recruiter's day. Rob Atkinson, Brisbane, automates them. First fortnight free.",
+  "h1": "Update candidates and chase timesheets without a daily to-do list.",
+  "lede": "I'm Rob, 21, Brisbane. I automate the repetitive office work for recruitment agencies.",
+  "jobs": [
+   [
+    "Candidates waiting for news",
+    "They get a status message at each stage, including a polite no."
+   ],
+   [
+    "Timesheet chasing",
+    "Contractors are reminded until the hours are in."
+   ],
+   [
+    "Client shortlists and feedback",
+    "Clients are asked for feedback after each interview."
+   ]
+  ],
+  "caps": [
+   [
+    "Application acknowledgement",
+    "Each applicant hears that their details arrived."
+   ],
+   [
+    "Candidate status updates",
+    "A message at each step of the process."
+   ],
+   [
+    "Timesheet reminders",
+    "Contractors are chased until submitted."
+   ],
+   [
+    "Interview feedback requests",
+    "Clients are asked for a reply within a set time."
+   ],
+   [
+    "Reference check chasers",
+    "Referees are asked again if they haven't answered."
+   ],
+   [
+    "Placement invoice reminders",
+    "Overdue fees get a follow-up."
+   ]
+  ],
+  "software": [
+   "JobAdder",
+   "Bullhorn",
+   "Xero",
+   "Seek",
+   "LinkedIn"
+  ],
+  "common": [
+   "Outlook",
+   "Gmail",
+   "Microsoft 365",
+   "Google Sheets"
+  ],
+  "faqs": [
+   [
+    "Will it work with JobAdder or Bullhorn?",
+    "Both have documented ways in for other tools, though what's open depends on your plan. I'd check before promising a job."
+   ],
+   [
+    "Is candidate data safe?",
+    "Candidate files are personal information. I'd keep them in your recruitment system and email wherever possible."
+   ],
+   [
+    "Can it decide who to shortlist?",
+    "No. It sends updates and reminders."
+   ],
+   [
+    "Will candidates know it's automatic?",
+    "Messages come from your email in your tone, and we'd write them together."
+   ]
+  ]
+ }
 ]
