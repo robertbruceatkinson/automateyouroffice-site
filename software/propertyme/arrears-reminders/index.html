@@ -306,9 +306,11 @@ footer p:first-child{line-height:1.5}
 @media(prefers-reduced-motion:reduce){
  :is(.btn,.gcards a,.tcards a,.chipz a,ul.tl a,.rel a,.vcard,.vlink,.who2 a,.tabl label,details.more>summary,.price details.calc>summary,.caps li,.jobs li,details,.gcards a:after,ul.tl a:after,.rel a:after):not(#x):is(:hover,:active,:focus-visible){transform:none!important}
 }
+/* contrast + line-height (design checker, 11 Dec): chat bubbles 1.5; time stamp on blue bubble was 3.8:1 at .65 opacity. Kept out of the demo rules in visuals.css. */
+.caps li span{line-height:1.5}.pm .m{line-height:1.5}.pm .m.c time{opacity:.9}
 /*v7 visuals layer: loaded after design.css. Tiles, strips, charts, checklists. Static: nothing animates on load or scroll.*/
 /* hero: the four answers on the first phone screen */
-.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
+.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
 .hero .keep{list-style:none;margin:var(--sp2) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:none}
 .hero .keep li{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;background:var(--y);padding:6px 14px;font:800 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
 .hero .keep li:before{content:"\2713";font-weight:900}
@@ -429,14 +431,44 @@ summary{line-height:1.5}
 .grp.tile{padding:var(--sp2);margin-bottom:var(--sp2)}.grp.tile h3{margin-top:0}
 @media(max-width:759px){.hero{padding-bottom:64px}}
 
-.proofline{font:700 17px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+.proofline{font:700 17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+/* demo: phone threads (static, CSS-only tabs; hover lift comes from the .tabl label tokens in design.css) */
+.dlab{max-width:60ch;font-size:var(--t-b);margin:0 0 var(--sp2)}.dlab b{background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin-right:6px}
+.dtabs .tabp{display:grid;border:2px solid var(--ink);border-radius:0 0 var(--r) var(--r);background:#fff;padding:var(--sp3) var(--sp2)}
+.dtabs .tabl label{font-size:16px;padding:8px 6px}
+.dtabs .tabl label{border-bottom:2px solid var(--ink);background:#e3e8f2;color:#4a5266;font-weight:600}
+#d-1:checked~.tabl label[for=d-1],#d-2:checked~.tabl label[for=d-2],#d-3:checked~.tabl label[for=d-3]{background:#fff;color:var(--ink);font-weight:900;border-bottom-color:#fff;box-shadow:inset 0 6px 0 var(--y);transform:none}
+#d-1:focus-visible~.tabl label[for=d-1],#d-2:focus-visible~.tabl label[for=d-2],#d-3:focus-visible~.tabl label[for=d-3]{outline:3px solid var(--acc);outline-offset:2px}
+.dp{grid-area:1/1;visibility:hidden;display:grid;gap:var(--sp3);justify-items:center;align-content:start}
+#d-1:checked~.tabp .dp1,#d-2:checked~.tabp .dp2,#d-3:checked~.tabp .dp3{visibility:visible}
+.phone{width:100%;max-width:340px;border:3px solid var(--ink);border-radius:28px;background:#f4f6fb;overflow:hidden;box-shadow:var(--sh)}
+.ph{background:var(--ink);color:#fff;padding:12px 16px;text-align:center;font:800 16px/1.2 system-ui,sans-serif}.ph small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.pm{display:flex;flex-direction:column;gap:8px;padding:14px 12px 18px}
+.pm p{margin:0;max-width:none}
+.m{max-width:82%!important;padding:9px 12px;border-radius:18px;font:500 16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.m time{display:block;font-size:12px;opacity:.65;margin-top:3px}
+.m.o{align-self:flex-start;background:#fff;border:2px solid var(--ink);border-bottom-left-radius:4px}
+.m.c{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:4px}
+.dev{align-self:center;text-align:center;font:700 13px/1.3 system-ui,sans-serif;color:#2b3242;background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:3px 12px}
+.dside{max-width:46ch;width:100%}.dside h3{font-size:22px;margin:0 0 var(--sp1)}.dside p{margin:0 0 var(--sp1);max-width:none}.dcap b{display:block}
+@media(min-width:760px){.dtabs .tabl label{font-size:17px}.dtabs .tabp{padding:var(--sp4)}.dp{grid-template-columns:340px minmax(0,1fr);gap:var(--sp4);justify-items:start;align-items:center}}
+.pay{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:2px 12px;font-weight:800;text-decoration:underline;margin:2px 0}
+
+/* every box lifts under the pointer (Rob 11 Dec "some of these boxes don't pop up when I drift over them"). test_hover_lift.mjs covers the list. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x),.tabl:has(+.tabp){transition:transform var(--lift-out) var(--ease-lift),box-shadow var(--lift-out) var(--ease-lift)}
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x):hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink);transition-duration:var(--lift-in)}
+ .tabl:has(+.tabp:hover){transform:translateY(-3px);transition-duration:var(--lift-in)}
+ .tabp:not(#x):hover{box-shadow:none}
+ .robbox .tile:not(#x):hover{box-shadow:6px 6px 0 var(--y)}
+ li.tile>a:only-child:not(#x):hover,li.tile>a:only-child:not(#x):active{transform:none;box-shadow:none}
+}
 
 @media(max-width:559px){.caps{grid-template-columns:1fr}}
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need PropertyMe's partner programme?", "acceptedAnswer": {"@type": "Answer", "text": "To read live balances, yes, and PropertyMe decides on each application. The export route avoids that and needs someone to save the report each morning."}}, {"@type": "Question", "name": "Can it text the tenant?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with SMS credits. Email is the default and the message is the same."}}, {"@type": "Question", "name": "What if a tenant replies angry?", "acceptedAnswer": {"@type": "Answer", "text": "Replies go to your inbox as normal mail. Nothing replies on your behalf."}}], "dateModified": "2026-12-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need PropertyMe's partner programme?", "acceptedAnswer": {"@type": "Answer", "text": "To read live balances, yes. PropertyMe judges each application. The export route skips that. Someone must save the report each morning."}}, {"@type": "Question", "name": "Can it text the tenant?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with SMS credits. Email is the default and the message is the same."}}, {"@type": "Question", "name": "What if a tenant replies angry?", "acceptedAnswer": {"@type": "Answer", "text": "Replies go to your inbox as normal mail. Nothing replies for you."}}], "dateModified": "2026-12-11"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "PropertyMe", "item": "https://automateyouroffice.com.au/software/propertyme/"}, {"@type": "ListItem", "position": 3, "name": "Arrears reminders"}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L3YMHWF49K"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L3YMHWF49K",{allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"],a[href*="loom.com"]');if(a){var h=a.getAttribute("href"),c=h.indexOf("loom.com")<0;if(c)gtag("event","contact_click",{method:h.indexOf("sms:")==0?"sms":h.indexOf("tel:")==0?"tel":"email",page_type:location.pathname=="/"?"home":location.pathname.indexOf("/problems/")==0?"problem":"hub",transport_type:"beacon"});gtag("event",h.indexOf("sms:")==0?"text_tap":h.indexOf("tel:")==0?"call_tap":h.indexOf("mailto:")==0?"mailto_tap":"video_tap",{page_path:location.pathname,transport_type:"beacon"})}})</script><style id="em-css">.offer .btn.s{color:#fff;border-color:#fff}.offer .btn.s:hover{background:rgba(255,255,255,.14)}.btn.em{display:none}@media(hover:hover) and (pointer:fine){.btn.em{display:inline-flex}}</style></head>
 <body class="tp">
@@ -460,37 +492,37 @@ summary{line-height:1.5}
    </div>
    <figure class="me"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w, /rob-450.webp 450w, /rob-600.webp 600w" sizes="(max-width:759px) 88px, 420px"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson, Brisbane, smiling in a black polo shirt" fetchpriority="high" decoding="async"></picture></figure>
   </div>
-  <p class="intro">Every rent day leaves a few tenancies behind. I read the tenant balances out of PropertyMe and send the first notice, so you start the week with a short list of people to ring.</p>
+  <p class="intro">Every rent day leaves a few tenants behind. I set it up to read the balances from PropertyMe. It sends the first notice. You start the week with a short list of people to ring.</p>
  </section>
 
  <section>
   <h2>How I connect to PropertyMe</h2>
-  <p>PropertyMe lets outside tools in only by application, at its own discretion and under a commercial agreement. Its partner page lists what can be reached: properties, tenancies, tenant balances, jobs, inspections, tasks, contacts and bills, with some write access. It states a fee starting at A$1,100 plus GST a month and aims to respond within 30 business days. Because of the fee and the application, this route suits an agency that already wants more than one job automated. For a smaller office, a nightly arrears report exported from PropertyMe into a sheet gives me the same list without the application.</p>
+  <p>PropertyMe lets outside tools in by application only. It judges each case itself. It wants a business deal. Its partner page lists what you can reach: properties, tenancies, tenant balances, jobs, inspections, tasks, contacts and bills. Some of it is write access. It states a fee from A$1,100 plus GST a month. It aims to reply within 30 business days.This route has a fee and an application. So it suits an agency that wants more than one job done. A smaller office can export a nightly arrears report from PropertyMe into a sheet. That gives me the same list. There is no application.</p>
  </section>
 
  <section>
   <h2>The steps</h2><ol class="flow f3"><li class="tile"><div><b>Step 1</b><span>Pull the balances, then hold back the sensitive ones</span></div></li><li class="tile"><div><b>Step 2</b><span>Send the first notice, then check the balance again</span></div></li><li class="tile"><div><b>Step 3</b><span>Build your call list</span></div></li></ol>
-  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></i>1. Pull the balances<span>After each rent run, the tenancies showing an unpaid balance and the days behind.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>2. Hold back the sensitive ones<span>Tenancies with a payment plan or a note in your sheet are left out of every send.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></i>3. Send the first notice<span>One short message from your agency number or email, with the amount owing and how to pay.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></i>4. Check the balance again<span>Before any second send, the balance is read again so a tenant who paid overnight hears nothing.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>5. Build your call list<span>Tenancies still behind at the second check land on a list with the tenant&#x27;s phone and the amount, for you to ring.</span></li></ul>
+  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></i>1. Pull the balances<span>After each rent run: tenancies with an unpaid balance, and the days behind.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>2. Hold back the sensitive ones<span>Tenancies with a payment plan or a note in your sheet are left out.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></i>3. Send the first notice<span>One short note from your agency number or email. It gives the amount owing and how to pay.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></i>4. Check the balance again<span>Before any second send, the balance is read again. A tenant who paid overnight hears nothing more.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>5. Build your call list<span>Tenancies still behind at the second check go on a list. It has the tenant&#x27;s phone and the amount, for you to ring.</span></li></ul>
  </section>
 
  <section>
   <h2>Example message</h2>
-  <p class="msg">Hi Marcus, our records show $412 outstanding on the rent for 14 Wattle Court, due last Thursday. If it is paid already, thank you. If something has changed, reply here and the property manager will ring you.</p>
+  <p class="msg">Hi Marcus, our records show $412 unpaid on the rent. It is for 14 Wattle Court, due last Thursday. If it is paid, thank you. If something has changed, reply here. The property manager will ring you.</p>
  </section>
 
  <section>
   <h2>Why the notice stays short</h2>
-  <p>An arrears notice is read on a phone, often by someone already worried about money. The first one gives the amount, the address and one way to answer. Anything about notices to remedy breach, termination or the tribunal is a formal step. That stays with you and your forms, and nothing here sends it.</p>
+  <p>An arrears notice is read on a phone, often by someone already worried about money. The first one gives the amount, the address and one way to answer. Notices to fix a breach, ending a lease and the tribunal are formal steps. Those stay with you and your forms. Nothing here sends them.</p>
  </section>
 
  <section>
   <h2>Where it breaks</h2>
-  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Rent paid by a third party<span>A tenant whose rent is paid by a relative or an agency can show behind for a day or two. The check waits a set number of days before the first send.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Part payments<span>A tenant who paid half shows a smaller balance, so the message quotes what is still owing, not the full rent.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i>Vacating tenants<span>A tenancy with a vacate date and a bond claim in progress is a different conversation, so those are held out of the sends.</span></li></ul>
+  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Rent paid by a third party<span>Some rent is paid by a relative or an agency. That tenant can show behind for a day or two. So it waits a set number of days before the first send.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Part payments<span>A tenant who paid half shows a smaller balance. So the message quotes what is still owing and not the full rent.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i>Vacating tenants<span>A tenancy with a vacate date and a bond claim is a different talk. Those are held out of the sends.</span></li></ul>
  </section>
 
  <section>
   <h2>What stays manual</h2>
-  <p>Whether to ring, agree a payment plan or start formal notices is yours. The automation covers one polite message and the list.</p>
+  <p>Whether to ring, set a payment plan or start formal notices is your call. I cover one polite note and the list.</p>
  </section>
 
  <section>
@@ -498,12 +530,12 @@ summary{line-height:1.5}
   <ul class="rel"><li class="tile"><a href="/software/propertyme/">PropertyMe automation: what is possible</a></li><li class="tile"><a href="/guides/how-to-automate-payment-reminders/">Payment reminders guide</a></li><li class="tile"><a href="/property-managers/">Property managers</a></li><li class="tile"><a href="/">Home</a></li></ul>
  </section>
 
- <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Do I need PropertyMe&#x27;s partner programme?</summary><p>To read live balances, yes, and PropertyMe decides on each application. The export route avoids that and needs someone to save the report each morning.</p></details><details><summary>Can it text the tenant?</summary><p>Yes, with SMS credits. Email is the default and the message is the same.</p></details><details><summary>What if a tenant replies angry?</summary><p>Replies go to your inbox as normal mail. Nothing replies on your behalf.</p></details></section>
+ <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Do I need PropertyMe&#x27;s partner programme?</summary><p>To read live balances, yes. PropertyMe judges each application. The export route skips that. Someone must save the report each morning.</p></details><details><summary>Can it text the tenant?</summary><p>Yes, with SMS credits. Email is the default and the message is the same.</p></details><details><summary>What if a tenant replies angry?</summary><p>Replies go to your inbox as normal mail. Nothing replies for you.</p></details></section>
 
- <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That&#x27;s in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
+ <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask you for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That is in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
 
  <section class="final">
-  <h2>Got a job in the office everyone avoids?</h2>
+  <h2>Got an office job nobody wants to do?</h2>
   <div class="btns">
    <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20software%20propertyme%20arrears%20reminders%20page%29%3A%20I%20run%20a%20property%20management%20office%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob on <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20software%20propertyme%20arrears%20reminders%20page%29">Email me</a>
   </div>

@@ -7,13 +7,13 @@
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#ffffff">
 <script>document.documentElement.classList.add("js")</script><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-<meta name="description" content="A new tenancy needs a bond lodgement, references and identification, and each one stalls for a different reason.">
+<meta name="description" content="A new tenancy needs a bond, references and ID. Each one stalls for its own reason. A chaser asks only for what is still missing.">
 <link rel="canonical" href="https://automateyouroffice.com.au/property-managers/bond-and-reference-chasers/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rob Atkinson">
 <meta property="og:locale" content="en_AU">
 <meta property="og:title" content="Bond and reference chasers for property managers">
-<meta property="og:description" content="A new tenancy needs a bond lodgement, references and identification, and each one stalls for a different reason.">
+<meta property="og:description" content="A new tenancy needs a bond, references and ID. Each one stalls for its own reason. A chaser asks only for what is still missing.">
 <meta property="og:url" content="https://automateyouroffice.com.au/property-managers/bond-and-reference-chasers/">
 <meta property="og:image" content="https://automateyouroffice.com.au/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://automateyouroffice.com.au/og.png">
 <meta name="twitter:title" content="Bond and reference chasers for property managers">
-<meta name="twitter:description" content="A new tenancy needs a bond lodgement, references and identification, and each one stalls for a different reason.">
+<meta name="twitter:description" content="A new tenancy needs a bond, references and ID. Each one stalls for its own reason. A chaser asks only for what is still missing.">
 <style>
 :root{--y:#ffd23f;--bl:#eef3ff;--wm:#fff8e1;--e:cubic-bezier(.22,.61,.36,1);--bg:#fff;--ink:#0b0f1a;--mute:#4a5160;--line:#cfd4de;--acc:#1f4fd1;--acc-d:#1a41ad;--tint:#eef2fd;--dark:#1f4fd1}
 *{box-sizing:border-box}
@@ -306,9 +306,11 @@ footer p:first-child{line-height:1.5}
 @media(prefers-reduced-motion:reduce){
  :is(.btn,.gcards a,.tcards a,.chipz a,ul.tl a,.rel a,.vcard,.vlink,.who2 a,.tabl label,details.more>summary,.price details.calc>summary,.caps li,.jobs li,details,.gcards a:after,ul.tl a:after,.rel a:after):not(#x):is(:hover,:active,:focus-visible){transform:none!important}
 }
+/* contrast + line-height (design checker, 11 Dec): chat bubbles 1.5; time stamp on blue bubble was 3.8:1 at .65 opacity. Kept out of the demo rules in visuals.css. */
+.caps li span{line-height:1.5}.pm .m{line-height:1.5}.pm .m.c time{opacity:.9}
 /*v7 visuals layer: loaded after design.css. Tiles, strips, charts, checklists. Static: nothing animates on load or scroll.*/
 /* hero: the four answers on the first phone screen */
-.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
+.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
 .hero .keep{list-style:none;margin:var(--sp2) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:none}
 .hero .keep li{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;background:var(--y);padding:6px 14px;font:800 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
 .hero .keep li:before{content:"\2713";font-weight:900}
@@ -429,14 +431,44 @@ summary{line-height:1.5}
 .grp.tile{padding:var(--sp2);margin-bottom:var(--sp2)}.grp.tile h3{margin-top:0}
 @media(max-width:759px){.hero{padding-bottom:64px}}
 
-.proofline{font:700 17px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+.proofline{font:700 17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+/* demo: phone threads (static, CSS-only tabs; hover lift comes from the .tabl label tokens in design.css) */
+.dlab{max-width:60ch;font-size:var(--t-b);margin:0 0 var(--sp2)}.dlab b{background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin-right:6px}
+.dtabs .tabp{display:grid;border:2px solid var(--ink);border-radius:0 0 var(--r) var(--r);background:#fff;padding:var(--sp3) var(--sp2)}
+.dtabs .tabl label{font-size:16px;padding:8px 6px}
+.dtabs .tabl label{border-bottom:2px solid var(--ink);background:#e3e8f2;color:#4a5266;font-weight:600}
+#d-1:checked~.tabl label[for=d-1],#d-2:checked~.tabl label[for=d-2],#d-3:checked~.tabl label[for=d-3]{background:#fff;color:var(--ink);font-weight:900;border-bottom-color:#fff;box-shadow:inset 0 6px 0 var(--y);transform:none}
+#d-1:focus-visible~.tabl label[for=d-1],#d-2:focus-visible~.tabl label[for=d-2],#d-3:focus-visible~.tabl label[for=d-3]{outline:3px solid var(--acc);outline-offset:2px}
+.dp{grid-area:1/1;visibility:hidden;display:grid;gap:var(--sp3);justify-items:center;align-content:start}
+#d-1:checked~.tabp .dp1,#d-2:checked~.tabp .dp2,#d-3:checked~.tabp .dp3{visibility:visible}
+.phone{width:100%;max-width:340px;border:3px solid var(--ink);border-radius:28px;background:#f4f6fb;overflow:hidden;box-shadow:var(--sh)}
+.ph{background:var(--ink);color:#fff;padding:12px 16px;text-align:center;font:800 16px/1.2 system-ui,sans-serif}.ph small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.pm{display:flex;flex-direction:column;gap:8px;padding:14px 12px 18px}
+.pm p{margin:0;max-width:none}
+.m{max-width:82%!important;padding:9px 12px;border-radius:18px;font:500 16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.m time{display:block;font-size:12px;opacity:.65;margin-top:3px}
+.m.o{align-self:flex-start;background:#fff;border:2px solid var(--ink);border-bottom-left-radius:4px}
+.m.c{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:4px}
+.dev{align-self:center;text-align:center;font:700 13px/1.3 system-ui,sans-serif;color:#2b3242;background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:3px 12px}
+.dside{max-width:46ch;width:100%}.dside h3{font-size:22px;margin:0 0 var(--sp1)}.dside p{margin:0 0 var(--sp1);max-width:none}.dcap b{display:block}
+@media(min-width:760px){.dtabs .tabl label{font-size:17px}.dtabs .tabp{padding:var(--sp4)}.dp{grid-template-columns:340px minmax(0,1fr);gap:var(--sp4);justify-items:start;align-items:center}}
+.pay{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:2px 12px;font-weight:800;text-decoration:underline;margin:2px 0}
+
+/* every box lifts under the pointer (Rob 11 Dec "some of these boxes don't pop up when I drift over them"). test_hover_lift.mjs covers the list. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x),.tabl:has(+.tabp){transition:transform var(--lift-out) var(--ease-lift),box-shadow var(--lift-out) var(--ease-lift)}
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x):hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink);transition-duration:var(--lift-in)}
+ .tabl:has(+.tabp:hover){transform:translateY(-3px);transition-duration:var(--lift-in)}
+ .tabp:not(#x):hover{box-shadow:none}
+ .robbox .tile:not(#x):hover{box-shadow:6px 6px 0 var(--y)}
+ li.tile>a:only-child:not(#x):hover,li.tile>a:only-child:not(#x):active{transform:none;box-shadow:none}
+}
 
 @media(max-width:559px){.caps{grid-template-columns:1fr}}
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it lodge the bond?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lodgement is a regulated step done by your team. The chaser confirms the money has arrived and lists what is outstanding."}}, {"@type": "Question", "name": "What if an applicant stops answering?", "acceptedAnswer": {"@type": "Answer", "text": "After the last chase the item moves to the manager's list so they can decide whether to move to the next applicant."}}, {"@type": "Question", "name": "Can owners see progress?", "acceptedAnswer": {"@type": "Answer", "text": "A weekly note can say which items are in and which are not, if you want that."}}], "dateModified": "2026-12-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it lodge the bond?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lodging is a step the law sets, and your team does it. The chaser confirms the money has arrived and lists what is unpaid."}}, {"@type": "Question", "name": "What if an applicant stops answering?", "acceptedAnswer": {"@type": "Answer", "text": "After the last chase, the item goes to the manager. They pick the next step."}}, {"@type": "Question", "name": "Can owners see progress?", "acceptedAnswer": {"@type": "Answer", "text": "If you want, a weekly note can say which items are in. It can say which are not."}}], "dateModified": "2026-12-11"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Property managers", "item": "https://automateyouroffice.com.au/property-managers/"}, {"@type": "ListItem", "position": 3, "name": "Bond and reference chasers"}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L3YMHWF49K"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L3YMHWF49K",{allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"],a[href*="loom.com"]');if(a){var h=a.getAttribute("href"),c=h.indexOf("loom.com")<0;if(c)gtag("event","contact_click",{method:h.indexOf("sms:")==0?"sms":h.indexOf("tel:")==0?"tel":"email",page_type:location.pathname=="/"?"home":location.pathname.indexOf("/problems/")==0?"problem":"hub",transport_type:"beacon"});gtag("event",h.indexOf("sms:")==0?"text_tap":h.indexOf("tel:")==0?"call_tap":h.indexOf("mailto:")==0?"mailto_tap":"video_tap",{page_path:location.pathname,transport_type:"beacon"})}})</script><style id="em-css">.offer .btn.s{color:#fff;border-color:#fff}.offer .btn.s:hover{background:rgba(255,255,255,.14)}.btn.em{display:none}@media(hover:hover) and (pointer:fine){.btn.em{display:inline-flex}}</style></head>
 <body class="tp">
@@ -460,7 +492,7 @@ summary{line-height:1.5}
    </div>
    <figure class="me"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w, /rob-450.webp 450w, /rob-600.webp 600w" sizes="(max-width:759px) 88px, 420px"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson, Brisbane, smiling in a black polo shirt" fetchpriority="high" decoding="async"></picture></figure>
   </div>
-  <p class="intro">A new tenancy needs a bond lodgement, references and identification, and each one stalls for a different reason. A chaser asks only for what is still missing, in the order that matters.</p>
+  <p class="intro">A new tenancy needs a bond, references and ID. Each one stalls for its own reason. A chaser asks only for what is still missing. It asks in the order that counts.</p>
  </section>
 
  <section>
@@ -470,22 +502,22 @@ summary{line-height:1.5}
 
  <section>
   <h2>The flow</h2>
-  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>1. Open the checklist<span>Approved applicant, so the checklist starts with the lease start date as the deadline.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></i>2. Chase references first<span>The applicant is asked to nudge their employer or previous agent, with the exact contact we hold.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></i>3. Chase the bond amount<span>Three days before the lease starts, a message gives the amount, the account and the reference to use.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></i>4. Warn the property manager<span>If the bond is missing 24 hours before keys, the manager gets a list item to ring.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></i>5. Close the item<span>A ticked box in the sheet stops all messages for that tenancy.</span></li></ul>
+  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>1. Open the checklist<span>The applicant is approved. So the checklist starts with the lease start date as the deadline.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></i>2. Chase references first<span>The applicant is asked to nudge their boss or last agent. I use the exact contact we hold.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></i>3. Chase the bond amount<span>Three days before the lease starts, a text goes out. It gives the amount, the account and the reference to use.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></i>4. Warn the property manager<span>If the bond is still missing 24 hours before keys, the manager gets an item to ring.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></i>5. Close the item<span>A ticked box in the sheet stops all messages for that tenancy.</span></li></ul>
  </section>
 
  <section>
   <h2>Example message</h2>
-  <p class="msg">Hi Callum, we are still waiting on the rental reference from your last agent. Could you send their email or reply with a contact number? Your lease starts on the 14th, so we need it by Monday to hold the keys for you.</p>
+  <p class="msg">Hi Callum, we are still waiting on the rental reference from your last agent. Could you send their email or reply with a phone number? Your lease starts on the 14th. We need it by Monday to hold the keys for you.</p>
  </section>
 
  <section>
   <h2>Where it breaks</h2>
-  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i>Co-tenants paying separately<span>Two tenants each pay half. The chaser must track both shares, or it will keep asking after one has paid.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Bond paid by a third party<span>A parent or housing agency pays, so the name on the payment does not match the tenant. A person matches it.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></i>Reference from a private landlord<span>There is no agency email to chase. The checklist moves to a phone call for the manager.</span></li></ul>
+  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i>Co-tenants paying separately<span>Two tenants each pay half. The chaser must track both shares. If not, it keeps asking after one has paid.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>Bond paid by a third party<span>A parent or housing agency pays. So the name on the payment does not match the tenant. A person matches it.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></i>Reference from a private landlord<span>There is no agency email to chase. The manager gets a phone call on the checklist.</span></li></ul>
  </section>
 
  <section>
   <h2>What stays manual</h2>
-  <p>Deciding whether a reference is good enough, approving an applicant and lodging the bond with the authority stay with your team. The chaser asks and records what came back.</p>
+  <p>Your team decides if a reference is good enough. It approves an applicant. It lodges the bond with the authority. The chaser asks and notes what came back.</p>
  </section>
 
  <section>
@@ -493,12 +525,12 @@ summary{line-height:1.5}
   <ul class="rel"><li class="tile"><a href="/property-managers/">Property managers automation</a></li><li class="tile"><a href="/guides/how-to-automate-client-onboarding/">Client onboarding guide</a></li><li class="tile"><a href="/software/propertyme/">PropertyMe automation</a></li><li class="tile"><a href="/software/propertytree/">PropertyTree automation</a></li><li class="tile"><a href="/">Home</a></li></ul>
  </section>
 
- <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Does it lodge the bond?</summary><p>No. Lodgement is a regulated step done by your team. The chaser confirms the money has arrived and lists what is outstanding.</p></details><details><summary>What if an applicant stops answering?</summary><p>After the last chase the item moves to the manager&#x27;s list so they can decide whether to move to the next applicant.</p></details><details><summary>Can owners see progress?</summary><p>A weekly note can say which items are in and which are not, if you want that.</p></details></section>
+ <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Does it lodge the bond?</summary><p>No. Lodging is a step the law sets, and your team does it. The chaser confirms the money has arrived and lists what is unpaid.</p></details><details><summary>What if an applicant stops answering?</summary><p>After the last chase, the item goes to the manager. They pick the next step.</p></details><details><summary>Can owners see progress?</summary><p>If you want, a weekly note can say which items are in. It can say which are not.</p></details></section>
 
- <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That&#x27;s in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
+ <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask you for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That is in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
 
  <section class="final">
-  <h2>Got a job in the office everyone avoids?</h2>
+  <h2>Got an office job nobody wants to do?</h2>
   <div class="btns">
    <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20property%20managers%20bond%20and%20reference%20chasers%20page%29%3A%20I%20run%20a%20property%20management%20office%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob on <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20property%20managers%20bond%20and%20reference%20chasers%20page%29">Email me</a>
   </div>

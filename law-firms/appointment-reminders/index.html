@@ -7,13 +7,13 @@
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#ffffff">
 <script>document.documentElement.classList.add("js")</script><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-<meta name="description" content="A booked consultation gets a confirmation straight away and a reminder the day before. The reminder says who they are seeing, where, and what to bring.">
+<meta name="description" content="A booked consult gets a text at once to say it&#x27;s on. It gets a reminder the day before. The reminder says who they see, where, and what to bring.">
 <link rel="canonical" href="https://automateyouroffice.com.au/law-firms/appointment-reminders/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rob Atkinson">
 <meta property="og:locale" content="en_AU">
 <meta property="og:title" content="Appointment reminders for law firms | Rob Atkinson">
-<meta property="og:description" content="A booked consultation gets a confirmation straight away and a reminder the day before. The reminder says who they are seeing, where, and what to bring.">
+<meta property="og:description" content="A booked consult gets a text at once to say it&#x27;s on. It gets a reminder the day before. The reminder says who they see, where, and what to bring.">
 <meta property="og:url" content="https://automateyouroffice.com.au/law-firms/appointment-reminders/">
 <meta property="og:image" content="https://automateyouroffice.com.au/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://automateyouroffice.com.au/og.png">
 <meta name="twitter:title" content="Appointment reminders for law firms | Rob Atkinson">
-<meta name="twitter:description" content="A booked consultation gets a confirmation straight away and a reminder the day before. The reminder says who they are seeing, where, and what to bring.">
+<meta name="twitter:description" content="A booked consult gets a text at once to say it&#x27;s on. It gets a reminder the day before. The reminder says who they see, where, and what to bring.">
 <style>
 :root{--y:#ffd23f;--bl:#eef3ff;--wm:#fff8e1;--e:cubic-bezier(.22,.61,.36,1);--bg:#fff;--ink:#0b0f1a;--mute:#4a5160;--line:#cfd4de;--acc:#1f4fd1;--acc-d:#1a41ad;--tint:#eef2fd;--dark:#1f4fd1}
 *{box-sizing:border-box}
@@ -306,9 +306,11 @@ footer p:first-child{line-height:1.5}
 @media(prefers-reduced-motion:reduce){
  :is(.btn,.gcards a,.tcards a,.chipz a,ul.tl a,.rel a,.vcard,.vlink,.who2 a,.tabl label,details.more>summary,.price details.calc>summary,.caps li,.jobs li,details,.gcards a:after,ul.tl a:after,.rel a:after):not(#x):is(:hover,:active,:focus-visible){transform:none!important}
 }
+/* contrast + line-height (design checker, 11 Dec): chat bubbles 1.5; time stamp on blue bubble was 3.8:1 at .65 opacity. Kept out of the demo rules in visuals.css. */
+.caps li span{line-height:1.5}.pm .m{line-height:1.5}.pm .m.c time{opacity:.9}
 /*v7 visuals layer: loaded after design.css. Tiles, strips, charts, checklists. Static: nothing animates on load or scroll.*/
 /* hero: the four answers on the first phone screen */
-.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
+.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
 .hero .keep{list-style:none;margin:var(--sp2) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:none}
 .hero .keep li{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;background:var(--y);padding:6px 14px;font:800 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
 .hero .keep li:before{content:"\2713";font-weight:900}
@@ -429,14 +431,44 @@ summary{line-height:1.5}
 .grp.tile{padding:var(--sp2);margin-bottom:var(--sp2)}.grp.tile h3{margin-top:0}
 @media(max-width:759px){.hero{padding-bottom:64px}}
 
-.proofline{font:700 17px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+.proofline{font:700 17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+/* demo: phone threads (static, CSS-only tabs; hover lift comes from the .tabl label tokens in design.css) */
+.dlab{max-width:60ch;font-size:var(--t-b);margin:0 0 var(--sp2)}.dlab b{background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin-right:6px}
+.dtabs .tabp{display:grid;border:2px solid var(--ink);border-radius:0 0 var(--r) var(--r);background:#fff;padding:var(--sp3) var(--sp2)}
+.dtabs .tabl label{font-size:16px;padding:8px 6px}
+.dtabs .tabl label{border-bottom:2px solid var(--ink);background:#e3e8f2;color:#4a5266;font-weight:600}
+#d-1:checked~.tabl label[for=d-1],#d-2:checked~.tabl label[for=d-2],#d-3:checked~.tabl label[for=d-3]{background:#fff;color:var(--ink);font-weight:900;border-bottom-color:#fff;box-shadow:inset 0 6px 0 var(--y);transform:none}
+#d-1:focus-visible~.tabl label[for=d-1],#d-2:focus-visible~.tabl label[for=d-2],#d-3:focus-visible~.tabl label[for=d-3]{outline:3px solid var(--acc);outline-offset:2px}
+.dp{grid-area:1/1;visibility:hidden;display:grid;gap:var(--sp3);justify-items:center;align-content:start}
+#d-1:checked~.tabp .dp1,#d-2:checked~.tabp .dp2,#d-3:checked~.tabp .dp3{visibility:visible}
+.phone{width:100%;max-width:340px;border:3px solid var(--ink);border-radius:28px;background:#f4f6fb;overflow:hidden;box-shadow:var(--sh)}
+.ph{background:var(--ink);color:#fff;padding:12px 16px;text-align:center;font:800 16px/1.2 system-ui,sans-serif}.ph small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.pm{display:flex;flex-direction:column;gap:8px;padding:14px 12px 18px}
+.pm p{margin:0;max-width:none}
+.m{max-width:82%!important;padding:9px 12px;border-radius:18px;font:500 16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.m time{display:block;font-size:12px;opacity:.65;margin-top:3px}
+.m.o{align-self:flex-start;background:#fff;border:2px solid var(--ink);border-bottom-left-radius:4px}
+.m.c{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:4px}
+.dev{align-self:center;text-align:center;font:700 13px/1.3 system-ui,sans-serif;color:#2b3242;background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:3px 12px}
+.dside{max-width:46ch;width:100%}.dside h3{font-size:22px;margin:0 0 var(--sp1)}.dside p{margin:0 0 var(--sp1);max-width:none}.dcap b{display:block}
+@media(min-width:760px){.dtabs .tabl label{font-size:17px}.dtabs .tabp{padding:var(--sp4)}.dp{grid-template-columns:340px minmax(0,1fr);gap:var(--sp4);justify-items:start;align-items:center}}
+.pay{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:2px 12px;font-weight:800;text-decoration:underline;margin:2px 0}
+
+/* every box lifts under the pointer (Rob 11 Dec "some of these boxes don't pop up when I drift over them"). test_hover_lift.mjs covers the list. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x),.tabl:has(+.tabp){transition:transform var(--lift-out) var(--ease-lift),box-shadow var(--lift-out) var(--ease-lift)}
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x):hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink);transition-duration:var(--lift-in)}
+ .tabl:has(+.tabp:hover){transform:translateY(-3px);transition-duration:var(--lift-in)}
+ .tabp:not(#x):hover{box-shadow:none}
+ .robbox .tile:not(#x):hover{box-shadow:6px 6px 0 var(--y)}
+ li.tile>a:only-child:not(#x):hover,li.tile>a:only-child:not(#x):active{transform:none;box-shadow:none}
+}
 
 @media(max-width:559px){.caps{grid-template-columns:1fr}}
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can the message mention the legal issue?", "acceptedAnswer": {"@type": "Answer", "text": "I would leave it out. The text says a meeting, the lawyer and the time, so a phone screen never shows the matter."}}, {"@type": "Question", "name": "What about no-shows?", "acceptedAnswer": {"@type": "Answer", "text": "A reply-to-confirm step flags people who have not answered by the morning, and reception can ring them."}}, {"@type": "Question", "name": "Do I need Calendly?", "acceptedAnswer": {"@type": "Answer", "text": "No. A shared calendar works. Calendly is the neatest way to get a cancel or move signal back."}}], "dateModified": "2026-12-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can the message mention the legal issue?", "acceptedAnswer": {"@type": "Answer", "text": "I would leave it out. The text says a meeting, the lawyer and the time. So a phone screen never shows the matter."}}, {"@type": "Question", "name": "What about no-shows?", "acceptedAnswer": {"@type": "Answer", "text": "A reply step flags people who have not answered by morning. Reception can ring them."}}, {"@type": "Question", "name": "Do I need Calendly?", "acceptedAnswer": {"@type": "Answer", "text": "No. A shared calendar works. Calendly is the neatest way to get a cancel or move signal back."}}], "dateModified": "2026-12-11"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Law firms", "item": "https://automateyouroffice.com.au/law-firms/"}, {"@type": "ListItem", "position": 3, "name": "Appointment reminders"}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L3YMHWF49K"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L3YMHWF49K",{allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"],a[href*="loom.com"]');if(a){var h=a.getAttribute("href"),c=h.indexOf("loom.com")<0;if(c)gtag("event","contact_click",{method:h.indexOf("sms:")==0?"sms":h.indexOf("tel:")==0?"tel":"email",page_type:location.pathname=="/"?"home":location.pathname.indexOf("/problems/")==0?"problem":"hub",transport_type:"beacon"});gtag("event",h.indexOf("sms:")==0?"text_tap":h.indexOf("tel:")==0?"call_tap":h.indexOf("mailto:")==0?"mailto_tap":"video_tap",{page_path:location.pathname,transport_type:"beacon"})}})</script><style id="em-css">.offer .btn.s{color:#fff;border-color:#fff}.offer .btn.s:hover{background:rgba(255,255,255,.14)}.btn.em{display:none}@media(hover:hover) and (pointer:fine){.btn.em{display:inline-flex}}</style></head>
 <body class="tp">
@@ -460,32 +492,32 @@ summary{line-height:1.5}
    </div>
    <figure class="me"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w, /rob-450.webp 450w, /rob-600.webp 600w" sizes="(max-width:759px) 88px, 420px"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson, Brisbane, smiling in a black polo shirt" fetchpriority="high" decoding="async"></picture></figure>
   </div>
-  <p class="intro">A booked consultation gets a confirmation straight away and a reminder the day before. The reminder says who they are seeing, where, and what to bring. Changes come back to your team as a clear note.</p>
+  <p class="intro">A booked consult gets a text at once to say it&#x27;s on. It gets a reminder the day before. The reminder says who they see, where, and what to bring. If they change it, your team gets a clear note.</p>
  </section>
 
  <section>
   <h2>What triggers it</h2>
-  <p>Many firms take consultations through a booking page or a calendar. Calendly can tell my check when someone books or cancels, and that is the cleanest start. If bookings are made by phone and typed into the matter system, the trigger is the calendar entry instead, read from your Outlook or Google calendar. Smokeball and Actionstep both have change alerts for matters and tasks, but a plain calendar entry is enough for this job.</p>
+  <p>Many firms take consults through a booking page or a calendar. Calendly can tell my check when someone books or cancels. That is the cleanest start. Some bookings are made by phone and typed in. Then it starts from the calendar entry, read from your Outlook or Google calendar. Smokeball and Actionstep both have change alerts for matters and tasks. But a plain calendar entry is enough here.</p>
  </section>
 
  <section>
   <h2>The flow</h2>
-  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>1. Confirm on booking<span>A message with date, time, address or video link, and the lawyer&#x27;s name.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>2. List what to bring<span>The text depends on the matter type chosen at booking, such as a will, a conveyance or a family matter.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>3. Day-before reminder<span>A second message with a reply option to move the time.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></i>4. Same-morning note for reception<span>A short list of the day&#x27;s consultations with anything flagged.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></i>5. Handle a change<span>A cancel or move reply updates the calendar and tells the fee earner.</span></li></ul>
+  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>1. Confirm on booking<span>A text with the date, time, address or video link. It has the lawyer&#x27;s name too.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>2. List what to bring<span>The text depends on the matter type picked at booking, like a will, a conveyance or a family matter.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>3. Day-before reminder<span>A second message with a way to reply and move the time.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></i>4. Same-morning note for reception<span>A short list of the day&#x27;s consults. Anything odd is flagged.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></i>5. Handle a change<span>A client may reply to cancel or move. The calendar updates and the fee earner is told.</span></li></ul>
  </section>
 
  <section>
   <h2>Example message</h2>
-  <p class="msg">Hi Priya, this is a reminder of your meeting with Ellen at [your business] tomorrow at 2:30pm, level 4, 120 Eagle Street. Please bring photo ID and your lease or contract if you have one. To change the time, reply here or ring [your number].</p>
+  <p class="msg">Hi Priya, this is a reminder of your meeting with Ellen at [your business]. It is tomorrow at 2:30pm, level 4, 120 Eagle Street. Please bring photo ID. Bring your lease or contract if you have one. To change the time, reply here or ring [your number].</p>
  </section>
 
  <section>
   <h2>Where it breaks</h2>
-  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></i>Wrong matter type picked<span>If the client chooses the wrong option, the checklist is wrong. Reception can overwrite the type before the reminder goes.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>Two lawyers, one room<span>A reminder naming the wrong lawyer causes more confusion than none. The name comes from the calendar entry owner.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>Same-day bookings<span>A consultation booked an hour ahead gets the confirmation only, and the day-before message is skipped.</span></li></ul>
+  <ul class="jobs"><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></i>Wrong matter type picked<span>The client may pick the wrong option. Then the checklist is wrong. Reception can change the type before the reminder goes.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></i>Two lawyers, one room<span>A reminder with the wrong lawyer&#x27;s name does more harm than none. The name comes from the calendar entry&#x27;s owner.</span></li><li class="tile"><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></i>Same-day bookings<span>A consult booked an hour ahead gets only the first text. The day-before message is skipped.</span></li></ul>
  </section>
 
  <section>
   <h2>What stays manual</h2>
-  <p>Deciding whether the firm can act, conflict checks and anything said in the consultation stay with the lawyers. Messages carry the time, place and what to bring, never details of the legal problem.</p>
+  <p>The lawyers decide if the firm can act. They run conflict checks. They handle anything said in the consult. Messages carry the time, place and what to bring. They never say what the legal problem is.</p>
  </section>
 
  <section>
@@ -493,12 +525,12 @@ summary{line-height:1.5}
   <ul class="rel"><li class="tile"><a href="/law-firms/">Law firms automation</a></li><li class="tile"><a href="/guides/how-to-automate-appointment-reminders/">Appointment reminders guide</a></li><li class="tile"><a href="/software/calendly/">Calendly automation</a></li><li class="tile"><a href="/software/outlook/">Outlook automation</a></li><li class="tile"><a href="/software/google-sheets/">Google Sheets automation</a></li><li class="tile"><a href="/">Home</a></li></ul>
  </section>
 
- <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Can the message mention the legal issue?</summary><p>I would leave it out. The text says a meeting, the lawyer and the time, so a phone screen never shows the matter.</p></details><details><summary>What about no-shows?</summary><p>A reply-to-confirm step flags people who have not answered by the morning, and reception can ring them.</p></details><details><summary>Do I need Calendly?</summary><p>No. A shared calendar works. Calendly is the neatest way to get a cancel or move signal back.</p></details></section>
+ <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Can the message mention the legal issue?</summary><p>I would leave it out. The text says a meeting, the lawyer and the time. So a phone screen never shows the matter.</p></details><details><summary>What about no-shows?</summary><p>A reply step flags people who have not answered by morning. Reception can ring them.</p></details><details><summary>Do I need Calendly?</summary><p>No. A shared calendar works. Calendly is the neatest way to get a cancel or move signal back.</p></details></section>
 
- <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That&#x27;s in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
+ <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask you for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That is in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
 
  <section class="final">
-  <h2>Got a job in the office everyone avoids?</h2>
+  <h2>Got an office job nobody wants to do?</h2>
   <div class="btns">
    <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20law%20firms%20appointment%20reminders%20page%29%3A%20I%20run%20a%20law%20firm%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob on <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20law%20firms%20appointment%20reminders%20page%29">Email me</a>
   </div>

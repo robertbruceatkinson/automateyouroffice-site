@@ -307,9 +307,11 @@ footer p:first-child{line-height:1.5}
 @media(prefers-reduced-motion:reduce){
  :is(.btn,.gcards a,.tcards a,.chipz a,ul.tl a,.rel a,.vcard,.vlink,.who2 a,.tabl label,details.more>summary,.price details.calc>summary,.caps li,.jobs li,details,.gcards a:after,ul.tl a:after,.rel a:after):not(#x):is(:hover,:active,:focus-visible){transform:none!important}
 }
+/* contrast + line-height (design checker, 11 Dec): chat bubbles 1.5; time stamp on blue bubble was 3.8:1 at .65 opacity. Kept out of the demo rules in visuals.css. */
+.caps li span{line-height:1.5}.pm .m{line-height:1.5}.pm .m.c time{opacity:.9}
 /*v7 visuals layer: loaded after design.css. Tiles, strips, charts, checklists. Static: nothing animates on load or scroll.*/
 /* hero: the four answers on the first phone screen */
-.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
+.hero .assure{margin:var(--sp1) 0 0;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none}
 .hero .keep{list-style:none;margin:var(--sp2) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:none}
 .hero .keep li{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;background:var(--y);padding:6px 14px;font:800 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
 .hero .keep li:before{content:"\2713";font-weight:900}
@@ -430,7 +432,37 @@ summary{line-height:1.5}
 .grp.tile{padding:var(--sp2);margin-bottom:var(--sp2)}.grp.tile h3{margin-top:0}
 @media(max-width:759px){.hero{padding-bottom:64px}}
 
-.proofline{font:700 17px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+.proofline{font:700 17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:none;margin:0}.proofline a{color:var(--ink)}
+/* demo: phone threads (static, CSS-only tabs; hover lift comes from the .tabl label tokens in design.css) */
+.dlab{max-width:60ch;font-size:var(--t-b);margin:0 0 var(--sp2)}.dlab b{background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin-right:6px}
+.dtabs .tabp{display:grid;border:2px solid var(--ink);border-radius:0 0 var(--r) var(--r);background:#fff;padding:var(--sp3) var(--sp2)}
+.dtabs .tabl label{font-size:16px;padding:8px 6px}
+.dtabs .tabl label{border-bottom:2px solid var(--ink);background:#e3e8f2;color:#4a5266;font-weight:600}
+#d-1:checked~.tabl label[for=d-1],#d-2:checked~.tabl label[for=d-2],#d-3:checked~.tabl label[for=d-3]{background:#fff;color:var(--ink);font-weight:900;border-bottom-color:#fff;box-shadow:inset 0 6px 0 var(--y);transform:none}
+#d-1:focus-visible~.tabl label[for=d-1],#d-2:focus-visible~.tabl label[for=d-2],#d-3:focus-visible~.tabl label[for=d-3]{outline:3px solid var(--acc);outline-offset:2px}
+.dp{grid-area:1/1;visibility:hidden;display:grid;gap:var(--sp3);justify-items:center;align-content:start}
+#d-1:checked~.tabp .dp1,#d-2:checked~.tabp .dp2,#d-3:checked~.tabp .dp3{visibility:visible}
+.phone{width:100%;max-width:340px;border:3px solid var(--ink);border-radius:28px;background:#f4f6fb;overflow:hidden;box-shadow:var(--sh)}
+.ph{background:var(--ink);color:#fff;padding:12px 16px;text-align:center;font:800 16px/1.2 system-ui,sans-serif}.ph small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.pm{display:flex;flex-direction:column;gap:8px;padding:14px 12px 18px}
+.pm p{margin:0;max-width:none}
+.m{max-width:82%!important;padding:9px 12px;border-radius:18px;font:500 16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.m time{display:block;font-size:12px;opacity:.65;margin-top:3px}
+.m.o{align-self:flex-start;background:#fff;border:2px solid var(--ink);border-bottom-left-radius:4px}
+.m.c{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:4px}
+.dev{align-self:center;text-align:center;font:700 13px/1.3 system-ui,sans-serif;color:#2b3242;background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:3px 12px}
+.dside{max-width:46ch;width:100%}.dside h3{font-size:22px;margin:0 0 var(--sp1)}.dside p{margin:0 0 var(--sp1);max-width:none}.dcap b{display:block}
+@media(min-width:760px){.dtabs .tabl label{font-size:17px}.dtabs .tabp{padding:var(--sp4)}.dp{grid-template-columns:340px minmax(0,1fr);gap:var(--sp4);justify-items:start;align-items:center}}
+.pay{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:2px 12px;font-weight:800;text-decoration:underline;margin:2px 0}
+
+/* every box lifts under the pointer (Rob 11 Dec "some of these boxes don't pop up when I drift over them"). test_hover_lift.mjs covers the list. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x),.tabl:has(+.tabp){transition:transform var(--lift-out) var(--ease-lift),box-shadow var(--lift-out) var(--ease-lift)}
+ :is(main .tile,.stat,.hero .keep li,.chips li,p.msg,.price>p.cp:has(>a),details.fee p.cp,form.cf,figure.chart,.phone,p.ex,.tabp):not(#x):hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink);transition-duration:var(--lift-in)}
+ .tabl:has(+.tabp:hover){transform:translateY(-3px);transition-duration:var(--lift-in)}
+ .tabp:not(#x):hover{box-shadow:none}
+ .robbox .tile:not(#x):hover{box-shadow:6px 6px 0 var(--y)}
+ li.tile>a:only-child:not(#x):hover,li.tile>a:only-child:not(#x):active{transform:none;box-shadow:none}
+}
 
 @media(max-width:559px){.caps{grid-template-columns:1fr}}
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
@@ -496,10 +528,10 @@ summary{line-height:1.5}
 
  <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Can the order status update after the deposit is matched?</summary><p>The automation can send a message and a task. Whether the software changes the status itself depends on what its connection allows.</p></details><details><summary>What if a customer overpays?</summary><p>The extra is flagged on the order for you to refund or hold against the balance. The automation does not decide.</p></details></section>
 
- <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That&#x27;s in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
+ <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask you for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That is in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
 
  <section class="final">
-  <h2>Got a job in the office everyone avoids?</h2>
+  <h2>Got an office job nobody wants to do?</h2>
   <div class="btns">
    <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20match%20customer%20deposits%20to%20sales%20orders%20in%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob on <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20how%20do%20i%20match%20customer%20deposits%20to%20sales%20orders%20in%20myob%20page%29">Email me</a>
   </div>
