@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found | Rob Atkinson</title><meta name="robots" content="noindex"><link rel="icon" href="data:,"><meta name="theme-color" content="#ffffff">
+<title>Page not found | Automate Your Office</title><meta name="robots" content="noindex"><link rel="icon" href="data:,"><meta name="theme-color" content="#ffffff">
 <style>
 :root{--y:#ffd23f;--bl:#eef3ff;--wm:#fff8e1;--e:cubic-bezier(.22,.61,.36,1);--bg:#fff;--ink:#0b0f1a;--mute:#4a5160;--line:#cfd4de;--acc:#1f4fd1;--acc-d:#1a41ad;--tint:#eef2fd;--dark:#1f4fd1}
 *{box-sizing:border-box}
@@ -441,11 +441,78 @@ summary{line-height:1.5}
  li.tile>a:only-child:not(#x):hover,li.tile>a:only-child:not(#x):active{transform:none;box-shadow:none}
 }
 
+/* Keep the action and approval promise together on small screens. */
+.hero .keep{display:grid;gap:5px;margin:18px 0 0}
+.hero .keep li{border:0;background:transparent;border-radius:0;padding:0;display:flex;align-items:baseline;gap:10px;font-weight:650;line-height:1.5}
+.hero .keep li:before{color:#1647bf;font-weight:850}
+@media(max-width:759px){
+ .hero .me img{width:64px;height:64px}
+ .hero .hgrid{gap:16px}
+ .hero h1{margin-bottom:12px}
+ .hero .btns{margin-top:18px}
+ .hero .keep li{font-size:16px}
+}
+@media(max-width:359px){
+ .hero .me img{width:48px;height:48px}
+ .hero .keep li{font-size:15px;gap:6px}
+ .hero .lede{font-size:17px}
+}
+
+@media(max-width:374px){
+ .hero .btns .btn.p span span{display:none}
+ .hero .btns .btn.p{font-size:18px}
+}
+@media(min-width:760px){
+ .hero .btns .btn.em{display:inline-flex!important;grid-column:1 / -1;grid-row:2;justify-self:start;padding:0;border:0;box-shadow:none;background:transparent;color:#143da5;font-size:18px;font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+ .hero .btns .btn.call{grid-row:1;grid-column:2}
+ .hero .btns .btn.p{padding:0 16px}
+}
+@media(min-width:760px) and (max-width:975px){
+ .hero .btns .btn.p{font-size:18px;padding:0 10px}
+}
+@media(max-width:559px){
+ main .btns a.btn.p,main .btns a.btn.s,main .btns a#cm.btn.s,.pm p.dev{line-height:1.5}
+}
+
+@media(max-width:650px){.top .mn{display:flex;gap:8px 15px;flex-wrap:wrap;order:3;flex-basis:100%}}
+@media(max-width:374px){.top .mn{gap:8px;font-size:15px;justify-content:space-between}}
+
+/* Both builders share the same image box and type scale. */
+.top .brand{font-size:clamp(15px,2vw,18px);font-weight:800;letter-spacing:-.035em;text-decoration:none;color:var(--ink);line-height:1.2}
+.top .brand:hover{text-decoration:underline;text-underline-offset:4px}
+.hero .duo,.robbox .duo,.work-head .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin:0;align-items:start;min-width:0}
+.duo figure,.duo picture{margin:0;display:block;min-width:0}
+.duo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 27%;border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--y),5px 5px 0 2px var(--ink)}
+.duo figcaption{margin:16px 0 0;text-align:center;font-size:clamp(15px,1.4vw,19px);font-weight:750;line-height:1.5;letter-spacing:-.03em}
+main .hero .hgrid{grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:clamp(26px,4vw,58px)}
+main .hero h1{font-size:clamp(40px,6.4vw,76px);text-wrap:balance}
+main .work-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,68px)}
+main .work-head h1{font-size:clamp(42px,6vw,78px)}
+main .robbox .duo{max-width:340px;width:100%;color:white}
+.robbox .duo img{aspect-ratio:1;box-shadow:none;border-color:white}
+.robbox .duo figcaption{margin-top:6px;color:white}
+.robbox .team-brief{color:white;max-width:57ch;margin:0;line-height:1.5}
+@media(min-width:760px) and (max-width:960px){
+ .hero .btns .btn.p span span{display:none}
+ .top .mn{gap:12px}
+}
+@media(max-width:759px){
+ main .hero .hgrid,main .work-head{grid-template-columns:1fr;gap:16px}
+ main .hero h1{font-size:clamp(32px,9.4vw,44px)}
+ .hero .duo,.work-head .duo{order:-1;width:min(100%,300px);gap:14px}
+ .hero .duo figure,.work-head .duo figure{display:flex;align-items:center;gap:10px}
+ .hero .duo figcaption,.work-head .duo figcaption{margin:0;text-align:left;font-size:15px;line-height:1.5}
+ .hero .duo img,.work-head .duo img{width:clamp(50px,15vw,66px);height:clamp(50px,15vw,66px);aspect-ratio:1;border-radius:50%;box-shadow:3px 3px 0 var(--y)}
+ .hero .duo picture,.work-head .duo picture{flex:none}
+ .top .brand{font-size:16px}
+}
+@media(max-width:369px){.top .brand{font-size:14px}.top a[href^="tel"]{font-size:14px}.top{column-gap:5px}}
+
 @media(max-width:559px){.caps{grid-template-columns:1fr}}
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-L3YMHWF49K"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L3YMHWF49K",{allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"],a[href*="loom.com"]');if(a){var h=a.getAttribute("href"),c=h.indexOf("loom.com")<0;if(c)gtag("event","contact_click",{method:h.indexOf("sms:")==0?"sms":h.indexOf("tel:")==0?"tel":"email",page_type:location.pathname=="/"?"home":location.pathname.indexOf("/problems/")==0?"problem":"hub",transport_type:"beacon"});gtag("event",h.indexOf("sms:")==0?"text_tap":h.indexOf("tel:")==0?"call_tap":h.indexOf("mailto:")==0?"mailto_tap":"video_tap",{page_path:location.pathname,transport_type:"beacon"})}})</script></head>
-<body class="tp"><div class="wrap"><header class="top"><span>Rob Atkinson</span><nav class="mn" aria-label="Main"><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">How it works</a></nav><a href="tel:0450316345">0450 316 345</a></header>
+<body class="tp"><div class="wrap"><header class="top"><a class="brand" href="/">Automate Your Office</a><nav class="mn" aria-label="Main"><a href="/portfolio/">Work</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">How it works</a></nav><a href="tel:0450316345">0450 316 345</a></header>
 <main id="main"><section class="hero"><h1>That page is not here.</h1>
 <p class="lede">The link may be old. Start from the <a href="/">home page</a>, pick your trade below, or text Rob on <a href="sms:0450316345">0450 316 345</a>.</p>
 <ul class="rel"><li><a href="/property-managers/">Property managers</a></li><li><a href="/dentists/">Dentists</a></li><li><a href="/accountants/">Accountants</a></li><li><a href="/physiotherapists/">Physiotherapists</a></li><li><a href="/real-estate-agencies/">Real estate agencies</a></li><li><a href="/bookkeepers/">Bookkeepers</a></li><li><a href="/coaches/">Coaches</a></li><li><a href="/law-firms/">Law firms</a></li><li><a href="/independent-shops/">Independent shops</a></li><li><a href="/plumbers/">Plumbers</a></li><li><a href="/farm-shops/">Farm shops</a></li><li><a href="/ecommerce-brands/">Ecommerce brands</a></li><li><a href="/course-creators/">Course creators</a></li><li><a href="/software-companies/">Software companies</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/solar-installers/">Solar installers</a></li><li><a href="/marketing-agencies/">Marketing agencies</a></li><li><a href="/electricians/">Electricians</a></li><li><a href="/insurance-brokers/">Insurance brokers</a></li><li><a href="/recruitment-agencies/">Recruitment agencies</a></li></ul></section></main>
@@ -454,4 +521,4 @@ summary{line-height:1.5}
   <p>automateyouroffice.com.au</p>
   <p><a href="/guides/">Guides</a> | <a href="/software/">Software</a> | <a href="/tools/">Tools</a> | <a href="/problems/">Problems</a> | <a href="/research/brisbane-customer-complaints/">Research</a></p>
  <p><a href="/pricing/">Pricing</a> | <a href="/terms/">Terms</a> | <a href="/about/">About</a> | <a href="/how-it-works/">How it works</a> | <a href="/office-task-check/">Office task check</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
-</footer></div><div class="bar"><a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20home%20page%29%3A%20I%20run%20a%20small%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div></body></html>
+</footer></div><div class="bar"><a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20home%20page%29%3A%20I%20run%20a%20small%20business%20and%20I%27d%20like%20to%20automate%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div></body></html>
