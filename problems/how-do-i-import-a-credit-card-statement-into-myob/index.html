@@ -464,18 +464,54 @@ summary{line-height:1.5}
  li.tile>a:only-child:not(#x):hover,li.tile>a:only-child:not(#x):active{transform:none;box-shadow:none}
 }
 
+/* Keep the action and approval promise together on small screens. */
+.hero .keep{display:grid;gap:5px;margin:18px 0 0}
+.hero .keep li{border:0;background:transparent;border-radius:0;padding:0;display:flex;align-items:baseline;gap:10px;font-weight:650;line-height:1.5}
+.hero .keep li:before{color:#1647bf;font-weight:850}
+@media(max-width:759px){
+ .hero .me img{width:64px;height:64px}
+ .hero .hgrid{gap:16px}
+ .hero h1{margin-bottom:12px}
+ .hero .btns{margin-top:18px}
+ .hero .keep li{font-size:16px}
+}
+@media(max-width:359px){
+ .hero .me img{width:48px;height:48px}
+ .hero .keep li{font-size:15px;gap:6px}
+ .hero .lede{font-size:17px}
+}
+
+@media(max-width:374px){
+ .hero .btns .btn.p span span{display:none}
+ .hero .btns .btn.p{font-size:18px}
+}
+@media(min-width:760px){
+ .hero .btns .btn.em{display:inline-flex!important;grid-column:1 / -1;grid-row:2;justify-self:start;padding:0;border:0;box-shadow:none;background:transparent;color:#143da5;font-size:18px;font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+ .hero .btns .btn.call{grid-row:1;grid-column:2}
+ .hero .btns .btn.p{padding:0 16px}
+}
+@media(min-width:760px) and (max-width:975px){
+ .hero .btns .btn.p{font-size:18px;padding:0 10px}
+}
+@media(max-width:559px){
+ main .btns a.btn.p,main .btns a.btn.s,main .btns a#cm.btn.s,.pm p.dev{line-height:1.5}
+}
+
+@media(max-width:650px){.top .mn{display:flex;gap:8px 15px;flex-wrap:wrap;order:3;flex-basis:100%}}
+@media(max-width:374px){.top .mn{gap:8px;font-size:15px;justify-content:space-between}}
+
 @media(max-width:559px){.caps{grid-template-columns:1fr}}
 .tp h1{max-width:20ch;font-size:clamp(32px,6.4vw,58px)}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it load the file for me?", "acceptedAnswer": {"@type": "Answer", "text": "It prepares and checks the file. You press import in MYOB, so you stay in control."}}, {"@type": "Question", "name": "What if my bank changes the file layout?", "acceptedAnswer": {"@type": "Answer", "text": "The system notices an unexpected column and stops. It will not guess, so nothing goes in wrong."}}], "dateModified": "2026-12-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it load the file for me?", "acceptedAnswer": {"@type": "Answer", "text": "It prepares and checks the file. You press import in MYOB, so you stay in control."}}, {"@type": "Question", "name": "What if my bank changes the file layout?", "acceptedAnswer": {"@type": "Answer", "text": "The system notices an unexpected column and stops. It will not guess, so nothing goes in wrong."}}], "dateModified": "2026-12-14"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://automateyouroffice.com.au/problems/"}, {"@type": "ListItem", "position": 3, "name": "How do I import a credit card statement into MYO"}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L3YMHWF49K"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L3YMHWF49K",{allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"],a[href*="loom.com"]');if(a){var h=a.getAttribute("href"),c=h.indexOf("loom.com")<0;if(c)gtag("event","contact_click",{method:h.indexOf("sms:")==0?"sms":h.indexOf("tel:")==0?"tel":"email",page_type:location.pathname=="/"?"home":location.pathname.indexOf("/problems/")==0?"problem":"hub",transport_type:"beacon"});gtag("event",h.indexOf("sms:")==0?"text_tap":h.indexOf("tel:")==0?"call_tap":h.indexOf("mailto:")==0?"mailto_tap":"video_tap",{page_path:location.pathname,transport_type:"beacon"})}})</script><style id="em-css">.offer .btn.s{color:#fff;border-color:#fff}.offer .btn.s:hover{background:rgba(255,255,255,.14)}.btn.em{display:none}@media(hover:hover) and (pointer:fine){.btn.em{display:inline-flex}}</style></head>
 <body class="tp">
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
- <header class="top"><span>Rob Atkinson</span><nav class="mn" aria-label="Main"><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">How it works</a></nav><a href="tel:0450316345">0450 316 345</a></header>
+ <header class="top"><span>Rob Atkinson</span><nav class="mn" aria-label="Main"><a href="/portfolio/">Work</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">How it works</a></nav><a href="tel:0450316345">0450 316 345</a></header>
  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/problems/">Problems</a> / <span aria-current="page">How do I import a credit card statement into MYO</span></nav>
  <main id="main">
 
@@ -483,10 +519,10 @@ summary{line-height:1.5}
   <div class="hgrid">
    <div class="htxt">
     <h1>How do I import a credit card statement into MYOB</h1>
-    <p class="lede">For Brisbane small firms.</p>
-    <ul class="keep"><li>You keep 70%</li><li>Jobs worth $500+ a month</li><li>First fortnight free</li></ul>
+    <p class="lede">Brisbane · Office automation</p>
+    <ul class="keep"><li>Direct support from Rob</li><li>Your existing software</li></ul>
     <div class="btns">
-     <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29">Email me</a>
+     <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20I%27d%20like%20to%20automate%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=Office%20automation%20enquiry%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29">Email me</a>
      <a class="btn s call" href="tel:0450316345" aria-label="Call Rob"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
     </div>
     <p class="assure">Nothing goes to your customers until you've read it.</p>
@@ -528,18 +564,18 @@ summary{line-height:1.5}
 
  <section class="faq" data-v="faq"><h2>Questions people ask</h2><details><summary>Does it load the file for me?</summary><p>It prepares and checks the file. You press import in MYOB, so you stay in control.</p></details><details><summary>What if my bank changes the file layout?</summary><p>The system notices an unexpected column and stops. It will not guess, so nothing goes in wrong.</p></details></section>
 
- <section class="offer robbox" data-v="robbox"><h2>First fortnight free for two firms.</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson, 21, Brisbane<small>I've built automations for other businesses. I haven't built one in your trade yet</small></p></div><ul class="ticks"><li class="tile">The first fortnight costs you nothing. If it works, I&#x27;ll ask you for a testimonial</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That is in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Watch 1 min: my short video</a><p><a href="/pricing/">See the full pricing</a></p></section>
+ <section class="offer robbox" data-v="robbox"><h2>Work directly with Rob</h2><div class="rb"><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w" sizes="84px"><img src="/rob-150.webp" width="84" height="84" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><p>Rob Atkinson · Brisbane<small>I build and support your setup.</small></p></div><ul class="ticks"><li class="tile">Two Brisbane firms can trial the setup free for a fortnight.</li><li class="tile">After that you pay 30% of what the job costs you in wages, and you keep 70%</li><li class="tile">If something it relies on changes and it stops, I fix it within 2 working days. That is in the fee</li></ul><a class="vlink" href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>Meet Rob in one minute</a><p><a href="/pricing/">See pricing and an example</a></p></section>
 
  <section class="final">
-  <h2>Got an office job nobody wants to do?</h2>
+  <h2>Which task takes up your week?</h2>
   <div class="btns">
-   <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob on <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29">Email me</a>
+   <a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20I%27d%20like%20to%20automate%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Text Rob on <span style="white-space:nowrap">0450 316 345</span></span></a><a class="btn s em" href="mailto:rob@automateyouroffice.com.au?subject=Office%20automation%20enquiry%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29">Email me</a>
   </div>
-  <p class="tel"><a href="tel:0450316345">Or call 0450 316 345</a>, or email <a href="mailto:rob@automateyouroffice.com.au?subject=The%20office%20job%20I%27d%20most%20like%20gone%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29">rob@automateyouroffice.com.au</a></p>
+  <p class="tel"><a href="tel:0450316345">Or call 0450 316 345</a>, or email <a href="mailto:rob@automateyouroffice.com.au?subject=Office%20automation%20enquiry%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29">rob@automateyouroffice.com.au</a></p>
  </section>
  </main>
 
-<p class="upd" style="font-size:14px;color:#595959;margin:20px 0 0">Updated 11 Dec 2026</p>
+<p class="upd" style="font-size:14px;color:#595959;margin:20px 0 0">Updated 14 Dec 2026</p>
 <footer>
   <p>Rob Atkinson, Brisbane. ABN 98 492 469 875</p>
   <p>automateyouroffice.com.au</p>
@@ -547,6 +583,6 @@ summary{line-height:1.5}
  <p><a href="/pricing/">Pricing</a> | <a href="/terms/">Terms</a> | <a href="/about/">About</a> | <a href="/how-it-works/">How it works</a> | <a href="/office-task-check/">Office task check</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
 </footer>
 </div>
-<div class="bar"><a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20the%20job%20I%27d%20most%20like%20gone%20is%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div>
+<div class="bar"><a class="btn p" href="sms:0450316345?&body=Hi%20Rob%20%28from%20how%20do%20i%20import%20a%20credit%20card%20statement%20into%20myob%20page%29%3A%20I%20run%20a%20small%20business%20and%20I%27d%20like%20to%20automate%20___."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Text Rob</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div>
 </body>
 </html>
