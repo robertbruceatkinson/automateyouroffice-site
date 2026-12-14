@@ -605,6 +605,18 @@ main .quick[hidden]{display:none}
 .bar.check-visible{visibility:hidden;pointer-events:none}
 @media(max-width:760px){.quick #q-view{min-height:9.6em}}
 @media(prefers-reduced-motion:no-preference){.bar{transition:opacity .14s ease,visibility .14s ease}.bar.check-visible{opacity:0}}
+.quick [hidden]{display:none!important}
+.quick .q-in>label{margin:12px 0 4px}
+.quick .q-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.quick .q-pair label{display:flex;flex-direction:column;justify-content:space-between;gap:4px}
+.quick .q-pair input,.quick select{box-sizing:border-box;width:100%;min-width:0;border:2px solid var(--ink);background:white;color:var(--ink);line-height:1.5;font-family:inherit;font-size:16px;font-weight:600;height:48px;min-height:48px;padding:6px 8px;border-radius:8px}
+.quick input[aria-invalid]{border-color:#b02019}
+.quick .q-step{padding:10px 0;border-block:2px solid var(--ink);font-weight:750;margin-top:14px;flex-wrap:wrap}
+.quick .q-in output{font-weight:800;font-size:19px}
+.quick dl>div{flex-wrap:wrap;gap:3px 12px}
+.quick dd{white-space:normal;overflow-wrap:anywhere}
+.quick #q-view{min-height:0}
+@media(max-width:380px){.quick .q-pair{gap:7px}.quick .q-pair select{padding-inline:2px}}
 </style></head>
 <body class="tp">
 <a class="skip" href="#main">Skip to content</a>
@@ -631,8 +643,8 @@ main .quick[hidden]{display:none}
 <section hidden id="task-check" data-source="how-it-works" class="quick" aria-labelledby="quick-title">
  <div class="q-in">
   <span class="q-cap">Free task check</span>
-  <h2 id="quick-title">What could it cost?</h2>
-  <p>Pick a task. See how it could work and what it might cost.</p>
+  <h2 id="quick-title">How long does it all take?</h2>
+  <p>Pick a job. Count each time you do it, even if it takes just a few seconds.</p>
   <label for="q-job">What takes up your time?</label>
   <select id="q-job">
    <option value="quotes">I chase up quotes</option>
@@ -640,17 +652,32 @@ main .quick[hidden]{display:none}
    <option value="bills">I chase unpaid bills</option>
    <option value="times">I move bookings</option>
    <option value="files">I ask for files</option>
+   <option value="repairs">I chase repair updates</option>
+   <option value="other">I do another job on repeat</option>
   </select>
-  <div class="q-step"><label for="q-time">Hours each week</label><output for="q-time" id="q-hours">6 hours</output></div>
-  <input type="range" min="1" max="40" value="6" step="1" id="q-time" aria-describedby="q-basis">
-  <p id="q-basis">We use $30 an hour as a guide. We check your real costs with you.</p>
+  <label for="q-mode">How do you want to count it?</label>
+  <select id="q-mode"><option value="each">One task at a time</option><option value="total">I know my hours per week</option></select>
+  <div id="q-each">
+   <div class="q-pair"><label>How many times?<input id="q-count" type="number" inputmode="numeric" min="1" max="100000" value="20"></label>
+   <label>How often?<select id="q-period"><option value="day">Per day</option><option value="week">Per week</option><option value="month">Per 4 weeks</option></select></label></div>
+   <div class="q-pair"><label>Time per task<input id="q-duration" type="number" inputmode="decimal" min="0.01" max="10000" step="0.01" value="3"></label>
+   <label>Time unit<select id="q-unit"><option value="60">Minutes</option><option value="1">Seconds</option><option value="3600">Hours</option></select></label></div>
+  </div>
+  <div class="q-pair">
+   <label id="q-work">Days per week<input id="q-days" type="number" inputmode="numeric" min="1" max="7" value="5"></label>
+   <label id="q-direct" hidden>Hours per week<input id="q-time" type="number" min="0.01" max="10000" step="0.01" inputmode="decimal" value="6"></label>
+   <label>Pay per hour ($)<input id="q-rate" type="number" inputmode="decimal" min="0.01" max="10000" step="0.01" value="30"></label>
+  </div>
+  <p id="q-basis">We use four weeks for a month. Change the pay rate to match your team.</p>
+  <div class="q-step"><span>Time per week</span><output id="q-hours" for="q-count q-duration q-period q-unit q-days q-time">5 hr</output></div>
  </div>
  <div class="q-out">
   <div class="q-cap">Your example</div>
   <div id="q-view" aria-live="polite" aria-atomic="true"><h3 id="q-title">Follow up on a quote</h3><p id="q-next">Check if the quote is still open. Draft a short note. Stop when the client replies.</p></div>
   <dl>
-   <div><dt>Wages for the month</dt><dd id="q-cost">$720</dd></div>
-   <div><dt>Our fee each month</dt><dd id="q-fee">$216</dd></div>
+   <div><dt>Time per month</dt><dd id="q-month"></dd></div>
+   <div><dt>Wages for the month</dt><dd id="q-cost">$600</dd></div>
+   <div><dt>Our fee each month</dt><dd id="q-fee">$180</dd></div>
   </dl>
   <p id="q-fit" role="status">We count four weeks. Our fee is 30% of the cost of the work.</p>
   <div class="q-ctas"><a id="q-text" href="sms:0450316345">Text Rob</a><a id="q-mail" href="mailto:rob@automateyouroffice.com.au">Email Rob</a></div>
@@ -711,26 +738,60 @@ main .quick[hidden]{display:none}
  bills:['Check before you chase','Check for a payment first. If the bill is paid, stop. If they have a question, let your team take it from here.','checking late bills'],
  times:['Offer a new time','Send a link with open times. When a client picks one, close the other offers. Show the new time in your diary.','moving bookings'],
  calls:['Give each call a next step','A missed call goes on a list. When you call back, tick it off. See who still needs a call at the end of the day.','keeping track of missed calls'],
+ repairs:['Keep each repair in view','See which jobs still need a date. Draft a note for the trade. When they reply, show your team who needs an update.','checking on repairs'],
+ other:['Map out one job','Tell us what starts the job, what you do next and when you know it’s done.','on a task we do often'],
  files:['Ask for the right file','Check the list of files you need. Ask for just the ones still due. If a file looks wrong, flag it for a person.','chasing missing files']}
- const cash=n=>'$'+n.toLocaleString('en-AU')
+ const cash=n=>'$'+n.toLocaleString('en-AU',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})
+ const params=new URLSearchParams(location.search),preset=params.get('task')
+ if(Object.hasOwn(jobs,preset))el('job').value=preset
+ const via=['pm-call','pm-intro','pm-demo'].includes(params.get('utm_content'))?' / '+params.get('utm_content'):''
+ const time=n=>{
+   if(n<1)return '<1 sec'
+   const v=Math.round(n),h=Math.floor(v/3600),m=Math.floor(v/60)%60,t=v%60
+   return [h&&h.toLocaleString('en-AU')+' hr',m&&m+' min',t&&t+' sec'].filter(Boolean).join(' ')
+ }
  let last=''
  function update(){
-   const job=el('job').value, [title,text,task]=jobs[job],hours=Number(el('time').value),cost=hours*4*30,fee=cost*.3,small=cost<500
+   const job=el('job').value,[title,text,task]=jobs[job]
    if(last!==job){
      el('title').textContent=title;el('next').textContent=text
      if(last&&window.matchMedia('(prefers-reduced-motion: no-preference)').matches&&el('view').animate)
        el('view').animate([{opacity:.5,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:165,easing:'cubic-bezier(.2,.7,.2,1)'})
      last=job
    }
-   const duration=hours+(hours===1?' hour':' hours')
-   el('hours').textContent=duration;el('time').setAttribute('aria-valuetext',duration+' a week')
-   el('cost').textContent=cash(cost);el('fee').textContent=small?'Ask us':cash(fee)
-   el('fit').textContent=small?'We take on jobs worth $500 a month or more in wages. For this task, ask us what your own tools can do.':'We count four weeks. Our fee is 30% of the cost of the work.'
-   const msg='Hi Rob, we spend about '+duration+' a week '+task+'. '+(small?'Could our own tools do this?':'Could you and Josh check this for us?')+' (From '+box.dataset.source+')'
+   const direct=el('mode').value==='total',period=el('period').value,daily=period==='day'
+   el('each').hidden=direct;el('work').hidden=direct||!daily;el('direct').hidden=!direct
+   const fields=direct?['time','rate']:['count','duration',...(daily?['days']:[]),'rate']
+   let issue=''
+   for(const id of fields){
+     const a=el(id)
+     if(a.validity.valid&&a.value!=='')a.removeAttribute('aria-invalid')
+     else{
+       a.setAttribute('aria-invalid','true')
+       if(!issue)issue=a.parentElement.firstChild.textContent+' needs '+(a.step?'a number with up to two decimal places':'a whole number')+' from '+a.min+' to '+Number(a.max).toLocaleString('en-AU')+'.'
+     }
+   }
+   el('text').parentElement.hidden=!!issue
+   if(issue){
+     for(const id of ['hours','month','cost','fee'])el(id).textContent='—'
+     for(const id of ['text','mail'])el(id).removeAttribute('href')
+     el('fit').textContent=issue;el('basis').textContent=issue;return
+   }
+   el('basis').textContent='We use four weeks for a month. Change the pay rate to match your team.'
+   const num=id=>Number(el(id).value),count=num('count'),duration=num('duration'),days=num('days')
+   const total=direct?num('time')*4*3600:count*duration*num('unit')*(daily?days*4:period==='week'?4:1)
+   const raw=total*num('rate')/3600,small=raw<500-1e-9
+   const value=small&&raw>=499.995?'<$500':raw<.005?'<$0.01':cash(Math.round(raw*100)/100)
+   el('hours').textContent=time(total/4);el('month').textContent=time(total)
+   el('cost').textContent=value;el('fee').textContent=small?'Ask us':cash(Math.round(raw*30)/100)
+   el('fit').textContent=small?'We take on jobs worth $500 a month or more in wages. Ask us for a quick fix with the tools you have.':'Our fee is 30% of the time cost. This is a guide. We’ll check the job and the rate with you.'
+   const unit={1:'sec',60:'min',3600:'hr'}[num('unit')]
+   const detail=direct?'': ' ('+count+' × '+duration+' '+unit+(daily?' a day, '+days+' days a week':period==='week'?' a week':' per four weeks')+')'
+   const msg='Hi Rob, we spend about '+time(total/4)+' a week '+task+detail+'. '+(small?'Could our own tools do this?':'Could you and Josh check this for us?')+' (From '+box.dataset.source+via+')'
    el('text').href='sms:0450316345?&body='+encodeURIComponent(msg)
    el('mail').href='mailto:rob@automateyouroffice.com.au?subject='+encodeURIComponent('Task check for '+task)+'&body='+encodeURIComponent(msg)
  }
- el('job').addEventListener('change',update);el('time').addEventListener('input',update)
+ box.addEventListener('input',update);box.addEventListener('change',update)
  window.addEventListener('pageshow',update);update();box.hidden=false
  if ('IntersectionObserver' in window){
    const bar=document.querySelector('.bar')
