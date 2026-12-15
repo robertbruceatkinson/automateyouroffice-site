@@ -806,7 +806,7 @@ main .quick[hidden]{display:none}
    const value=small&&raw>=499.995?'<$500':raw<.005?'<$0.01':cash(Math.round(raw*100)/100)
    el('hours').textContent=time(total/4);el('month').textContent=time(total)
    el('cost').textContent=value;el('fee').textContent=small?'Ask us':cash(Math.round(raw*30)/100)
-   el('fit').textContent=small?'This task falls below $500 a month in wages. Ask Rob whether a setting in your current tools could help.':'Your fee estimate is 30% of the wage cost. These are hours you spend now. Your wage bill may stay the same.'
+   el('fit').textContent=small?'This task falls below $500 a month in wages. Ask Rob whether a setting in your current tools could help.':'Your fee estimate is 30% of the wage cost. These are hours you spend now.'
    const unit={1:'sec',60:'min',3600:'hr'}[num('unit')]
    const detail=direct?'': ' ('+count+' × '+duration+' '+unit+(daily?' a day, '+days+' days a week':period==='week'?' a week':' per four weeks')+')'
    const msg='Hi Rob, we spend about '+time(total/4)+' a week '+task+detail+'. '+(small?'Could our own tools do this?':'Could you and Josh check this for us?')+' (From '+box.dataset.source+via+')'

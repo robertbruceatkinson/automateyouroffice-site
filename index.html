@@ -815,7 +815,7 @@ main .quick[hidden]{display:none}
 
  <section class="price" id="pricing" data-v="price">
   <h2>Is it worth getting that time back?</h2>
-  <p class="cp">Compare the time you could use elsewhere with the monthly fee. You pay 30% of what the job costs you in wages. The work needs to cost at least $500 a month in wages. Your payroll may stay the same.</p>
+  <p class="cp">Compare the time you could use elsewhere with the monthly fee. You pay 30% of what the job costs you in wages. The work needs to cost at least $500 a month in wages.</p>
   <ul class="pex"><li class="tile" data-action="pex"><small>Wages for the job, a month</small><b>$960</b><a class="card-go" href="#ch" aria-label="Change the hours in the calculator · Wages for the job, a month $960"></a></li><li class="tile" data-action="pex"><small>Our fee (30%)</small><b>$288</b><a class="card-go" href="#ch" aria-label="Change the hours in the calculator · Our fee (30%) $288"></a></li><li class="tile k" data-action="pex"><small>Time value less fee</small><b>$672</b><a class="card-go" href="#ch" aria-label="Change the hours in the calculator · Time value less fee $672"></a></li></ul>
   <p class="pcap">Example: 32 hours a month at $30 an hour.</p>
   <details class="more vmore"><summary>Show the working for owners and for staff</summary><p class="ex"><b>Example:</b> 32 hours a month at $30 an hour is $960 of wages. The monthly fee is $288. That leaves <strong>$672</strong> in time value if the full task comes off your desk.</p></details>
@@ -931,7 +931,7 @@ main .quick[hidden]{display:none}
    const value=small&&raw>=499.995?'<$500':raw<.005?'<$0.01':cash(Math.round(raw*100)/100)
    el('hours').textContent=time(total/4);el('month').textContent=time(total)
    el('cost').textContent=value;el('fee').textContent=small?'Ask us':cash(Math.round(raw*30)/100)
-   el('fit').textContent=small?'This task falls below $500 a month in wages. Ask Rob whether a setting in your current tools could help.':'Your fee estimate is 30% of the wage cost. These are hours you spend now. Your wage bill may stay the same.'
+   el('fit').textContent=small?'This task falls below $500 a month in wages. Ask Rob whether a setting in your current tools could help.':'Your fee estimate is 30% of the wage cost. These are hours you spend now.'
    const unit={1:'sec',60:'min',3600:'hr'}[num('unit')]
    const detail=direct?'': ' ('+count+' × '+duration+' '+unit+(daily?' a day, '+days+' days a week':period==='week'?' a week':' per four weeks')+')'
    const msg='Hi Rob, we spend about '+time(total/4)+' a week '+task+detail+'. '+(small?'Could our own tools do this?':'Could you and Josh check this for us?')+' (From '+box.dataset.source+via+')'
