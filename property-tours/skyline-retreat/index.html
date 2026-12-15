@@ -85,7 +85,13 @@ body.wide #roomBack{bottom:max(16px,env(safe-area-inset-bottom))}
  #stage.walk #eyebrow{letter-spacing:1.1px}
 }
 @media(max-width:850px) and (max-height:590px){#stage.walk #eyebrow{display:none}#stage.walk #title{font-size:18px}}
-</style></head>
+</style><style>
+ #stage.walk.framed::before{content:"";position:absolute;inset:-40px;background:var(--still) center/cover;filter:blur(36px) brightness(.42);pointer-events:none}
+ #stage.walk.framed #pano{margin:auto;box-shadow:0 10px 60px #0004}
+ #stage.walk.framed #shade{background:linear-gradient(#0a151b44,transparent 20%,transparent 78%,#0a151b96)}
+ #spin.still #photoIndex{font-weight:650;color:var(--lime)}
+ #rail button span.mainBadge{border-radius:14px;padding:0 7px;background:var(--lime);color:var(--dark)}
+ </style></head>
 <body>
 <header><a href="../" title="See tour pricing and examples" id="brand"><svg viewBox="0 0 36 42"><path d="M2 39V18a16 16 0 1 1 32 0v21H2Zm7 0V18a9 9 0 0 1 18 0v21M18 9v30M2 24h32M9 39l9-15 9 15"/></svg><div><strong>Tour pricing ↗</strong><span>Tour concepts</span></div></a>
 <div id="switch"><button onclick="choose(1)">Afterglow</button><button onclick="choose(0)">Skyline Retreat</button></div>
@@ -107,7 +113,7 @@ body.wide #roomBack{bottom:max(16px,env(safe-area-inset-bottom))}
 <div id="pad" hidden aria-label="Drag to walk"><div id="knob"></div></div>
 </main>
 <footer><button id="all" onclick="showAll()"><i data-icon="grid"></i><span id="total"></span></button><div id="rail"></div></footer>
-<dialog id="guide"><div class="line"><small id="location"></small><button class="circle" aria-label="Close" onclick="$('guide').close()"><i data-icon="close"></i></button></div><h2 id="stayTitle"></h2><p id="where"></p><div id="facts"></div><h3>About this preview</h3><p id="evidence"></p><p>Open Photos for the listing images. Tap a marker to move or choose a room below. The 360° views, panoramas and cutaways are artist’s impressions based on photographs. For exact details, see Photos and check access with the host.</p><p>Portfolio concept by Automate Your Office. Photos belong to their owners.</p><div id="sources"></div></dialog>
+<dialog id="guide"><div class="line"><small id="location"></small><button class="circle" aria-label="Close" onclick="$('guide').close()"><i data-icon="close"></i></button></div><h2 id="stayTitle"></h2><p id="where"></p><div id="facts"></div><h3>About this preview</h3><p id="evidence"></p><p>Open Photos for the listing images. Tap a marker to move or choose a room below. Each home has one illustrated 360° view and a cutaway. The other stops use the original listing photos. For exact details, see Photos and check access with the host.</p><p>Portfolio concept by Automate Your Office. Photos belong to their owners.</p><div id="sources"></div></dialog>
 <dialog id="gallery"><div class="line"><h2>All photos</h2><button class="circle" aria-label="Close" onclick="$('gallery').close()"><i data-icon="close"></i></button></div><div id="grid"></div></dialog>
 <script src="../media/three.min.js"></script>
 <script>
@@ -123,7 +129,7 @@ sections:[
 ['Queen room',[1,14],'The listing groups these views with the queen bed.'],
 ['Twin beds',[2],'Two single beds are shown here.'],
 ['Large bedroom',[3],'A large bed and a seat by the window.'],
-['Bath',[15,16],'A bathtub with a dark stone surround.'],
+['Bath',[15,16],'A bath beside the vanity, with a dark stone surround.'],
 ['Shower',[17],'A second bathroom has a walk-in shower.'],
 ['Resort pool',[20],'Shared resort facility. Seen here from above.'],
 ['Off site',[21,22,23],'Local attractions, separate from the apartment.']],
@@ -137,7 +143,7 @@ extra:''},
 sections:[
 ['Patio',[14,15,17],'The approach has sandstone steps and a handrail. There is no step-free entrance.'],
 ['Studio',[1,2,3,4,5,6,7,9,8],'The sofa, kitchenette and queen bed share one open studio.'],
-['Ensuite',[10,11,12,13],'The shower and vanity sit through the doorway beside the television.'],
+['Ensuite',[10,11,12,13],'Open Photos for a closer look at the shower and vanity.'],
 ['Fire pit',[18,16],'Private gravel terrace. The fire pit is subject to fire bans.'],
 ['Boardwalk',[22,20],'Timber boards lead to a glass gate at the pool.'],
 ['Plunge pool',[19,21,23,24],'Private pool on a shared rural block. The host says the main house is visible from the pool.']],
@@ -145,7 +151,7 @@ names:['Open studio','Sitting area','Kitchenette','Cooktop','Sofa to kitchen','B
 pins:{14:[[38,63,18,'Fire pit'],[57,51,22,'Boardwalk'],[85,55,15,'Entrance']],15:[[69,52,1,'Step inside'],[32,64,14,'Patio']],1:[[16,47,10,'Ensuite'],[58,54,9,'Bed'],[80,70,2,'Sofa']],2:[[24,54,9,'Bed'],[53,67,3,'Kitchenette']],3:[[72,54,4,'Cooktop'],[26,68,2,'Sofa']],4:[[33,59,5,'Turn around'],[77,60,7,'Detail']],5:[[30,47,3,'Counter'],[65,46,6,'Doorway'],[43,71,1,'Studio']],6:[[75,44,12,'Shower'],[25,50,3,'Kitchenette']],7:[[52,45,3,'Kitchenette']],8:[[50,62,9,'Queen bed']],9:[[43,42,10,'Ensuite'],[22,53,3,'Kitchenette'],[72,59,8,'Bedside']],10:[[34,57,11,'Vanity'],[74,46,12,'Shower']],11:[[48,55,13,'Basin']],12:[[43,43,10,'Turn around'],[74,58,13,'Basin']],13:[[46,57,11,'Vanity']],16:[[44,64,18,'Fire pit'],[77,67,20,'Pool deck']],17:[[42,62,18,'Terrace'],[77,52,22,'Walkway']],18:[[65,47,22,'Boardwalk'],[37,63,14,'Patio']],19:[[52,60,23,'After dark']],20:[[70,52,19,'Pool'],[27,71,22,'Walkway']],21:[[27,65,20,'Pool deck'],[61,39,24,'Daylight']],22:[[51,45,20,'Pool gate'],[25,70,18,'Terrace']],23:[[50,62,20,'Daylight']],24:[[26,65,20,'Pool deck'],[62,40,21,'Twilight']]},
 notes:[['Can I avoid stairs?','No. The host describes large sandstone steps with a handrail. They are visible beyond the patio.',14],['Is there a separate bedroom?','The bed and sitting area share one open space. You can see both in this view.',1],['Is the pool secluded?','The pool is for cabin guests only. Two other homes share the block and the main house is visible from the pool.',20]],
 where:'Eumundi, Queensland. The guest studio shares the property with two other homes.',
-evidence:'Use the arrows in the studio to see four original photos of the same room. The entrance steps climb from the patio towards the hill. The timber path runs from the terrace to the pool gate. See Photos for the pool fence and gate.'}];
+evidence:'Open Photos to see the bed, sofa and kitchenette in the same studio. The entrance steps climb from the patio towards the hill. The timber path runs from the terrace to the pool gate. See Photos for the pool fence and gate.'}];
 
 const siteTextures=["../media/c314c0cd4b9d7131f680.webp","../media/d7ad50f40548b71504cf.webp","../media/acb7e86e7f55132bd100.webp","../media/00d20aca1295cd950e33.webp","../media/7fce5972f61068dc674d.webp"];let grounds=[];
 const plates=["../media/778bd30fc48cff3e2000.webp","../media/e6ec18d3c604b5deaf4f.webp"];
@@ -619,48 +625,39 @@ function bindScene(){
  $('photo').onpointerup=e=>{if(dragging!=null&&Math.abs(e.clientX-dragging)>44)cycle(e.clientX>dragging?-1:1);dragging=null};
 }
 
-const minis=[["../media/27366d4fd908edfd5ae0.webp","../media/8839323d2d7113ca0d1f.webp","../media/0321441fdd1d52a34d94.webp","../media/6170f9fc8804b5e81ef6.webp","../media/91d4ccadfecbe11a9945.webp","../media/bb86fe492f78f0c5046e.webp","../media/c28ec109ad8f1e643f28.webp","../media/968d91ecc5c4ffc16695.webp"],["../media/8b142cd15838751c2ebf.webp","../media/c61880ba2ba9a9d45173.webp","../media/6e6ddaa5c45890bba279.webp","../media/1920f87f9d7d1f427924.webp","../media/3f067de0d599fa3420f3.webp","../media/6c8dc3a9acac425ced3a.webp"]],aggregate="../media/d2a9583ca5e446d8d220.webp";
+const minis=[["../media/27366d4fd908edfd5ae0.webp","../media/418cb03604451b7f08ed.webp","../media/04a35faf76d69d144e7d.webp","../media/b10adca83f8c463311a0.webp","../media/1ca69d1732df2ba7de55.webp","../media/b14a72e5398cfb0d4e1e.webp","../media/136df25116c6b60f9680.webp","../media/aed82f5753d9b418049a.webp"],["../media/8b142cd15838751c2ebf.webp","../media/3c4d0edff1db6259df04.webp","../media/1cba5acd2ebc31d58fb3.webp","../media/c00a24c14190c59cbaad.webp","../media/75d7a2ebdb65c2150119.webp","../media/a834334d9f5f3894d383.webp"]],aggregate="../media/d2a9583ca5e446d8d220.webp";
 const studioPhotos={"1":"../media/8b09c4ef71ed3401ce99.jpg","2":"../media/0dbb13cff469e171c44f.jpg","5":"../media/6aa1f249f0b4b239d620.jpg","9":"../media/ce84efb448bbadfe9bd8.jpg"};
-// One entry per physical space. A photo is a bounded plane, never wrapped on a sphere.
-const studioAngles=[1,2,9,5];
-const details={1:'Open studio',2:'Sitting area',9:'Queen bed',5:'Kitchenette'};
-const studioDoor={1:[2,.16,.49],2:[0,.435,.39],5:[2,.66,.48],9:[2,.433,.47]};
-const rangeByHome=[{1:[-102,100],3:[-133,133],5:[-131,126]},{2:[-133,133],5:[-128,106]}];
-const studio=()=>idx===1&&vrScene===1;
-const arc=()=>rangeByHome[idx][vrScene];
-function studioId(k){return studioAngles.includes(k)?k:k===8?9:5}
+// A single horizontal panorama anchors each stay. Supporting views use the listing images.
+const featured=[[4,18,12,1,2,3,15,17],[14,1,10,18,22,19]];
+const isPhoto=()=>vrScene!==0;
+function currentSource(){return isPhoto()?imgURL(featured[idx][vrScene]):panoramas[0]}
 function look(d){
- if(studio()){
-   let i=studioAngles.indexOf(studioId(n));
-   jump(studioAngles[(i+d+4)%4],2);
- }else vr.move(45*d,0);
+ if(isPhoto())walkTo((vrScene+d+featured[idx].length)%featured[idx].length);
+ else vr.move(38*d,0)
 }
 function face(){
- if(studio())look(1);
- else if(arc())resetView();
- else vr.move(180,-8-vr.state().lat);
+ if(isPhoto())walkTo(0);
+ else vr.move(180,-6-vr.state().lat);
 }
-function roomFov(){return innerWidth<650?88:((idx===0&&vrScene>=3)||(idx===1&&vrScene===2))?83:75}
+function roomFov(){return isPhoto()?92:innerWidth<650?88:75}
 function opening(){
- if(!studio()||innerWidth>=700)return looks[vrScene];
- return [({1:-5,2:2,9:29,5:-15})[studioId(n)],0];
+ if(!isPhoto())return looks[0];
+ // Crop vertically only within the bounds of the actual photo.
+ return [0,idx?([0,0,-5,-4,-6,-4][vrScene]):([0,0,0,0,-3,0,-5,0][vrScene])];
 }
 function resetView(){
- const [x,y]=opening();
- vr.open(studio()?studioPhotos[studioId(n)]:panoramas[vrScene],x,y,roomFov());
+ const [x,y]=opening();vr.open(currentSource(),x,y,roomFov());
 }
 function controls(){
- let still=studio(),limited=!!arc(),btns=$('spin').children;
+ const still=isPhoto(),btns=$('spin').children;
  $('spin').classList.toggle('still',still);
- btns[1].setAttribute('aria-label',still?'Previous studio photo':'Turn left');
- btns[2].setAttribute('aria-label',still?'Next studio angle':limited?'Centre view':'Turn around');
- btns[3].setAttribute('aria-label',still?'Next studio photo':'Turn right');
- btns[4].setAttribute('aria-label',still?'Zoom in photo':'Zoom in panorama');
- btns[5].setAttribute('aria-label',still?'Zoom out photo':'Zoom out panorama');
- $('photoIndex').textContent=still?(studioAngles.indexOf(studioId(n))+1)+' / 4':'';
- $('pano').setAttribute('aria-label',(still?'Studio photo. Use the arrows below for other angles.':limited?'Panoramic view.':'360 degree view.')+' Drag or use arrow keys.');
- $('returnRoom').hidden=!(limited&&doors[vrScene].length);
- if(!$('returnRoom').hidden)txt('returnRoom','‹  '+s.sections[doors[vrScene][0][0]][0]);
+ const labels=still?['Previous stop','Return to the main 360° view','Next stop','Zoom in photo','Zoom out photo']:['Turn left','Turn around','Turn right','Zoom in panorama','Zoom out panorama'];
+ labels.forEach((name,j)=>{btns[j+1].setAttribute('aria-label',name);btns[j+1].title=name});
+ $('photoIndex').textContent=still?'360°':'';
+ $('pano').setAttribute('aria-label',still?s.sections[vrScene][0]+' photo. Zoom in to pan.':'360 degree view. Drag or use arrow keys.');
+ const next=doors[vrScene][0];
+ $('returnRoom').hidden=!still||!next;
+ if(still&&next)txt('returnRoom',s.sections[next[0]][0]+' ↗');
 }
 
 function sphere(canvas,change){
@@ -820,8 +817,8 @@ function extraTexture(unit,name,wrap){
  gl.activeTexture(gl.TEXTURE0);return t;
 }
 function prepare(im){
- const key=[[54,21,22,23,24,25,26,55],[50,0,56,53,6,52]][idx][vrScene];
- const grid=makeField([6, 24].includes(key)?-1:key);warp=grid.values;
+ const key=idx?50:54;
+ const grid=makeField(isPhoto()?-1:key);warp=grid.values;
  const w=im.naturalWidth,h=im.naturalHeight;
  if(gl){
   if(!warpTexture)warpTexture=extraTexture(gl.TEXTURE1,'offsets',gl.REPEAT);
@@ -829,7 +826,7 @@ function prepare(im){
   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,cols,rows,0,gl.RGBA,gl.UNSIGNED_BYTE,grid.packed);
   gl.activeTexture(gl.TEXTURE0);
   if(!rightTexture)rightTexture=extraTexture(gl.TEXTURE2,'rightHalf',gl.CLAMP_TO_EDGE);
-  const lim=gl.getParameter(gl.MAX_TEXTURE_SIZE),split=w>lim&&!studio();
+  const lim=gl.getParameter(gl.MAX_TEXTURE_SIZE),split=w>lim&&!isPhoto();
   const W=split?Math.min(w,2*lim):Math.min(w,lim),H=Math.round(h*W/w);
   const tile=document.createElement('canvas');
   if(split||W!==w){
@@ -848,7 +845,7 @@ function prepare(im){
   gl.uniform1f(gl.getUniformLocation(program,'continuous'),idx===1&&[0,3,4,5].includes(vrScene)?1:0);
   gl.uniform2f(gl.getUniformLocation(program,'stepUV'),1/W,1/H);
   canvas.dataset.sampled=W;canvas.dataset.tiles=split?'2':'1';
- }else if(!studio()){
+ }else if(!isPhoto()){
   // Read strips to avoid allocating a second panorama-sized canvas on mobile.
   const tile=document.createElement('canvas');srcw=w;srch=h;tile.width=w;tile.height=128;
   const c=tile.getContext('2d',{willReadFrequently:true});
@@ -890,6 +887,16 @@ function correctedElevation(x,y){
 
  function resize(){
  if(!active||!pic)return;
+ const parent=canvas.parentElement,W=parent.clientWidth,H=parent.clientHeight;
+ if(!W||!H)return;
+ // Show almost all the photograph even on a phone held in portrait.
+ const ratio=pic.naturalWidth/pic.naturalHeight;
+ const fit=isPhoto()&&(W/H<ratio*.78||W/H>ratio*1.52);
+ canvas.style.width=fit?Math.min(W,H*ratio*1.30)+'px':'100%';
+ canvas.style.height=fit?Math.min(H,W/(ratio*.87))+'px':'100%';
+ parent.classList.toggle('framed',fit);
+ if(fit)parent.style.setProperty('--still','url("'+pic.src+'")');
+ else parent.style.removeProperty('--still');
  const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
  aspect=w/h;let scale=Math.min(gl?3:2,gl?Math.max(2,devicePixelRatio):devicePixelRatio,(gl?4608:2048)/Math.max(w,h));
  if(canvas.width!==Math.round(w*scale)||canvas.height!==Math.round(h*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale)}
@@ -917,19 +924,12 @@ function expand(t){return Math.tan(Math.atan(t)*1.21)}
   return lat*rad*d*d*(3-2*d)
  }
  function boundCamera(){
- const bounds=arc();if(!bounds)return;
- // Account for perspective at the corners, including while zooming or rotating the phone.
- const y=expand(lens());
- const half=Math.atan(y)/rad;
- lat=clamp(lat,-72+half,78-half);
- const b=Math.abs(lat*rad-shift());
- const margin=Math.atan2(expand(lens()*aspect),Math.cos(b)*Math.cos(shift())-(y+Math.abs(Math.sin(shift())))*Math.sin(b))/rad;
- lon=clamp(lon,bounds[0]+margin,bounds[1]-margin);
+ // Keep the horizon and the space in view instead of aiming at a blank sky or floor.
+ lat=clamp(lat,-24,18)
 }
-
  function paint(){
  if(!active||!pic)return;
- if(studio())return photoFrame();boundCamera();
+ if(isPhoto())return photoFrame();boundCamera();
  const w=canvas.width,h=canvas.height,a=lon*rad,s=shift(),scaleY=1/Math.cos(s),bias=Math.tan(s),b=lat*rad-s,cp=Math.cos(b),sp=Math.sin(b);
  const fy=lens(),fx=fy*aspect;
  if(gl){gl.viewport(0,0,w,h);gl.uniform2f(gl.getUniformLocation(program,'level'),scaleY,bias);gl.uniform4f(field,a,b,fx,fy);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
@@ -948,12 +948,13 @@ function expand(t){return Math.tan(Math.atan(t)*1.21)}
  const h=(x-lon)*rad,t=correctedElevation(x,y),l=Math.cos(t),z=l*Math.cos(h),right=l*Math.sin(h),up=Math.sin(t),depth=cp*z+sp*up;
  return depth<=.01?[-1,-1]:[.5+.5*contract(right/depth/scaleY)/fx,.5-.5*contract(((cp*up-sp*z)/depth-bias)/scaleY)/fy]},lon,lat);
  }
- function move(dx,dy,dz=0){lon=arc()||studio()?lon+dx:(lon+dx+3600180)%360-180;lat=clamp(lat+dy,-90,90);fov=clamp(fov+dz,studio()?39:innerWidth<650?58:55,studio()?93:91);if(!studio())boundCamera();cancelAnimationFrame(raf);raf=requestAnimationFrame(paint)}
+ function move(dx,dy,dz=0){lon=isPhoto()?lon+dx:(lon+dx+3600180)%360-180;lat=clamp(lat+dy,-90,90);fov=clamp(fov+dz,isPhoto()?39:innerWidth<650?58:55,isPhoto()?93:91);if(!isPhoto())boundCamera();cancelAnimationFrame(raf);raf=requestAnimationFrame(paint)}
  const open=(url,x=0,y=-7,z=75)=>{
+ canvas.style.width=canvas.style.height='100%';
  const request=++loadId;source=null;active=true;lon=x;lat=y;fov=z;touches.clear();drag=null;pic=null;
  $('notice').hidden=true;
  if(gl){gl.clearColor(.08,.13,.11,1);gl.clear(gl.COLOR_BUFFER_BIT)}else ctx.clearRect(0,0,canvas.width,canvas.height);
- const im=new Image();im.decoding='async';canvas.style.backgroundImage='url('+(studio()?url:minis[idx][vrScene])+')';canvas.style.backgroundSize='cover';canvas.style.opacity='.30';canvas.dataset.ready='0';
+ const im=new Image();im.decoding='async';canvas.style.backgroundImage='url('+(isPhoto()?url:minis[idx][vrScene])+')';canvas.style.backgroundSize='cover';canvas.style.opacity='.30';canvas.dataset.ready='0';
  const stage=$('stage');
  stage.style.backgroundImage=canvas.style.backgroundImage;
  stage.style.backgroundPosition='center';stage.style.backgroundSize='cover';
@@ -973,19 +974,19 @@ function expand(t){return Math.tan(Math.atan(t)*1.21)}
  canvas.addEventListener('pointerdown',e=>{if(!active)return;canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);touches.set(e.pointerId,[e.clientX,e.clientY]);drag=gesture()});
  canvas.addEventListener('pointermove',e=>{
  if(!drag||!touches.has(e.pointerId))return;
- touches.set(e.pointerId,[e.clientX,e.clientY]);const g=gesture(),k=studio()?fov/Math.max(1,Math.min(canvas.clientHeight,canvas.clientWidth*1.27)):2*1.21*lens()/rad/Math.max(1,canvas.clientHeight);
+ touches.set(e.pointerId,[e.clientX,e.clientY]);const g=gesture(),k=isPhoto()?fov/Math.max(1,Math.min(canvas.clientHeight,canvas.clientWidth*1.27)):2*1.21*lens()/rad/Math.max(1,canvas.clientHeight);
  move((drag[0]-g[0])*k,(g[1]-drag[1])*k,g[2]&&drag[2]?fov*(drag[2]/g[2]-1):0);drag=g
  });
  for(const name of ['pointercancel','pointerup','lostpointercapture'])canvas.addEventListener(name,e=>{touches.delete(e.pointerId);drag=gesture()});
- canvas.addEventListener('dblclick',e=>{if(active)move(0,0,fov<62?(roomFov())-fov:(studio()?46:58)-fov)});
+ canvas.addEventListener('dblclick',e=>{if(active)move(0,0,fov<62?(roomFov())-fov:(isPhoto()?46:58)-fov)});
  canvas.addEventListener('wheel',e=>{if(active){e.preventDefault();move(0,0,e.deltaY*.04)}},{passive:false});
  canvas.addEventListener('keydown',e=>{const d={ArrowRight:[9,0],ArrowLeft:[-9,0],ArrowUp:[0,8],ArrowDown:[0,-8],'+':[0,0,-6],'-':[0,0,6]}[e.key];if(d){e.preventDefault();e.stopPropagation();move(...d)}});
  new ResizeObserver(resize).observe(canvas);
- return {open,move,resize,stop:()=>{loadId++;active=false;touches.clear();pic=null;drag=null},state:()=>({lon,lat,fov,rendered,accelerated:!!gl,tanY:studio()?null:lens(),aspect,stretch:1+lens()**2*Math.max(1,aspect**2),hfov:2*1.21*Math.atan(lens()*aspect)/rad,vfov:2*1.21*Math.atan(lens())/rad})}
+ return {open,move,resize,stop:()=>{loadId++;active=false;touches.clear();pic=null;drag=null},state:()=>({lon,lat,fov,rendered,accelerated:!!gl,tanY:isPhoto()?null:lens(),aspect,stretch:1+lens()**2*Math.max(1,aspect**2),hfov:2*1.21*Math.atan(lens()*aspect)/rad,vfov:2*1.21*Math.atan(lens())/rad})}
 }
 
-const banks=[["../media/a2aee63684702aecd914.webp","../media/12f2ffcb1fa1d446e417.webp","../media/a36ae82afb54337b7774.webp","../media/b4c5077e1c6e6e6da33e.webp","../media/57780118a940ef8b92be.webp","../media/e7626c57af7855030f41.webp","../media/863b27ad4e5f845385fc.webp","../media/c0e69f40fe48f7710141.webp"],["../media/6b4656a0ea5c572231f2.webp","../media/8b09c4ef71ed3401ce99.jpg","../media/3fc52f4a6ee1536b1c52.webp","../media/98fcdf61f7090c466628.webp","../media/488da9f443c1dc1bc11d.webp","../media/881aff335462abbb0b3d.webp"]];
-const routes=[[[[1,-7,-11],[2,146,-9]],[[0,0,0]],[[0,116,-9]],[],[],[],[],[]],[[[1,32,-9],[3,152,-22],[4,-141,-14]],[[2,0,0],[0,0,0]],[[1,0,0]],[[0,-152,-13],[4,89,-17]],[[5,0,-19],[3,-93,-21],[0,-129,-9]],[[4,146,-17]]]],views=[[[-5,-5],[0,-12],[-17,-9],[-36,-15],[23,-15],[-36,-14],[71,-23],[33,-4]],[[-154,-6],[0,0],[0,-10],[18,-11],[0,-14],[1,-23]]];let panoramas,doors,looks;
+const banks=[["../media/a2aee63684702aecd914.webp"],["../media/6b4656a0ea5c572231f2.webp"]];
+const routes=[[[[1,-7,-18],[2,146,-12]],[[0]],[[0]],[],[],[],[],[]],[[[1,32,-12],[3,152,-22],[4,-141,-20]],[[2],[0]],[[1]],[[4],[0]],[[5],[3],[0]],[[4]]]],views=[[[-5,-5]],[[-154,-6]]];let panoramas,doors,looks;
 let vrActive=false,vrScene,vr,previousAngle=null;
 // The room control retraces distinct locations. The upper arrow also restores individual angles.
 function roomTarget(){
@@ -1020,21 +1021,20 @@ function vrEnter(j){
  $('pano').hidden=$('way').hidden=$('spin').hidden=false;$('notice').hidden=true;
 
  $('shortcut').hidden=!(idx&&j===0);controls();
- const tag=studio()?'Studio photos':arc()?'Panorama':'360° concept';
+ const tag=isPhoto()?'Listing photo':'360° concept';
  txt('eyebrow',s.title+'   /   '+tag+'   /   Stop '+(j+1)+' of '+stops[idx].length);
  txt('title',s.sections[j][0]);
- txt('caption',studio()?details[studioId(n)]+' · Use ‹ › to see all four angles.':idx&&j===5?'The main house is visible from the pool.':arc()?'Drag to look around. Open Photos for details.':doors[j].length?'Drag to look. Tap a marker to move.':'Drag to look. Pick another room below.');
+ txt('caption',isPhoto()?s.sections[j][2]:'Drag to look around. Tap a marker to explore.');
  $('action').innerHTML=icon('reset');$('action').title='Reset view';$('action').setAttribute('aria-label','Reset view');
- $('way').innerHTML=doors[j].map(([k])=>'<button hidden aria-label="Move to '+s.sections[k][0]+'" onclick="walkTo('+k+')"><i>'+icon('up')+'</i><span>'+s.sections[k][0]+'</span></button>').join('');
- const entry=idx&&[0,3,4].includes(j);
+ $('way').innerHTML=isPhoto()?'':doors[j].map(([k])=>'<button hidden aria-label="Move to '+s.sections[k][0]+'" onclick="walkTo('+k+')"><i>'+icon('up')+'</i><span>'+s.sections[k][0]+'</span></button>').join('');
+ const entry=idx&&j===0;
  if(entry)$('way').insertAdjacentHTML('beforeend','<button hidden aria-label="See uphill stairs" onclick="jump(14,1);stepView()"><i>'+icon('map')+'</i><span>Stairs</span></button>');
  if(!vr)vr=sphere($('pano'),(project,heading,tilt)=>{
  const w=$('stage').clientWidth,h=$('stage').clientHeight;
  let used=[];
  [...$('way').children].forEach((e,i)=>{
  let [target,u,v]=doors[vrScene][i]||[0,({"0": -111, "3": 116, "4": 165})[vrScene],-7];
- if(arc()||(studio()&&studioDoor[studioId(n)][0]!==target)){e.hidden=true;return}
- if(studio())[,u,v]=studioDoor[studioId(n)];
+ if(isPhoto()){e.hidden=true;return}
  let [x,y]=project(u,v);
  x*=w;y*=h;
  e.hidden=!(x>=43&&x<=w-43&&y>=86&&y<h-(w<=850?121:100))||used.some(([l,t])=>Math.abs(x-l)<95&&Math.abs(y-t)<66);
@@ -1043,23 +1043,19 @@ function vrEnter(j){
  $('heading').style.transform='rotate('+(-heading)+'deg)';
  });
 
- const a=previousAngle||opening();previousAngle=null;vr.open(studio()?studioPhotos[studioId(n)]:panoramas[j],a[0],a[1],a[2]||(roomFov()));
+ const a=previousAngle||opening();previousAngle=null;vr.open(currentSource(),a[0],a[1],a[2]||(roomFov()));
  $('rail').querySelectorAll('img').forEach((el,i)=>{el.onerror=null;el.hidden=false;el.src=minis[idx][i]});
 }
 function walkTo(j){
- // A returning walker faces the destination instead of snapping back to the pool.
- if(vrActive&&idx===1&&sec!==j){
-  const arrival=arrivals[sec+'>'+j];if(arrival)previousAngle=[...arrival]
- }
- jump(s.sections[j][1][0],2)
+ if(!Number.isInteger(j)||!featured[idx][j])return;
+ jump(featured[idx][j],2)
 }
-const arrivals={"5>4": [-129, -8], "4>0": [27, -5], "3>0": [29, -5], "0>4": [0, -14], "3>4": [0, -14], "4>5": [1, -23], "0>3": [8, -17], "4>3": [-9, -17]};
-function exitVR(){$('stage').style.backgroundImage='';if(!mode&&document.body.classList.contains('wide'))expandView();if(vrActive){vr.stop();vrActive=false}for(let t of ['pano','way','spin','shortcut','returnRoom'])$(t).hidden=true}
+function exitVR(){$('stage').classList.remove('framed');$('stage').style.removeProperty('--still');$('stage').style.backgroundImage='';if(!mode&&document.body.classList.contains('wide'))expandView();if(vrActive){vr.stop();vrActive=false}for(let t of ['pano','way','spin','shortcut','returnRoom'])$(t).hidden=true}
 function walkStep(k){
- if(studio())return walkTo(studioDoor[studioId(n)][0]);
+ if(isPhoto())return look(k);
  let h=vr.state().lon+(k<0?180:0);
  if(!doors[vrScene].length){backRoom();return}let nearest=doors[vrScene].map(([j,dir])=>[j,Math.abs(((dir-h+900)%360)-180)]).sort((a,b)=>a[1]-b[1])[0];
- if(!arc()&&nearest[1]>69)vr.move(((doors[vrScene].find(d=>d[0]===nearest[0])[1]-vr.state().lon+540)%360)-180,-8-vr.state().lat);
+ if(nearest[1]>69)vr.move(((doors[vrScene].find(d=>d[0]===nearest[0])[1]-vr.state().lon+540)%360)-180,-8-vr.state().lat);
  else walkTo(nearest[0])
 }
 
@@ -1081,7 +1077,7 @@ stays[1].pins[0]=[[62,24,15,'Entrance'],[39,30,14,'Patio'],[54,47,18,'Fire pit']
 const imgURL=(k,width=1920)=>idx&&studioPhotos[k]?studioPhotos[k]:k===0?art:photos[idx][k-1].url;
 function choose(i){
  if(idx===i)return; if(idx!=null){let u=new URL(i?'../afterglow/':'../skyline-retreat/',location.href);history.replaceState(null,'',u)}
- idx=i;s=stays[i];trail=[];n=idx?15:s.start;mode=2;visible=true;previousAngle=previousPlate=null;$('aerial').hidden=!idx;
+ idx=i;s=stays[i];trail=[];n=s.start;mode=2;visible=true;previousAngle=previousPlate=null;$('aerial').hidden=!idx;
  order=s.sections.flatMap(gr=>gr[1]);railKey='';
  [...$('switch').children].forEach((el,k)=>el.setAttribute('aria-pressed',k===1-idx));
  txt('total',order.length+' photos');txt('location',s.place+'  /  QLD');txt('stayTitle',s.title);document.title=s.title+' · 360° concept | Automate Your Office';txt('where',s.where);txt('evidence',s.evidence);
@@ -1093,6 +1089,10 @@ function showAll(){
  $('grid').innerHTML=s.names.map((name,i)=>'<button onclick="$(\'gallery\').close();jump('+(i+1)+',0)"><img alt="" src="'+imgURL(i+1,480)+'">'+(i+1)+' · '+name+'</button>').join('');$('gallery').showModal()
 }
 function jump(k,m=mode){
+ if(m===2){
+  const j=s.sections.findIndex(section=>section[1].includes(k));
+  k=featured[idx][j]||s.start
+ }
  if(n!==k||mode!==m){trail.push([n,mode,vrActive?[vr.state().lon,vr.state().lat,vr.state().fov]:null,mode===1?[angle,tilt,zoom,panX,panY,layers,stairCam]:null]);if(trail.length>120)trail.shift()}
  n=k;mode=m;render()
 }
@@ -1116,7 +1116,7 @@ function action(){
 $('action').onclick=()=>{if(vrActive){resetView()}else{visible=!visible;action()}};
 function setRail(){
  let key=idx+':'+mode;
- if(key!==railKey){railKey=key;$('rail').innerHTML=s.sections.slice(0,mode?stops[idx].length:undefined).map(([label,ids],i)=>'<button title="Jump to '+label+'" onclick="jump('+ids[0]+',mode?2:0)"><img alt="" onerror="this.hidden=true" src="'+(mode?minis[idx][i]:imgURL(ids[0],480))+'"><span>'+(i+1)+'</span>'+label+'</button>').join('')}
+ if(key!==railKey){railKey=key;$('rail').innerHTML=s.sections.slice(0,mode?stops[idx].length:undefined).map(([label,ids],i)=>'<button title="Jump to '+label+'" onclick="jump('+ids[0]+',mode?2:0)"><img alt="" onerror="this.hidden=true" src="'+(mode?minis[idx][i]:imgURL(ids[0],480))+'">'+(mode&&i===0?'<span class="mainBadge">360°</span>':'<span>'+(i+1)+'</span>')+label+'</button>').join('')}
  Array.from($('rail').children).forEach((b,i)=>{b.setAttribute('aria-current',n!==0&&sec===i);if(sec===i)b.scrollIntoView({inline:'nearest',block:'nearest'})})
 }
 function render(){
