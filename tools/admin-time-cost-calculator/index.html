@@ -535,8 +535,8 @@ main .robbox .duo{max-width:340px;width:100%;color:white}
 .crumb{font-size:15px;color:var(--mute);padding:0 0 4px}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How are the yearly hours worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Each weekly number is multiplied by the working weeks you enter. It is 48 to start, to allow for leave and public holidays. The dollars are the hours times your hourly cost."}}, {"@type": "Question", "name": "Why can I not change the hourly cost?", "acceptedAnswer": {"@type": "Answer", "text": "If you are the owner, your own hour is worth far more than any rate here. So it can't be priced fairly. The calculator uses what the work costs to hire in Brisbane. My fee is based on the same rate."}}, {"@type": "Question", "name": "Can software remove all of this time?", "acceptedAnswer": {"@type": "Answer", "text": "No. Reminders, chasing and standard replies are the same every time, so they can be automated. Your calls and awkward customers stay with you."}}], "dateModified": "2026-12-14"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Admin time cost calculator", "url": "https://automateyouroffice.com.au/tools/admin-time-cost-calculator/", "description": "Free calculator. Enter the weekly hours you spend on invoicing, reminders, enquiry replies and data entry. See the yearly hours and dollars.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AUD"}, "author": {"@type": "Person", "name": "Rob Atkinson", "url": "https://automateyouroffice.com.au/"}, "dateModified": "2026-12-14"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How are the yearly hours worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Each weekly number is multiplied by the working weeks you enter. It is 48 to start, to allow for leave and public holidays. The dollars are the hours times your hourly cost."}}, {"@type": "Question", "name": "Why can I not change the hourly cost?", "acceptedAnswer": {"@type": "Answer", "text": "If you are the owner, your own hour is worth far more than any rate here. So it can't be priced fairly. The calculator uses what the work costs to hire in Brisbane. My fee is based on the same rate."}}, {"@type": "Question", "name": "Can software remove all of this time?", "acceptedAnswer": {"@type": "Answer", "text": "No. Reminders, chasing and standard replies are the same every time, so they can be automated. Your calls and awkward customers stay with you."}}], "dateModified": "2026-12-16"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Admin time cost calculator", "url": "https://automateyouroffice.com.au/tools/admin-time-cost-calculator/", "description": "Free calculator. Enter the weekly hours you spend on invoicing, reminders, enquiry replies and data entry. See the yearly hours and dollars.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AUD"}, "author": {"@type": "Person", "name": "Rob Atkinson", "url": "https://automateyouroffice.com.au/"}, "dateModified": "2026-12-16"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://automateyouroffice.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://automateyouroffice.com.au/tools/"}, {"@type": "ListItem", "position": 3, "name": "Admin time cost calculator"}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L3YMHWF49K"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L3YMHWF49K",{allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"],a[href*="loom.com"]');if(a){var h=a.getAttribute("href"),c=h.indexOf("loom.com")<0;if(c)gtag("event","contact_click",{method:h.indexOf("sms:")==0?"sms":h.indexOf("tel:")==0?"tel":"email",page_type:location.pathname=="/"?"home":location.pathname.indexOf("/problems/")==0?"problem":"hub",transport_type:"beacon"});gtag("event",h.indexOf("sms:")==0?"text_tap":h.indexOf("tel:")==0?"call_tap":h.indexOf("mailto:")==0?"mailto_tap":"video_tap",{page_path:location.pathname,transport_type:"beacon"})}})</script><style id="em-css">.offer .btn.s{color:#fff;border-color:#fff}.offer .btn.s:hover{background:rgba(255,255,255,.14)}.btn.em{display:none}@media(hover:hover) and (pointer:fine){.btn.em{display:inline-flex}}</style><style id="sales-css">:root{--lift-in:145ms;--lift-out:190ms;--lift-press:75ms;--ease-lift:cubic-bezier(.21,.75,.24,1)}
 body{font-kerning:normal}
@@ -612,9 +612,10 @@ html{scroll-padding-bottom:96px}
 .tl ul{margin:6px 0 0;padding-left:20px}
 </style><form class="tl" id="f" onsubmit="return false">
 <label>Hours a week on invoicing and chasing payments<input id="a" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="3"></label>
-<label>Hours a week on reminders (bookings, quotes, follow ups)<input id="b" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="2"></label>
+<label>Hours a week on reminders (bookings and quotes, not payments)<input id="b" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="2"></label>
 <label>Hours a week replying to the same enquiries<input id="c" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="4"></label>
 <label>Hours a week on data entry and typing it again<input id="d" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="3"></label>
+<label>Paid admin hours a week, all staff together (optional)<input id="p" type="number" inputmode="decimal" min="0" max="400" step="0.5" value=""></label>
 <div class="row"><label>Working weeks a year<input id="w" type="number" inputmode="decimal" min="0" max="52" step="0.5" value="48"></label><p class="rate" id="hr" data-rate="38.71"><b>$38.71 an hour</b> is what office admin costs to hire in Brisbane (median of Seek job ad rates across 45 trades, Dec 2026).</p></div>
 <div class="out" role="status" aria-live="polite">
 <p class="big" id="o1"></p><p class="meta" id="o2"></p><ul id="o3"></ul></div>
@@ -622,7 +623,9 @@ html{scroll-padding-bottom:96px}
 <script>(function(){var $=function(i){return document.getElementById(i)},n=function(i){var v=parseFloat($(i).value);return v>0?v:0},
 fm=function(x){return x.toLocaleString("en-AU",{maximumFractionDigits:0})};
 function run(){var w=n("w"),h=parseFloat($("hr").getAttribute("data-rate")),k=[["Invoicing and chasing","a"],["Reminders","b"],["Enquiry replies","c"],["Data entry","d"]],t=0,l="";
-k.forEach(function(x){var y=n(x[1])*w;t+=y;l+="<li>"+x[0]+": "+fm(y)+" hours, $"+fm(y*h)+"</li>"});
+var s=k.reduce(function(a,x){return a+n(x[1])},0),p=n("p"),c=$("p").value!==""&&s>p?p/s:1;
+k.forEach(function(x){var y=n(x[1])*w*c;t+=y;l+="<li>"+x[0]+": "+fm(y)+" hours, $"+fm(y*h)+"</li>"});
+if(c<1)l+="<li>Your jobs add up to more than the paid admin hours, so only the paid hours are counted.</li>";
 $("o1").textContent="$"+fm(t*h)+" a year";
 $("o2").textContent=fm(t)+" hours a year, about "+fm(t/38)+" full 38-hour working weeks.";$("o3").innerHTML=l}
 $("f").addEventListener("input",run);run()})()</script>
@@ -655,7 +658,7 @@ $("f").addEventListener("input",run);run()})()</script>
  <a class="ask-link" href="/office-task-check/?task=other&amp;ref=c6c2da1ad5#task-check">Count my hours →</a></section>
  </main>
 
-<p class="upd" style="font-size:14px;color:#595959;margin:20px 0 0">Updated 14 Dec 2026</p>
+<p class="upd" style="font-size:14px;color:#595959;margin:20px 0 0">Updated 16 Dec 2026</p>
 <footer>
   <p>Rob Atkinson, Brisbane. ABN 98 492 469 875</p>
   <p>automateyouroffice.com.au</p>
