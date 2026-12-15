@@ -143,6 +143,13 @@ function stepView(){
  angle=[1.08,-1.18,.16][stairCam];tilt=[.60,1.26,.69][stairCam];
  zoom=innerWidth<700?3.95:3.66;panX=146-340;panY=293-340;layers=0;draw()
 }
+// Three samples an uninitialised map as black. Use a neutral texel until the source arrives.
+function interimTexture(map,colour){
+ if(map.image?.width)return map;
+ const buffer=document.createElement('canvas');buffer.width=buffer.height=1;
+ const brush=buffer.getContext('2d');brush.fillStyle=colour;brush.fillRect(0,0,1,1);
+ map.image=buffer;map.needsUpdate=true;return map
+}
 function makeScene(){
  if(modelNo===idx)return;
  if(!renderer)renderer=new T.WebGLRenderer({canvas:$('web'),alpha:true,antialias:true,preserveDrawingBuffer:true});
@@ -150,7 +157,7 @@ function makeScene(){
  scene=new T.Scene();cam=new T.OrthographicCamera(-1,1,1,-1,3200,6800);
  let W=idx?680:1536,D=idx?680:1024;
  modelNo=idx;walls=[];things=[];roof=null;
- tex=new T.TextureLoader().load(plates[idx],()=>draw());tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+ tex=new T.TextureLoader().load(plates[idx],texture=>{texture.dispose();texture.needsUpdate=true;draw()});interimTexture(tex,'#c5ae90');tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
  const print=idx?new T.MeshStandardMaterial({map:tex,roughness:.93,color:0xe8e1d8}):new T.MeshBasicMaterial({map:tex}),mats=new Map();
  function mat(c){if(c.isMaterial)return c;if(!mats.has(c))mats.set(c,new T.MeshStandardMaterial({color:c,roughness:.81}));return mats.get(c)}
  const glass=new T.MeshPhysicalMaterial({color:0xb6e2e4,roughness:.13,transparent:true,opacity:.22,depthWrite:false,side:T.DoubleSide});
@@ -251,7 +258,9 @@ function makeScene(){
  const pos=terrain.attributes.position;
  for(let i=0;i<pos.count;i++)pos.setY(i,grade(pos.getX(i)+340,pos.getZ(i)+340));
  terrain.computeVertexNormals(); const loadSurface=(url)=>{
-   const surface=new T.TextureLoader().load(url,()=>{if(idx)draw()});
+   const surface=new T.TextureLoader().load(url,texture=>{texture.dispose();texture.needsUpdate=true;if(idx)draw()});
+   if(url===siteTextures[4]||url===aggregate||url===siteTextures[0])
+    interimTexture(surface,url===siteTextures[4]?'#ddbf98':url===aggregate?'#cfbda4':'#6f7338');
    surface.colorSpace=T.SRGBColorSpace;surface.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
    grounds.push(surface);return surface
  };
