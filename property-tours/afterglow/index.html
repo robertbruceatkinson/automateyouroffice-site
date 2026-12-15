@@ -512,7 +512,7 @@ function draw(){
  if(noGL){
  el.style.width=W*scale+'px';el.style.height=H*scale+'px';el.style.left=((w-W*scale)/2-panX*scale)+'px';el.style.top=((h-H*scale)/2-panY*scale)+'px';el.style.transform='rotate('+angle+'rad)';
  }else{
- let ratio=Math.min(2.5,Math.max(idx?2:1,window.devicePixelRatio||1),3400/Math.max(w,h));
+ let ratio=Math.min(3,Math.max(2,window.devicePixelRatio||1),4096/Math.max(w,h));
  if(renderer.getPixelRatio()!==ratio)renderer.setPixelRatio(ratio);
  if(renderer.domElement.width!==Math.floor(w*ratio)||renderer.domElement.height!==Math.floor(h*ratio))renderer.setSize(w,h,false);
  let sx=Math.sin(angle),cz=Math.cos(angle);
@@ -625,32 +625,220 @@ function sphere(canvas,change){
  program=gl.createProgram();
  gl.attachShader(program,shader(gl.VERTEX_SHADER,'attribute vec2 p; varying vec2 q;void main(){q=p;gl_Position=vec4(p,0.,1.);}'));
  gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`precision highp float;
- uniform vec4 camera;uniform float continuous;uniform vec2 stepUV;uniform sampler2D img;varying vec2 q;
+ uniform vec4 camera;uniform vec2 level;uniform float continuous;uniform vec2 stepUV;uniform sampler2D img;varying vec2 q;
+ uniform sampler2D offsets;
+ uniform sampler2D rightHalf;
+ uniform float split;
+ vec3 readPixel(vec2 st){
+  st.x=fract(st.x);
+  if(split<.5)return texture2D(img,st).rgb;
+  if(st.x<.5)return texture2D(img,vec2(2.*st.x,st.y)).rgb;
+  return texture2D(rightHalf,vec2(2.*st.x-1.,st.y)).rgb;
+ }
+ // Separable Catmull-Rom, folding the middle two taps into a hardware linear read.
+ vec3 resolve(vec2 st){
+  vec2 p=st/stepUV-.5;
+  vec2 i=floor(p),f=p-i;
+  vec2 a=f*(-.5+f*(1.-.5*f));
+  vec2 b=1.+f*f*(-2.5+1.5*f);
+  vec2 c=f*(.5+f*(2.-1.5*f));
+  vec2 d=.5*f*f*(f-1.);
+  vec2 bc=b+c;
+  vec2 m=(i+.5+c/bc)*stepUV;
+  vec2 l=(i-.5)*stepUV,r=(i+2.5)*stepUV;
+  // If the two middle taps straddle a texture boundary, interpolate across both tiles.
+  vec3 v;
+  if((abs(i.x+1.-.5/stepUV.x)<.25 && split>.5) || i.x<0. || i.x+1.5>1./stepUV.x){
+   float x=(i.x+.5)*stepUV.x;
+   v=(b.x*readPixel(vec2(x,m.y))+c.x*readPixel(vec2(x+stepUV.x,m.y)))*bc.y;
+   v+=(b.x*readPixel(vec2(x,l.y))+c.x*readPixel(vec2(x+stepUV.x,l.y)))*a.y;
+   v+=(b.x*readPixel(vec2(x,r.y))+c.x*readPixel(vec2(x+stepUV.x,r.y)))*d.y;
+  }else{
+   v=readPixel(m)*bc.x*bc.y;
+   v+=readPixel(vec2(m.x,l.y))*bc.x*a.y+readPixel(vec2(m.x,r.y))*bc.x*d.y;
+  }
+  v+=readPixel(vec2(l.x,m.y))*a.x*bc.y+readPixel(vec2(r.x,m.y))*d.x*bc.y;
+  v+=readPixel(l)*a.x*a.y+readPixel(r)*d.x*d.y;
+  v+=readPixel(vec2(l.x,r.y))*a.x*d.y+readPixel(vec2(r.x,l.y))*d.x*a.y;
+  return v;
+ }
+
  void main(){
  if(camera.w<0.){gl_FragColor=texture2D(img,camera.xy+vec2((1.+q.x)*.5,(1.-q.y)*.5)*vec2(camera.z,-camera.w));return;}
- vec2 uv=q*vec2(camera.z,camera.w);
+ vec2 uv=tan(atan(q*vec2(camera.z,camera.w))*1.21)*level.x+vec2(0.,level.y);
  float ca=cos(camera.y),sa=sin(camera.y);
  vec3 d=normalize(vec3(uv.x,uv.y*ca+sa,ca-uv.y*sa));
  float u=fract(0.5+(atan(d.x,d.z)+camera.x)/6.283185307);
  float v=0.5-asin(clamp(d.y,-1.,1.))/3.14159265;
+ vec2 bend=texture2D(offsets,vec2(u,v)).rg;
+ v+=(dot(bend,vec2(65280.,255.))-32768.)/524288.;
  float edge=min(u,1.-u);
- vec3 c=texture2D(img,vec2(u,v)).rgb;
- vec2 s=vec2(stepUV.x,0.);
- vec2 t=vec2(0.,stepUV.y);
- vec3 around=(texture2D(img,vec2(u,v)+s).rgb+texture2D(img,vec2(u,v)-s).rgb+texture2D(img,vec2(u,v)+t).rgb+texture2D(img,vec2(u,v)-t).rgb)*.25;
- c+=clamp(.07*(c-around),vec3(-.045),vec3(.045));
- if(edge<.013 && continuous<.5)c=mix(c,texture2D(img,vec2(1.-u,v)).rgb,0.5*(1.-smoothstep(0.,.013,edge)));
- float pole=smoothstep(.0,.025,min(v,1.-v));
- if(pole<1.){vec3 s=vec3(0.);for(int j=0;j<8;j++){s+=texture2D(img,vec2((float(j)+.5)/8.,v)).rgb;}c=mix(s*.125,c,pole);}
+ vec3 c=resolve(vec2(u,v));
+ if(edge<.006 && continuous<.5)c=mix(c,readPixel(vec2(1.-u,v)),.5*(1.-smoothstep(0.,.006,edge)));
+ float pole=smoothstep(.0,.010,min(v,1.-v));
+ if(pole<1.){vec3 s=vec3(0.);for(int j=0;j<8;j++){s+=readPixel(vec2((float(j)+.5)/8.,v));}c=mix(s*.125,c,pole);}
  gl_FragColor=vec4(c,1.);}`));
  gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
  const vert=gl.getAttribLocation(program,'p');gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);gl.enableVertexAttribArray(vert);gl.vertexAttribPointer(vert,2,gl.FLOAT,false,0,0);
  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(let axis of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,axis,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);field=gl.getUniformLocation(program,'camera');
  }else ctx=canvas.getContext('2d');
+// Each observation is [left x,right x, left/centre/right y, vertical falloff].
+// Normalised to the measurement sheet. Only architectural edges, never curved furniture.
+const lines={
+ 54:[1000,[361,625,187,174,181,76],[386,551,366,372,365,67],[794,912,204,204,204,55]],
+ 22:[1000,[343,531,174,173,176,58],[337,496,278,278,278,39],[333,496,345,346,344,68],[31,233,130,127,151,85],[34,232,454,456,432,55],[599,883,325,356,357,58],[764,944,211,199,190,55]],
+ 23:[840,[340,532,153,147,150,62],[166,294,132,145,164,54],[101,185,294,292,289,42]],
+ 24:[840,[426,568,169,157,151,50],[184,266,126,130,141,53],[722,805,125,129,139,55]],
+ 25:[840,[157,286,118,132,157,61],[372,461,161,159,160,43],[574,683,172,157,151,53]],
+ 26:[840,[293,509,126,122,135,90],[277,531,266,274,260,48],[277,531,330,345,317,68],[548,636,143,129,119,45]],
+ 55:[840,[213,430,105,104,130,76],[183,478,279,274,250,56],[184,474,355,360,325,67],[467,597,139,120,112,58]],
+ 56:[1000,[401,598,328,336,328,42],[404,594,362,370,362,34],[403,596,405,415,405,46],[450,549,256,256,256,29]],
+ 50:[1000,[288,699,214,175,212,85],[374,472,197,191,187,40],[550,669,189,195,209,41]],
+ 53:[1000,[830,1180,170,120,189,88],[890,1126,215,181,202,59]],
+ 6:[1000,[993,1227,169,185,226,73],[450,549,322,324,322,44]],
+ 52:[1000,[833,979,364,366,363,70],[835,1020,217,196,198,54]]
+};
+// Solve the plane of the ray bundle for each measured straight line.
+// A 3D line projects to tan(elevation) = a*cos(yaw)+b*sin(yaw) on a sphere.
+const cols=1024,rows=256;
+function makeField(id){
+ const [units,...spans]=lines[id]||[1000],k=2*Math.PI/units;
+ const values=new Float32Array(cols*rows),packed=new Uint8Array(cols*rows*4);
+ for(const [left,right,l,m,r,radius] of spans){
+  const mid=(right+left)/2,w=(right-left)/2;
+  const observed=t=>m+(r-l)*t/2+((r+l)*.5-m)*t*t;
+  let a=0,b=0,aa=0,bb=0;
+  for(let j=-30;j<=30;j++){
+   let t=j/30,c=Math.cos(t*k*w),s=Math.sin(t*k*w),h=Math.tan((units/4-observed(t))*k);
+   a+=c*h;b+=s*h;aa+=c*c;bb+=s*s
+  }
+  a/=aa;b/=bb;
+  const feather=Math.min(w*.32,units*.034);
+  for(let x=0;x<cols;x++){
+   let d=(x+.5)*units/cols-mid;d-=units*Math.round(d/units);
+   if(Math.abs(d)>=w+feather)continue;
+   const t=clamp(d/w,-1,1),p=t*k*w,sample=observed(t);
+   const target=units/4-Math.atan(a*Math.cos(p)+b*Math.sin(p))/k;
+   const fade=clamp((w+feather-Math.abs(d))/(1.45*feather),0,1);
+   const offset=clamp(sample-target,-radius*.18,radius*.18)*fade*fade*(3-2*fade);
+   for(let y=0;y<rows;y++){
+    let h=((y+.5)*units/(2*rows)-target)/radius;
+    if(Math.abs(h)<1)values[y*cols+x]+=offset*(1-h*h)**2*2/units;
+   }
+  }
+ }
+ for(let i=0;i<values.length;i++){
+  const n=clamp(Math.round(values[i]*524288)+32768,0,65535);
+  packed[4*i]=n>>8;packed[4*i+1]=n&255;packed[4*i+3]=255;
+ }
+ return {values,packed}
+}
+function delta(u,v){
+ let X=u*cols-.5,Y=clamp(v*rows-.5,0,rows-1),x=Math.floor(X),y=Y|0;
+ let a=X-x,b=Y-y,i=x&1023,j=(x+1)&1023,y0=y*cols,y1=Math.min(rows-1,y+1)*cols;
+ return ((1-a)*warp[y0+i]+a*warp[y0+j])*(1-b)+((1-a)*warp[y1+i]+a*warp[y1+j])*b;
+}
+function lens(){
+ // Tangent-space scaling is shared by drawing, gestures and pins.
+ const y=.575*Math.tan(fov*rad*.5)/Math.max(1,aspect/1.65);
+ return y
+}
+function sampleCPU(u,v){
+ const X=u*srcw-.5,Y=clamp(v*srch-.5,0,srch-1);
+ let x=Math.floor(X),y=Y|0;
+ const a=X-x,b=Y-y;
+ if(x<0)x=srcw-1;
+ let j=x+1===srcw?0:x+1,y0=y*srcw,y1=Math.min(srch-1,y+1)*srcw;
+ let A=source[y0+x],B=source[y0+j],C=source[y1+x],D=source[y1+j];
+ let f=(1-a)*(1-b),g=a*(1-b),h=(1-a)*b,k=a*b;
+ let R=(A&255)*f+(B&255)*g+(C&255)*h+(D&255)*k;
+ let G=((A>>8)&255)*f+((B>>8)&255)*g+((C>>8)&255)*h+((D>>8)&255)*k;
+ let Z=((A>>16)&255)*f+((B>>16)&255)*g+((C>>16)&255)*h+((D>>16)&255)*k;
+ return (R+.5)|((G+.5)<<8)|((Z+.5)<<16)|0xff000000
+}
+let warp,warpTexture,rightTexture;
+function extraTexture(unit,name,wrap){
+ gl.activeTexture(unit);
+ let t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,wrap);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+ gl.uniform1i(gl.getUniformLocation(program,name),unit-gl.TEXTURE0);
+ gl.activeTexture(gl.TEXTURE0);return t;
+}
+function prepare(im){
+ const key=[[54,21,22,23,24,25,26,55],[50,0,56,53,6,52]][idx][vrScene];
+ const grid=makeField(key);warp=grid.values;
+ const w=im.naturalWidth,h=im.naturalHeight;
+ if(gl){
+  if(!warpTexture)warpTexture=extraTexture(gl.TEXTURE1,'offsets',gl.REPEAT);
+  gl.activeTexture(gl.TEXTURE1);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,cols,rows,0,gl.RGBA,gl.UNSIGNED_BYTE,grid.packed);
+  gl.activeTexture(gl.TEXTURE0);
+  if(!rightTexture)rightTexture=extraTexture(gl.TEXTURE2,'rightHalf',gl.CLAMP_TO_EDGE);
+  const lim=gl.getParameter(gl.MAX_TEXTURE_SIZE),split=w>lim&&!studio();
+  const W=split?Math.min(w,2*lim):Math.min(w,lim),H=Math.round(h*W/w);
+  const tile=document.createElement('canvas');
+  if(split||W!==w){
+   tile.width=split?W/2:W;tile.height=H;
+   const c=tile.getContext('2d');c.imageSmoothingQuality='high';
+   for(let i=0;i<(split?2:1);i++){
+    c.drawImage(im,i*w/2,0,split?w/2:w,h,0,0,tile.width,H);
+    gl.activeTexture(i?gl.TEXTURE2:gl.TEXTURE0);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,tile);
+   }
+   tile.width=tile.height=0;
+  }else gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);
+  if(!split){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
+  gl.activeTexture(gl.TEXTURE0);
+  gl.uniform1f(gl.getUniformLocation(program,'split'),split?1:0);
+  gl.uniform1f(gl.getUniformLocation(program,'continuous'),idx===1&&[0,3,4,5].includes(vrScene)?1:0);
+  gl.uniform2f(gl.getUniformLocation(program,'stepUV'),1/W,1/H);
+  canvas.dataset.sampled=W;canvas.dataset.tiles=split?'2':'1';
+ }else if(!studio()){
+  // Read strips to avoid allocating a second panorama-sized canvas on mobile.
+  const tile=document.createElement('canvas');srcw=w;srch=h;tile.width=w;tile.height=128;
+  const c=tile.getContext('2d',{willReadFrequently:true});
+  source=new Uint32Array(w*h);
+  for(let y=0;y<h;y+=128){
+   let rows=Math.min(128,h-y);
+   c.drawImage(im,0,y,w,rows,0,0,w,rows);
+   source.set(new Uint32Array(c.getImageData(0,0,w,rows).data.buffer),y*w);
+  }
+  tile.width=tile.height=0;canvas.dataset.sampled=w;
+ }else canvas.dataset.sampled=w;
+}
+function mixRGB(a,b,t){
+ const s=1-t;
+ return (s*(a&255)+t*(b&255)+.5)|((s*(a>>8&255)+t*(b>>8&255)+.5)<<8)|((s*(a>>16&255)+t*(b>>16&255)+.5)<<16)|0xff000000
+}
+function edgeCPU(u,v,pixel,continuous){
+ const edge=Math.min(u,1-u),pole=Math.min(v,1-v);
+ if(edge<.006&&!continuous){
+  const t=edge/.006;
+  pixel=mixRGB(pixel,sampleCPU(1-u,v),.5*(1-t*t*(3-2*t)))
+ }
+ if(pole<.01){
+  let r=0,g=0,b=0;
+  for(let i=0;i<8;i++){
+   const p=sampleCPU((i+.5)/8,v);r+=p&255;g+=p>>8&255;b+=p>>16&255
+  }
+  const t=pole*100;
+  pixel=mixRGB((r>>3)|((g>>3)<<8)|((b>>3)<<16),pixel,t*t*(3-2*t))
+ }
+ return pixel
+}
+function correctedElevation(x,y){
+ const u=.5+x/360,v=.5-y/180;
+ let t=v;
+ for(let i=0;i<5;i++)t=v-delta(u,t);
+ return (.5-t)*Math.PI
+}
+
  function resize(){
  if(!active||!pic)return;
  const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
- aspect=w/h;let scale=Math.min(gl?2.5:1,gl?Math.max(1.5,devicePixelRatio):1,(gl?4096:1440)/Math.max(w,h));
+ aspect=w/h;let scale=Math.min(gl?3:2,gl?Math.max(1.65,devicePixelRatio):devicePixelRatio,(gl?4608:2048)/Math.max(w,h));
  if(canvas.width!==Math.round(w*scale)||canvas.height!==Math.round(h*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale)}
  paint()
  }
@@ -669,37 +857,45 @@ function photoFrame(){
  rendered++;
  change((x,y)=>[(x-left)/ww,(y-top)/hh],0,0);
 }
-function boundCamera(){
+function expand(t){return Math.tan(Math.atan(t)*1.21)}
+ function contract(t){return Math.tan(Math.atan(t)/1.21)}
+ function shift(){
+  const d=clamp((32-Math.abs(lat))/21,0,1);
+  return lat*rad*d*d*(3-2*d)
+ }
+ function boundCamera(){
  const bounds=arc();if(!bounds)return;
  // Account for perspective at the corners, including while zooming or rotating the phone.
- const y=Math.tan(fov*rad*.5)/Math.max(1,aspect/1.65);
+ const y=expand(lens());
  const half=Math.atan(y)/rad;
  lat=clamp(lat,-72+half,78-half);
- const b=Math.abs(lat)*rad;
- const margin=Math.atan2(y*aspect,Math.cos(b)-y*Math.sin(b))/rad;
+ const b=Math.abs(lat*rad-shift());
+ const margin=Math.atan2(expand(lens()*aspect),Math.cos(b)*Math.cos(shift())-(y+Math.abs(Math.sin(shift())))*Math.sin(b))/rad;
  lon=clamp(lon,bounds[0]+margin,bounds[1]-margin);
 }
 
  function paint(){
  if(!active||!pic)return;
  if(studio())return photoFrame();boundCamera();
- const w=canvas.width,h=canvas.height,a=lon*rad,b=lat*rad,cp=Math.cos(b),sp=Math.sin(b);
- const fy=Math.tan(fov*rad*.5)/Math.max(1,aspect/1.65),fx=fy*aspect;
- if(gl){gl.viewport(0,0,w,h);gl.uniform4f(field,a,b,fx,fy);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+ const w=canvas.width,h=canvas.height,a=lon*rad,s=shift(),scaleY=1/Math.cos(s),bias=Math.tan(s),b=lat*rad-s,cp=Math.cos(b),sp=Math.sin(b);
+ const fy=lens(),fx=fy*aspect;
+ if(gl){gl.viewport(0,0,w,h);gl.uniform2f(gl.getUniformLocation(program,'level'),scaleY,bias);gl.uniform4f(field,a,b,fx,fy);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
  else{
  const pixels=ctx.createImageData(w,h),dst=new Uint32Array(pixels.data.buffer);
+ const continuous=idx===1&&[0,3,4,5].includes(vrScene);
+ const xs=Float32Array.from({length:w},(_,px)=>expand((2*(px+.5)/w-1)*fx)*scaleY);
  for(let py=0;py<h;py++){
- let y=(1-2*py/h)*fy,z=cp-y*sp,b1=y*cp+sp;
+ let y=expand((1-2*(py+.5)/h)*fy)*scaleY+bias,z=cp-y*sp,b1=y*cp+sp;
  for(let px=0;px<w;px++){
- let x=(2*px/w-1)*fx,u=.5+(Math.atan2(x,z)+a)/(2*Math.PI),v=.5-Math.atan2(b1,Math.sqrt(z*z+x*x))/Math.PI;
- dst[py*w+px]=source[Math.min(srch-1,Math.floor(v*srch))*srcw+Math.floor((u-Math.floor(u))*srcw)]
+ let x=xs[px],u=.5+(Math.atan2(x,z)+a)/(2*Math.PI),v=.5-Math.atan2(b1,Math.sqrt(z*z+x*x))/Math.PI;
+ u-=Math.floor(u);v+=delta(u,v);dst[py*w+px]=edgeCPU(u,v,sampleCPU(u,v),continuous);
  }}ctx.putImageData(pixels,0,0)}
  rendered++;
  change?.((x,y)=>{
- const h=(x-lon)*rad,t=y*rad,l=Math.cos(t),z=l*Math.cos(h),right=l*Math.sin(h),up=Math.sin(t),depth=cp*z+sp*up;
- return depth<=.01?[-1,-1]:[.5+.5*right/(depth*fx),.5-.5*(cp*up-sp*z)/(depth*fy)]},lon,lat);
+ const h=(x-lon)*rad,t=correctedElevation(x,y),l=Math.cos(t),z=l*Math.cos(h),right=l*Math.sin(h),up=Math.sin(t),depth=cp*z+sp*up;
+ return depth<=.01?[-1,-1]:[.5+.5*contract(right/depth/scaleY)/fx,.5-.5*contract(((cp*up-sp*z)/depth-bias)/scaleY)/fy]},lon,lat);
  }
- function move(dx,dy,dz=0){lon=arc()||studio()?lon+dx:(lon+dx+3600180)%360-180;lat=clamp(lat+dy,-90,90);fov=clamp(fov+dz,39,93);if(!studio())boundCamera();cancelAnimationFrame(raf);raf=requestAnimationFrame(paint)}
+ function move(dx,dy,dz=0){lon=arc()||studio()?lon+dx:(lon+dx+3600180)%360-180;lat=clamp(lat+dy,-90,90);fov=clamp(fov+dz,studio()?39:innerWidth<650?58:55,studio()?93:91);if(!studio())boundCamera();cancelAnimationFrame(raf);raf=requestAnimationFrame(paint)}
  const open=(url,x=0,y=-7,z=75)=>{
  const request=++loadId;source=null;active=true;lon=x;lat=y;fov=z;touches.clear();drag=null;pic=null;
  $('notice').hidden=true;
@@ -707,11 +903,7 @@ function boundCamera(){
  const im=new Image();im.decoding='async';canvas.style.backgroundImage='url('+(studio()?url:minis[idx][vrScene])+')';canvas.style.backgroundSize='cover';canvas.style.opacity='.45';canvas.dataset.ready='0';
  im.onload=()=>{if(request!==loadId)return;pic=im;
  canvas.dataset.native=im.naturalWidth;
- if(gl){let src=im;const lim=gl.getParameter(gl.MAX_TEXTURE_SIZE);
- if(im.naturalWidth>lim){src=document.createElement('canvas');src.width=lim;src.height=Math.round(lim*im.naturalHeight/im.naturalWidth);src.getContext('2d').drawImage(im,0,0,lim,lim/2)}
- gl.uniform1f(gl.getUniformLocation(program,'continuous'),idx===1&&[0,3,4,5].includes(vrScene)?1:0);
- gl.uniform2f(gl.getUniformLocation(program,'stepUV'),1/src.width,1/src.height);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,src);}
- else if(!studio()){const tmp=document.createElement('canvas');srcw=tmp.width=Math.min(3800,im.naturalWidth);srch=tmp.height=srcw/2;let c=tmp.getContext('2d');c.drawImage(im,0,0,srcw,srch);source=new Uint32Array(c.getImageData(0,0,srcw,srch).data.buffer)}
+ prepare(im);
  resize();canvas.style.backgroundImage='none';canvas.style.opacity='1';canvas.dataset.ready='1'};
  im.onerror=()=>{if(request===loadId){$('way').querySelectorAll('button').forEach(b=>b.hidden=true);canvas.dataset.ready='error';canvas.dispatchEvent(new Event('panofail'))}};im.src=url};
 
@@ -722,15 +914,15 @@ function boundCamera(){
  canvas.addEventListener('pointerdown',e=>{if(!active)return;canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);touches.set(e.pointerId,[e.clientX,e.clientY]);drag=gesture()});
  canvas.addEventListener('pointermove',e=>{
  if(!drag||!touches.has(e.pointerId))return;
- touches.set(e.pointerId,[e.clientX,e.clientY]);const g=gesture(),k=fov/Math.max(1,Math.min(canvas.clientHeight,canvas.clientWidth*1.27));
+ touches.set(e.pointerId,[e.clientX,e.clientY]);const g=gesture(),k=studio()?fov/Math.max(1,Math.min(canvas.clientHeight,canvas.clientWidth*1.27)):2*1.21*lens()/rad/Math.max(1,canvas.clientHeight);
  move((drag[0]-g[0])*k,(g[1]-drag[1])*k,g[2]&&drag[2]?fov*(drag[2]/g[2]-1):0);drag=g
  });
  for(const name of ['pointercancel','pointerup','lostpointercapture'])canvas.addEventListener(name,e=>{touches.delete(e.pointerId);drag=gesture()});
- canvas.addEventListener('dblclick',e=>{if(active)move(0,0,fov<58?78-fov:46-fov)});
+ canvas.addEventListener('dblclick',e=>{if(active)move(0,0,fov<62?(innerWidth<650?88:75)-fov:(studio()?46:58)-fov)});
  canvas.addEventListener('wheel',e=>{if(active){e.preventDefault();move(0,0,e.deltaY*.04)}},{passive:false});
  canvas.addEventListener('keydown',e=>{const d={ArrowRight:[9,0],ArrowLeft:[-9,0],ArrowUp:[0,8],ArrowDown:[0,-8],'+':[0,0,-6],'-':[0,0,6]}[e.key];if(d){e.preventDefault();e.stopPropagation();move(...d)}});
  new ResizeObserver(resize).observe(canvas);
- return {open,move,resize,stop:()=>{loadId++;active=false;touches.clear();pic=null;drag=null},state:()=>({lon,lat,fov,rendered,accelerated:!!gl})}
+ return {open,move,resize,stop:()=>{loadId++;active=false;touches.clear();pic=null;drag=null},state:()=>({lon,lat,fov,rendered,accelerated:!!gl,tanY:studio()?null:lens(),aspect,stretch:1+lens()**2*Math.max(1,aspect**2),hfov:2*1.21*Math.atan(lens()*aspect)/rad,vfov:2*1.21*Math.atan(lens())/rad})}
 }
 
 const banks=[["../media/scene-54.webp?r=4", "../media/scene-21.webp?r=4", "../media/scene-22.webp?r=4", "../media/scene-23.webp?r=4", "../media/scene-24.webp?r=4", "../media/scene-25.webp?r=4", "../media/scene-26.webp", "../media/scene-55.webp"], ["../media/scene-50.webp?r=4", "../media/studio-1.jpg", "../media/scene-56.webp", "../media/scene-53.webp?r=4", "../media/scene-6.webp?r=4", "../media/scene-52.webp?r=4"]];
@@ -759,7 +951,7 @@ function vrEnter(j){
  if(studio())[,u,v]=studioDoor[studioId(n)];
  let [x,y]=project(u,v);
  x*=w;y*=h;
- e.hidden=!(x>=52&&x<=w-52&&y>=110&&y<h-110)||used.some(([l,t])=>Math.abs(x-l)<95&&Math.abs(y-t)<66);
+ e.hidden=!(x>=43&&x<=w-43&&y>=86&&y<h-100)||used.some(([l,t])=>Math.abs(x-l)<95&&Math.abs(y-t)<66);
  if(!e.hidden){e.style.left=x+'px';e.style.top=y+'px';used.push([x,y])}
  });
  $('heading').style.transform='rotate('+(-heading)+'deg)';
