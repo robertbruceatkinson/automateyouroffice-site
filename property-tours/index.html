@@ -2,7 +2,7 @@
 <html lang="en-AU"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>360° tours for holiday homes | Automate Your Office</title>
-<meta name="description" content="Try three interactive 360° examples for holiday rentals. Show guests the layout on your own website. Compare a photo tour, a 360° handover and monthly care.">
+<meta name="description" content="Explore Afterglow and Skyline Retreat. Give guests a room-by-room tour on your own website and help them book the right stay.">
 <link rel="canonical" href="https://automateyouroffice.com.au/property-tours/"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:,">
 <style>
@@ -20,27 +20,25 @@ header,.brand,nav,.cta,.flex,.switch,.action,.tools,.foot{display:flex;align-ite
 @media(max-width:360px){.switch button{font-size:11px}.tools button{width:33px}.brand{font-size:14px}}
 @media(max-height:475px){#viewer.expanded .label,#viewer:fullscreen .label{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head>
+#demo{display:grid;grid-template-columns:1fr 1fr;gap:18px}.stay{min-height:clamp(356px,48vh,590px);position:relative;isolation:isolate;display:flex;align-items:flex-start;justify-content:space-between;flex-direction:column;padding:26px;border-radius:20px;overflow:hidden;background:#162421;color:white;text-decoration:none}.stay:hover{color:white}.stay:focus-visible{outline:4px solid #194cce;outline-offset:4px}.stay img,.stay:after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-2}.stay:after{content:'';background:linear-gradient(0deg,#07111cee 0%,#0c1b2385 31%,transparent 68%,#09132220);z-index:-1}.stay img{transition:transform .7s}.stay:hover img{transform:scale(1.035)}.place{font-size:13px;font-weight:600;background:#0a101dd9;border:1px solid #ffffff42;padding:6px 12px;border-radius:30px}.story{display:grid;gap:8px;text-shadow:0 1px 7px #10151f}.story strong{font:normal clamp(34px,3.6vw,58px)/1.04 Georgia,serif;letter-spacing:-.04em}.story b{justify-self:start;display:flex;gap:17px;color:#0a1022;background:#ffd23f;text-shadow:none;font-size:14px;padding:10px 19px;border-radius:32px;margin-top:7px}.under p{max-width:760px}.placement{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}.placement p{margin-top:14px;font-size:17px;color:var(--dim)}.airbnb{padding:30px;border-radius:18px;background:#f0f4fc}.airbnb .guides{font-size:14px}.intro h1{font-size:clamp(41px,4.25vw,72px)}.placement h2{font-size:clamp(34px,3.3vw,50px)}@media(max-width:760px){#demo,.placement{grid-template-columns:1fr;gap:18px}.stay{min-height:345px;padding:18px}.intro h1{font-size:38px}.airbnb{padding:20px}.under{align-items:flex-start;flex-direction:column;gap:10px}.stay .story{font-size:15px}.place{font-size:12px}.under a{white-space:normal}}@media(prefers-reduced-motion:reduce){.stay img{transition:none}.stay:hover img{transform:none}}</style></head>
 <body><header class="wrap"><a class="brand" href="/"><span class="logo"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path stroke="white" stroke-width="2.4" d="M3 19 11 4h2l8 15M7 14h10"/><circle cx="18" cy="6" r="3" fill="#ffd23f"/></svg></span>Automate Your Office</a><nav aria-label="Main"><a href="#demo">Try a tour</a><a href="#how">How it works</a><a href="#pricing">Prices</a></nav><a class="cta" href="#contact">Ask Rob <span>↗</span></a></header>
 <main>
-<div class="wrap"><section class="intro"><div><span class="eyebrow">360° tours for holiday homes</span><h1>Let guests look around <mark>before they book.</mark></h1></div><div><p>Can the kids sleep in separate beds? Is the kitchen in the same room as the bed? Let guests see for themselves on your booking site.</p><a href="#pricing">See tour prices ↓</a></div></section>
-<section id="demo" aria-label="Try the virtual tours">
-<div id="viewer">
-<canvas tabindex="0" id="pano" aria-label="Interactive panorama. Drag or use arrow keys to look around."></canvas>
-<div class="switch" role="group" aria-label="Choose a sample property"><button data-id="cabin">Bush cabin</button><button data-id="coast">Beach flat</button><button data-id="farm">Farm stay</button></div>
-<span class="badge">Fictional stay · 360° demo</span>
-<button id="destination" hidden><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></i><b id="dest"></b></button>
-<div class="label" aria-live="polite"><h3 id="place"></h3><p id="tip">Drag to look around. Tap the arrow to move.</p></div>
-<div class="tools"><button id="left" aria-label="Turn left">‹</button><button id="right" aria-label="Turn right">›</button><button id="next">Next view</button><button id="reset" aria-label="Reset view">↺</button><button id="full" aria-label="Full screen">⛶</button></div>
-</div>
-<div class="under flex"><p><strong>Try all three.</strong> Each example has two linked views. We made these places up to show how the controls work.</p><a href="#how">How we build yours ↓</a></div>
+<div class="wrap"><section class="intro"><div><span class="eyebrow">Holiday homes &nbsp; / &nbsp; Interactive tours</span><h1>Show guests how the place <mark>fits together.</mark></h1></div><div><p>“Are there steps to the cabin?” “Can the kids sleep in separate beds?” Give guests one link that shows them the answer while they’re still choosing where to stay.</p><a href="#pricing">See prices from A$149 ↓</a></div></section>
+<section id="demo" aria-label="Explore two concept tours">
+<a class="stay" href="afterglow/"><img alt="The patio and grounds of the cabin at sunset" src="media/hills.webp" fetchpriority="high"><span class="place">Eumundi · Hinterland cabin</span><span class="story"><strong>Afterglow</strong><span>Follow the patio steps and the path to the pool.</span><b>Explore in 360° <span>↗</span></b></span></a>
+<a class="stay" href="skyline-retreat/"><img alt="A lounge looking out to the Gold Coast skyline" src="media/coast.webp"><span class="place">Surfers Paradise · Apartment</span><span class="story"><strong>Skyline Retreat</strong><span>Step onto the balcony and find the twin beds.</span><b>Explore in 360° <span>↗</span></b></span></a>
 </section>
+<div class="under flex"><p>These two portfolio concepts combine original photos with illustrated 360° views. See Photos in each tour for the actual spaces.</p><a href="#placement">Where does a tour go? ↓</a></div>
+<section class="block placement" id="placement"><div><span class="eyebrow">From a first look to a booking</span><h2>Let them look around, then pick their dates.</h2><p>On your website, put the tour beside your booking button. Guests can explore on their phone, then return to the same page to check dates.</p><p>Use the same tour in your own social posts and direct enquiries. If one photo already answers the question, start there.</p></div>
+<div class="airbnb"><h3>Already on Airbnb?</h3>
+<p>On Airbnb, group your real photos by room. Show the approach, beds and shared spaces. Add short captions for details a photo can’t show.</p>
+<p>On your website, put your Airbnb listing preview beside the tour. Guests can open Airbnb to check dates and book. Keep links to the tour out of Airbnb listings and messages.</p><p class="guides"><a href="https://www.airbnb.com.au/help/article/477">Airbnb photo tour ↗</a> &nbsp; <a href="https://www.airbnb.com.au/help/article/923">Embed a listing ↗</a> &nbsp; <a href="https://www.airbnb.com.au/help/article/2799">Link rules ↗</a></p></div></section>
 <section class="block" id="how"><span class="eyebrow">How it works</span><h2>Start with a question guests ask.</h2><div class="columns">
 <div><h3><b>01</b> Show us the stay</h3><p>Send a public link and one question. We’ll check where a tour could go on your site and what photos you’d need. If your page already answers it, we’ll tell you.</p></div>
 <div><h3><b>02</b> Walk through a draft</h3><p>You supply photos you can use, a room list and a short video showing how the rooms connect. For a full turn, we need a 360° photo at each stop. We’ll flag any gaps before we quote.</p></div>
 <div><h3><b>03</b> Check it on your phone</h3><p>We aim to send a private preview within five business days of getting the agreed files. You check every route, bed and shared space. One round of changes is included before handover.</p></div>
 </div></section></div>
-<section id="pricing"><div class="wrap block"><span class="eyebrow">Pilot prices · Australian dollars per property</span><h2>Keep the files or get ongoing help.</h2><p class="desc">These are guide prices for tours on your own website. We’ll agree on a full written quote before you commit. Our office automation wage formula doesn’t apply here.</p>
+<section id="pricing"><div class="wrap block"><span class="eyebrow">Pilot prices · Australian dollars per property</span><h2>Keep the files or get ongoing help.</h2><p class="desc">These guide prices cover a tour on your own site. We’ll quote any extra work, including cutaways and aerial illustrations, before you commit.</p>
 <div class="columns">
 <div class="price"><h3>Photo walk-through</h3><strong>A$149</strong><small>Once</small><p>Up to 20 of your still photos, linked by room. Three guest questions answered in the tour. Your web team gets the files.</p><a href="#contact">Ask about photos ↗</a></div>
 <div class="price"><h3>360° walk-through</h3><strong>A$495</strong><small>Once</small><p>Up to eight 360° views you supply. Guests can turn, move through doors and retrace their steps. We check phone and desktop layouts and hand over the files.</p><a href="#contact">Ask about 360° ↗</a></div>
@@ -49,34 +47,11 @@ header,.brand,nav,.cta,.flex,.switch,.action,.tools,.foot{display:flex;align-ite
 <p class="fine">Care starts when the tour goes live. Twelve months with setup comes to A$1,203. Cancel before the next monthly invoice and keep the latest files. Unused updates expire each month. You provide hosting. Photography, travel, extra changes and custom website work are outside these prices.</p>
 </div></section>
 <div class="wrap"><section class="questions block"><div><span class="eyebrow">Before you start</span><h2>What can guests rely on?</h2></div><div>
-<details open><summary>Will you make up missing rooms?</summary><p>No. We can illustrate a missing view for a private review. For a guest tour we use images you have the right to share and ask you to confirm the layout. If a view is missing, we leave it out or ask for another photo.</p></details>
+<details open><summary>Will you make up missing rooms?</summary><p>We leave out missing rooms. The examples above show how an illustrated concept works. For a guest tour we use images you have the right to share and ask you to confirm the layout. If a view is missing, we leave it out or ask for another photo.</p></details>
 <details><summary>Can I put this on Airbnb?</summary><p>We build for your own website. Airbnb <a href="https://www.airbnb.com.au/help/article/2799">restricts external links</a> in listings and messages. Keep Airbnb enquiries on Airbnb.</p></details>
 <details><summary>What if I manage several homes?</summary><p>Start with one home. We can quote the rest once we’ve checked the layouts and your site. We show which unit each tour covers, especially when beds and views vary.</p></details>
 <details><summary>Who controls the finished tour?</summary><p>You keep the delivered files for your site. Your images stay subject to their original licences. Keep out key codes, people, private addresses and guest details. Show stairs and shared areas clearly. A tour can’t certify measurements or access.</p></details>
 </div></section>
 <section class="call" id="contact"><div><h2>Which home should we look at?</h2><p>Text or email me the public page and one thing guests ask about. I’ll check the fit and tell you what I’d need to build it.</p><p style="margin-top:14px">Rob Atkinson · Brisbane &nbsp; <a href="https://www.loom.com/share/d2563489e7fe4360ad238474a9686ac4">Meet Rob on video ↗</a></p></div><div><a class="cta" href="sms:0450316345">Text 0450 316 345 ↗</a><a href="mailto:rob@automateyouroffice.com.au?subject=Holiday%20home%20tour">Email Rob about a tour</a></div></section></div></main>
 <footer class="wrap foot"><span>Automate Your Office</span><nav><a href="/portfolio/">More examples</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav></footer>
-<script src="sphere.js"></script>
-<script>
-const by=id=>document.getElementById(id),canvas=by('pano'),host=by('viewer'),dest=by('destination');
-const stays={cabin:[['Window seat','Kitchen',10,29,-8,61,-13],['Kitchen','Window seat',13,42,-7,72,-14]],coast:[['Living room','Balcony',11,0,-9,0,-15],['Balcony','Living room',14,0,-9,-148,-14]],farm:[['Hallway','Twin room',15,0,-6,0,-13],['Twin room','Hallway',12,0,-10,139,-10]]};
-let which='coast',side=0;
-const cur=()=>stays[which][side];
-const vr=sphere(canvas,(project)=>{let [, , , , ,a,b]=cur(),[x,y]=project(a,b);dest.hidden=!(x>.13&&x<.87&&y>.24&&y<.69&&x*host.clientWidth>60&&(1-x)*host.clientWidth>60);if(!dest.hidden){dest.style.left=x*100+'%';dest.style.top=y*100+'%'}});
-function show(){
- let [place,next,id,yaw,pitch]=cur();
- document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===which));
- by('place').textContent=place;by('dest').textContent=next;by('next').textContent=next+' →';dest.hidden=true;
- by('tip').textContent='Drag to look around. Tap a room name to move.';
- vr.open('view-'+id+'.webp',yaw,pitch,innerWidth<700?88:74)
-}
-function select(){let name=location.hash.slice(1);if(Object.hasOwn(stays,name)){which=name;side=0;show()}}
-document.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{which=b.dataset.id;side=0;history.replaceState(null,'','#'+which);show()});
-dest.onclick=by('next').onclick=()=>{side=1-side;show()};
-by('left').onclick=()=>vr.move(-45,0);by('right').onclick=()=>vr.move(45,0);by('reset').onclick=show;
-by('full').onclick=async()=>{if(document.fullscreenElement){await document.exitFullscreen();return}
-if(host.requestFullscreen){try{await host.requestFullscreen();return}catch{}}host.classList.toggle('expanded');vr.resize()};
-document.addEventListener('keydown',e=>{if(e.key==='Escape')host.classList.remove('expanded')});
-canvas.addEventListener('panofail',()=>{by('tip').textContent='This view could not load. Tap reset to try again.'});
-window.addEventListener('hashchange',select);if(Object.hasOwn(stays,location.hash.slice(1)))select();else show();
-</script></body></html>
+<script>if(["#farm","#coast","#cabin"].includes(location.hash))location.replace("./samples/"+location.hash)</script></body></html>

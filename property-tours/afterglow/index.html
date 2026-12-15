@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><title>Afterglow · Tour concept | Automate Your Office</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}body{--paper:#faf8ef;--lime:#e1efa3;--dark:#162421;--line:#ffffff32;font:14px/1.4 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0;background:var(--dark);color:var(--paper);height:100dvh;display:flex;flex-direction:column;overflow:hidden}button,a{cursor:pointer;color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}button{border:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0;touch-action:manipulation;transition:background .18s,border-color .2s}button:focus-visible,a:focus-visible{outline:3px solid #e8a33f;outline-offset:2px}button:disabled{opacity:.35;cursor:default}svg{stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px;flex:none;vertical-align:middle}header,footer,#modes,.line,.row,#info,.pill,.toptools{display:flex;align-items:center}header{min-height:76px;justify-content:space-between;padding:0 3%;position:relative;z-index:3;gap:18px}#brand{display:flex;gap:13px;align-items:center}#brand>svg{width:33px;height:40px;color:var(--lime)}#brand strong{font:25px Georgia;letter-spacing:-.8px}#brand span,small{display:block;text-transform:uppercase;font-size:10px;font-weight:600;letter-spacing:1.9px;color:#c4cfbf}#brand span{margin-top:1px;font-size:9px}#switch{position:absolute;left:50%;transform:translateX(-50%);gap:4px;display:flex;border:1px solid var(--line);padding:4px;border-radius:80px}#switch button,#modes button,.pill,.circle{border-radius:60px;padding:0 17px;height:38px;white-space:nowrap;font-size:13px;font-weight:550}#switch button[aria-pressed=true]{background:var(--paper);color:var(--dark)}#switch button:not([aria-pressed=true]):hover,.pill:hover,.circle:hover{background:#ffffff29}.pill,.circle{border:1px solid var(--line)}.circle{width:41px;height:41px;padding:0;flex:none}.row{gap:10px}#stage{position:relative;flex:1;isolation:isolate;overflow:hidden;min-height:0;background:#18221d}#stage.air{background:radial-gradient(ellipse at 50% 45%,#faf9ef,#d8d9c9)}#stage.walk{background:linear-gradient(#a8cedc,#fdf4db 53%,#c1c7ac 54%,#aab08f)}#photo,#web,#shade,#marks,#empty,#blur,#static{position:absolute;inset:0;width:100%;height:100%}#blur{background-position:center;background-size:cover;filter:blur(24px) brightness(.56);transform:scale(1.14);z-index:-1}#photo,#web{touch-action:none;user-select:none}#photo{margin:auto;inset:0;overflow:visible}#hero{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}#web{cursor:grab}#web:active{cursor:grabbing}#shade{pointer-events:none;background:linear-gradient(#08151080,transparent 23%,transparent 61%,#05120fbc);z-index:1}.air #shade{background:none}.toptools{position:absolute;z-index:2;top:20px;left:2.7%;right:2.7%;justify-content:space-between;pointer-events:none}.toptools>*{pointer-events:auto}.toptools .circle,#modes,#tools,.hud{background:#10211edc;backdrop-filter:blur(13px);box-shadow:0 3px 14px #0001;border:1px solid #ffffff40}#modes{padding:4px;border-radius:50px;gap:3px;position:absolute;left:50%;transform:translateX(-50%)}#modes button[aria-pressed=true]{background:var(--lime);color:var(--dark)}#modes button:hover{background:#ffffff20}#modes button{height:35px;padding:0 16px}#modes svg{width:16px}#pins,#marks{pointer-events:none}#pins button,#marks button{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);flex-direction:column;gap:5px;font-size:12px;font-weight:600;z-index:2;white-space:nowrap}#pins b,#marks b{border-radius:30px;padding:5px 10px;background:#10211edb;color:white;font-weight:500;box-shadow:0 2px 8px #0002}#pins i,#marks i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 6px #ffffff4a,0 1px 9px #0004;background:#fcfbf3;color:#202e27;font-style:normal;transition:.2s}#pins i svg{stroke-width:2.3}#pins button:hover i,#marks button:hover i{transform:scale(1.13);background:var(--lime)}
+#marks button{flex-direction:row;gap:0;z-index:1}#marks i{width:30px;height:30px;box-shadow:0 2px 8px #0003;background:#203e35;color:white;border:1px solid white}#marks b{display:none;position:absolute;top:106%}#marks button:hover,#marks button:focus{z-index:5}#marks button:hover b,#marks button:focus b{display:block}#marks button.chosen i{background:var(--lime);color:var(--dark)}
+#info{position:absolute;z-index:2;bottom:24px;left:3%;right:3%;justify-content:space-between;align-items:flex-end;pointer-events:none;gap:10px}#info .row{pointer-events:auto}h1,h2{font:normal clamp(32px,3.5vw,57px)/1.08 Georgia,serif;letter-spacing:-1.5px;margin:5px 0 6px}#info small{color:var(--lime)}#caption{margin:0;max-width:600px;font-size:14px;line-height:1.4;text-wrap:balance}#info .circle,.hud{background:#10211ebd;border-color:#ffffff80}#info .circle:hover{background:#304e40}#count{font-variant-numeric:tabular-nums;font-size:13px;padding:0 5px}#info .copy{filter:drop-shadow(0 1px 5px #0007)}.air #info{color:var(--dark)}.air #info small{color:#415a4f}.air #info .copy{filter:none}.air #info h1{font-size:30px}.air #caption{max-width:255px;font-size:13px}#tools{position:absolute;top:50%;right:2.7%;transform:translateY(-50%);display:grid;border-radius:28px;padding:4px;z-index:2}#tools button{width:39px;height:41px;border-radius:30px}#tools button:hover{background:#ffffff22}
+#notice{position:absolute;top:84px;left:50%;transform:translateX(-50%);z-index:2;pointer-events:none;font-size:12px;white-space:nowrap;border-radius:20px;padding:6px 13px}#pad{position:absolute;bottom:26px;right:3%;width:104px;height:104px;border-radius:100%;touch-action:none;z-index:3;cursor:move;background:#14251f8c;border:1px solid #fff8;display:grid;place-items:center}#pad:before,#pad:after{content:'';width:76px;height:1px;background:#ffffff70;position:absolute}#pad:after{transform:rotate(90deg)}#knob{width:40px;height:40px;position:relative;background:var(--lime);border-radius:100%;z-index:1;pointer-events:none}.walk #info{right:150px}.walk #info h1{font-size:32px}.walk #caption{font-size:13px}footer{padding:15px 2.8% max(18px,env(safe-area-inset-bottom));gap:18px}#rail{display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;flex:1;scroll-snap-type:x proximity;padding:2px}#rail::-webkit-scrollbar{display:none}#rail button{position:relative;flex:1 0 112px;height:81px;border-radius:11px;overflow:hidden;scroll-snap-align:center;isolation:isolate;border:2px solid transparent;background:#344842;align-items:end;justify-content:flex-start;padding:0 9px 8px;white-space:nowrap;font-size:12px;text-shadow:0 1px 4px #000;font-weight:600}#rail button img,#rail button:after{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;z-index:-2;transition:transform .3s}#rail button:after{content:'';background:linear-gradient(#0001,#0002 28%,#061513d6);z-index:-1}#rail button:hover img{transform:scale(1.08)}#rail button[aria-current=true]{border-color:var(--lime);color:var(--lime)}#rail button span{position:absolute;top:6px;left:7px;background:#14251eb0;min-width:21px;line-height:21px;border-radius:50%;font-size:11px}#all{font-size:12px;flex-direction:column;min-width:65px}#all svg{width:24px;height:24px}
+dialog{background:#f8f6ec;color:#192c26;border:none;border-radius:20px;max-width:min(92vw,540px);width:100%;max-height:90dvh;padding:26px;box-shadow:0 15px 60px #0004}dialog::backdrop{background:#081813af;backdrop-filter:blur(6px)}dialog .line{justify-content:space-between;gap:10px;margin-bottom:18px}dialog small{color:#506055}dialog .circle{border-color:#ccc}dialog h2{font-size:35px}dialog p{line-height:1.55}dialog a{display:inline-block;margin:5px 14px 0 0;text-underline-offset:3px}dialog h3{font:23px Georgia;margin-bottom:0}#facts button{border-top:1px solid #c9cbbd;padding:14px 0;text-align:left;width:100%;justify-content:space-between;line-height:1.48}#facts strong{display:block;margin-bottom:3px}#facts button:hover,dialog a:hover{color:#64783b}#gallery{max-width:min(94vw,980px)}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px 10px}#grid button{flex-direction:column;justify-content:flex-start;align-items:start;line-height:1.25;text-align:left;font-size:13px}#grid img{width:100%;aspect-ratio:1.5;object-fit:cover;border-radius:7px;background:#dee2d8}#empty{display:grid;place-content:center;justify-items:center;text-align:center;gap:12px;background:#32453f;padding:16px}#static{object-fit:contain}
+@media(max-width:880px){#brand strong{font-size:21px}#brand span{display:none}#brand>svg{width:26px}#switch button{padding:0 12px}header{min-height:65px}.air #info h1{display:none}.air #caption{max-width:100%}.air #info{bottom:10px}.air #info .copy{background:#fbfaf1e8;padding:8px 13px;border-radius:12px}footer{gap:10px}#info h1{font-size:32px}#caption{font-size:13px}#rail button{height:69px;flex-basis:108px}#pins button{font-size:11px}}
+@media(max-width:690px){header{min-height:98px;align-items:flex-start;padding:9px 15px 0}#brand{gap:8px}#brand>svg{height:30px;width:22px}#brand span{display:none}#switch{bottom:8px;width:calc(100% - 28px);padding:2px}#switch button{height:32px;flex:1;font-size:12px}#notes{font-size:12px;height:30px;padding:0 10px}#notes svg{width:15px}.toptools{top:12px;left:12px;right:12px}.toptools .circle{height:35px;width:35px}#modes{gap:0;padding:3px}#modes button{height:31px;padding:0 10px;font-size:12px;gap:4px}#modes svg{width:14px}#info{bottom:14px;left:16px;right:16px;display:block}#info h1,.walk #info h1{font-size:29px;letter-spacing:-.8px;margin:5px 0 6px}#info small{font-size:9px}#info .row{position:absolute;top:-6px;right:0;gap:5px}#info .circle{width:35px;height:35px}#info .row #count{font-size:11px}#caption{font-size:12px;min-height:35px}#pins b{font-size:10px;padding:3px 6px}#pins i{width:27px;height:27px;box-shadow:0 0 0 4px #ffffff45}#pins button{gap:3px;min-width:37px}footer{padding:8px 0 max(10px,env(safe-area-inset-bottom)) 9px}#rail button{height:64px;flex-basis:100px;padding:0 6px 5px;font-size:11px}#rail{gap:5px}#all{font-size:10px;min-width:49px}#all svg{width:20px}#notice{top:59px;font-size:11px}#tools{top:100px;right:10px;transform:none;display:flex}#tools button{width:33px;height:31px}#marks i{width:26px;height:26px;font-size:11px}.walk #info{right:121px}#pad{width:92px;height:92px;bottom:15px}.walk #caption,.air #caption{font-size:12px;min-height:0}.air #info small{display:none}#grid{grid-template-columns:repeat(2,1fr)}dialog{padding:17px}#shade{background:linear-gradient(#08151055,transparent 24%,transparent 62%,#061713df)}}
+@media(max-width:390px){#modes svg{display:none}#info .row #count{display:none}#info h1{font-size:25px}}
+@media(max-height:590px){header{min-height:46px;align-items:center;padding:0 2%}#brand span,#brand strong,#caption,#count,#notes svg,#modes svg{display:none}#notes{height:28px}#brand>svg{width:23px;height:31px}#switch{width:auto;bottom:auto;padding:2px}#switch button{height:29px;font-size:12px}footer{padding:4px 2%}#rail button{height:42px;flex-basis:104px;padding:0 5px 5px;font-size:11px}#rail span{display:none}#info{bottom:7px}#info h1,.walk #info h1{font-size:22px;margin:2px 0}#info .row{top:0}#notice{top:7px;left:65px;transform:none;max-width:120px;white-space:normal;font-size:10px;padding:5px}#modes{padding:2px}#modes button{height:28px;font-size:12px}.toptools{top:6px}#pad{height:77px;width:77px;bottom:8px}#tools{display:flex;right:9px;top:65px}#tools button{width:28px;height:28px}#marks i{width:21px;height:21px;font-size:10px}#pins i{width:23px;height:23px}#pins b{font-size:10px;padding:2px 4px}}
+
+#marks{z-index:2;isolation:isolate;overflow:hidden}
+#marks button{display:flex;visibility:visible;opacity:1}
+#marks button b{pointer-events:none}
+.toptools,#tools,#notice{z-index:4}
+#marks button i{font-weight:700}
+#modes button{transition:none}
+#modes button[aria-pressed=true]:hover{background:var(--lime)}
+#web{z-index:0}
+#photo{z-index:1}
+#pins button{z-index:3}
+@media(max-width:690px){#info .row{top:-45px}#info h1{max-width:100%}#info .copy{min-height:80px} .air #info .copy{min-height:0}#pins b{font-weight:600}#pins i{width:29px;height:29px}#info .row{background:#12221f66;border-radius:32px}#info .copy{pointer-events:none}#info .row{pointer-events:auto}}
+@media(max-height:590px){#info .row{top:0}#info .copy{min-height:0}}
+
+@media(max-width:690px){#modes svg{display:none}#modes button{padding:0 8px}#modes{width:max-content}#pins button b{max-width:90px}#count{display:inline}}
+@media(max-width:360px){#modes button{font-size:11px;padding:0 6px}.toptools{left:6px;right:6px}}
+@media(max-height:590px){#count{display:none}}
+@media(min-width:881px){.air #notice{left:3%;transform:none;top:86px}}
+
+#pano,#way{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#pano{background:#172420;cursor:grab;transition:opacity .21s;outline:none}#pano:active{cursor:grabbing}
+#way{z-index:2;pointer-events:none}#way button{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:5px}
+#way i{display:grid;place-items:center;width:38px;height:38px;border:1px solid white;border-radius:50%;color:#1b3024;background:#f9f8ed;box-shadow:0 0 0 6px #ffffff40,0 4px 12px #0003}
+#way button:hover i{background:var(--lime)}#way span{font-size:12px;white-space:nowrap;font-weight:550;border-radius:22px;padding:5px 11px;background:#10211ede}
+#spin{position:absolute;bottom:25px;right:3%;z-index:3;display:flex;border-radius:32px;padding:4px;background:#10211edc;border:1px solid #fff4;backdrop-filter:blur(8px)}
+#spin button{font-size:23px;border-radius:50%;width:42px;height:42px}#spin button:hover{background:#fff2}#heading{color:var(--lime)}
+.immersive #info{right:265px}.immersive #notice{color:#fffbea;background:#17251fda}
+@media(max-width:690px){.immersive #info{right:10px;bottom:6px}.immersive #info .copy{min-height:69px}.immersive #caption{font-size:11px}#spin{bottom:85px;right:12px}#spin button{width:33px;height:35px}.immersive #title{font-size:26px}}
+@media(max-height:590px){#spin{bottom:6px}#spin button{width:32px;height:32px}.immersive #info .copy{min-height:0}.immersive #notice{left:53px}}
+#stage.walk{background:#162421}#pano{z-index:0}
+#tools button:is(#stairs,#layers){padding:7px 10px;width:auto;height:36px;font-size:12px;font-weight:600}#tools{display:flex;right:2.7%;top:auto;bottom:23px;transform:none;align-items:center}#tools button:hover{background:#ffffff33}#tools #layers{color:var(--lime)}.air #info .copy{background:#fbfaf1e8;padding:9px 14px;border-radius:14px}
+#stage.air{background:radial-gradient(ellipse at 40% 42%,#fffaf0,#e7dfd3)}
+#web,#static{filter:drop-shadow(0px 12px 10px #32200c30)}
+#web{width:100%;height:100%}#static{position:absolute;inset:auto;max-width:none;object-fit:contain}
+#marks button i{width:28px;height:28px;box-shadow:0 0 0 3px #fff5,0 3px 8px #0003}
+#marks button.chosen i{background:#e1efa3}.immersive #info{right:310px}#spin{align-items:center}
+body.wide header,body.wide footer,body.wide .toptools,body.wide #info{display:none}
+body.wide #shade{opacity:.18}body.wide #spin{bottom:15px}
+#rail img{object-fit:cover!important}
+@media(max-width:850px){#tools{top:61px;left:50%;transform:translateX(-50%);right:auto;bottom:auto}#tools button:is(#stairs,#layers){height:32px;white-space:nowrap}#tools button{width:32px;height:32px}.air #info{justify-content:center}.air #info .copy{padding:6px 10px;text-align:center}.air #info small{display:none}.air #caption{font-size:11px}.immersive #info{right:10px;bottom:10px}.immersive #info .copy{min-height:60px}#spin{bottom:83px}#marks i{font-size:11px}#marks button i{width:25px;height:25px}}
+@media(max-height:590px){#spin{bottom:4px}.immersive #info .copy{min-height:0}.air #info{display:none}#tools{top:auto;bottom:4px}#modes button{font-size:11px}.toptools{top:6px}}
+#tools button#sourceStep{padding:7px 9px;width:auto;color:var(--lime);font-size:12px}
+#stairs{box-shadow:0 0 0 1px #ffffff42}
+@media(max-width:440px){#tools button:is(#sourceStep,#stairs,#layers){font-size:11px;padding:6px}#tools button{width:29px;height:30px}}
+@media(max-width:850px){.air #info h1{font-size:18px}.air:has(#sourceStep:not([hidden])) #info h1{display:block}}
+#shortcut{position:absolute;top:23px;left:calc(2.7% + 56px);z-index:3;color:white;border:1px solid #fff5;background:#14241edb;font-size:13px;height:38px;padding:0 15px}.wide #shortcut{display:none}
+@media(max-width:820px){#shortcut{top:66px;left:14px;height:32px;padding:0 12px;font-size:12px}}
+@media(max-height:540px){#shortcut{display:none}}
+#topfull{font-size:20px}.wide .air #tools{top:auto;bottom:12px}
+@media(max-width:360px){#tools button:is(#sourceStep,#stairs,#layers){font-size:10px;padding:4px}#tools button{width:25px}}
+#rail button img{filter:brightness(.78)}#pano[data-ready="0"]{opacity:.28}#stage.walk{background:#15221d}#brand{text-decoration:none}#brand span{letter-spacing:.05em}#info .copy{max-width:100%}#eyebrow{white-space:normal} @media(max-width:410px){.immersive #caption{font-size:11px;max-width:98%} .immersive #eyebrow{font-size:9px}} </style></head>
+<body>
+<header><a href="../" title="See tour pricing and examples" id="brand"><svg viewBox="0 0 36 42"><path d="M2 39V18a16 16 0 1 1 32 0v21H2Zm7 0V18a9 9 0 0 1 18 0v21M18 9v30M2 24h32M9 39l9-15 9 15"/></svg><div><strong>Tour pricing ↗</strong><span>Tour concepts</span></div></a>
+<div id="switch"><button onclick="choose(1)">Afterglow</button><button onclick="choose(0)">Skyline Retreat</button></div>
+<button id="notes" class="pill" onclick="$('guide').showModal()"><i data-icon="info"></i>Stay notes</button></header>
+<main id="stage">
+<div id="blur"></div><div id="photo"><img id="hero" alt=""><div id="pins"></div></div>
+<div hidden id="empty"><strong>Photo unavailable</strong><span>Listing photos need an internet connection.</span><button class="pill" onclick="render()">Retry</button><button class="pill" onclick="setMode(1)">Explore overhead</button></div>
+<canvas id="web" hidden></canvas><img hidden id="static" alt="Overhead"><canvas hidden id="pano" tabindex="0" aria-label="360 degree view. Drag or use arrow keys."></canvas><div id="way" hidden></div>
+<button hidden id="shortcut" class="pill" onclick="jump(14,1);stepView()">Stairs ↗</button><div id="spin" hidden><button id="full" aria-label="Expand view" title="Expand view" onclick="expandView()">⛶</button><button aria-label="Turn left" onclick="vr.move(-45,0)">‹</button><button aria-label="Turn around" onclick="vr.move(180,-8-vr.state().lat)"><svg id="heading" viewBox="0 0 24 24"><path d="M12 2L5 21l7-4 7 4Z" fill="currentColor"/></svg></button><button aria-label="Turn right" onclick="vr.move(45,0)">›</button><button aria-label="Zoom in panorama" onclick="vr.move(0,0,-8)">+</button><button aria-label="Zoom out panorama" onclick="vr.move(0,0,8)">−</button></div>
+<div id="shade"></div>
+<div class="toptools">
+<button class="circle" id="back" title="Return to previous view" aria-label="Back" onclick="goBack()"><i data-icon="back"></i></button>
+<nav id="modes"><button onclick="setMode(0)"><i data-icon="photo"></i>Photos</button><button onclick="setMode(1)"><i data-icon="map"></i>Overhead</button><button onclick="setMode(2)"><i data-icon="walk"></i>Walk</button><button id="aerial" onclick="jump(0,2)">Aerial</button></nav>
+<button class="circle" id="action" title="Hide hotspots"></button></div>
+<div id="marks"></div>
+<div id="notice" class="hud" hidden></div>
+<div id="tools" hidden><button id="topfull" title="Expand overhead" aria-label="Expand overhead" onclick="expandView()">⛶</button><button id="sourceStep" hidden onclick="jump(14,0)">Photo</button><button id="layers" onclick="changeLayer()">Cutaway</button><button id="stairs" onclick="stepView()">Stairs</button><button aria-label="Zoom in" onclick="magnify(1.2)"><i data-icon="plus"></i></button><button aria-label="Zoom out" onclick="magnify(.83)"><i data-icon="minus"></i></button><button aria-label="Top-down view" title="Top-down view" onclick="topView()"><i data-icon="map"></i></button><button aria-label="Reset view" onclick="resetOrbit();draw()"><i data-icon="reset"></i></button></div>
+<div id="info"><div class="copy" aria-live="polite"><small id="eyebrow"></small><h1 id="title"></h1><p id="caption"></p></div><div id="arrows" class="row"><button aria-label="Previous photo" class="circle" onclick="cycle(-1)"><i data-icon="prev"></i></button><span id="count"></span><button aria-label="Next photo" class="circle" onclick="cycle(1)"><i data-icon="next"></i></button></div></div>
+<div id="pad" hidden aria-label="Drag to walk"><div id="knob"></div></div>
+</main>
+<footer><button id="all" onclick="showAll()"><i data-icon="grid"></i><span id="total"></span></button><div id="rail"></div></footer>
+<dialog id="guide"><div class="line"><small id="location"></small><button class="circle" aria-label="Close" onclick="$('guide').close()"><i data-icon="close"></i></button></div><h2 id="stayTitle"></h2><p id="where"></p><div id="facts"></div><h3>About this preview</h3><p id="evidence"></p><p>Open Photos for the listing images. Tap a marker to move or choose a room below. The 360° views and cutaways are artist’s impressions based on photographs. For exact details, see Photos and check access with the host.</p><p>Portfolio concept by Automate Your Office. Photos belong to their owners.</p><div id="sources"></div></dialog>
+<dialog id="gallery"><div class="line"><h2>All photos</h2><button class="circle" aria-label="Close" onclick="$('gallery').close()"><i data-icon="close"></i></button></div><div id="grid"></div></dialog>
+<script src="../media/three.min.js"></script>
+<script>
+const art=null;
+const photos=[[{"id": "2878945441", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/dd6c7116-78c4-452f-bb37-79807176f78f.png", "r": 1.5}, {"id": "2878945356", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/8509b01d-9a2f-4d2e-9b2b-67bc892d7858.png", "r": 1.5}, {"id": "2878945345", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/b7b780c7-83e8-47af-9e49-53f16bafe78c.png", "r": 1.5}, {"id": "2878945346", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/04ef3555-35b0-4b65-b002-ea59d034966f.png", "r": 1.5}, {"id": "2878945332", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/d580226e-18c4-40af-8ede-39bde6b321bc.png", "r": 1.5}, {"id": "2878945398", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/0045b5b1-7540-42dd-8813-47af71d04926.png", "r": 1.5}, {"id": "2878945443", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/94872104-fe28-42a7-9b9c-bd41c30f7b39.png", "r": 1.5}, {"id": "2878945405", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/3a58dc22-4118-482c-89ce-b513494872bb.png", "r": 1.5}, {"id": "2878945580", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/4ea8b35f-b6d3-4034-a8e3-5a6b8eab4ec7.jpeg", "r": 1.5}, {"id": "2878945323", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/fadbca2f-e44a-4d7f-bda9-30e977468720.png", "r": 1.5}, {"id": "2878945427", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/3a9f507c-47a4-43f1-a102-3dc00f30a0bd.png", "r": 1.5}, {"id": "2878945532", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/829bcaa0-9356-496e-9805-151141f95538.png", "r": 1.5}, {"id": "2878945578", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/06345277-ef4a-40eb-818c-aa2ebb256db8.jpeg", "r": 1.5}, {"id": "2878945497", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/583d5328-dad3-4b5e-b0dd-8a1397242f2c.png", "r": 1.5}, {"id": "2878945519", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/69be1045-6f21-41a4-bd0e-3c577edb24cb.png", "r": 0.75}, {"id": "2878945588", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/9663d521-dbfc-4e9f-8ac6-feb8eaa95227.jpeg", "r": 1.5}, {"id": "2878979422", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/5e2c96e6-05f3-4de9-821f-0b0bac66b8c7.jpeg", "r": 1.5}, {"id": "2878945491", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/722fc08c-1971-4973-bb4a-3f7b14915753.png", "r": 1.5}, {"id": "2878945571", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/d128e063-97dd-4e06-a075-816390efecb6.jpeg", "r": 1.5}, {"id": "2878945553", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/d2b60a24-8ac1-4c3d-a32c-3edc7b77589a.jpeg", "r": 1.5}, {"id": "2878945622", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/a38601d3-2fd1-4ca5-8392-abab69756ae6.png", "r": 1.336}, {"id": "2878945633", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/58bdd0ae-0e9a-4540-b277-cab9acc2831c.png", "r": 1.505}, {"id": "2878945651", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1806571364619817655/original/3ec6a328-d4f6-48cc-a231-c94aad16af4c.png", "r": 1.491}], [{"id": "2921353203", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/b70880d5-7349-47f3-92f2-f1271875d9a4.jpeg", "r": 1.328}, {"id": "2921352051", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/827d3460-b12c-498f-bcc4-6592d3deea08.jpeg", "r": 1.327}, {"id": "2921351440", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/cacc8b6e-5ddc-4226-bc60-30fadefe267b.jpeg", "r": 1.327}, {"id": "2921352494", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/7570e2a4-fba8-414d-a209-b13db9340bee.jpeg", "r": 1.324}, {"id": "2921352898", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/2b6da1be-213d-494c-9095-88950953ba97.jpeg", "r": 1.326}, {"id": "2920457694", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/e50a6143-0c37-4415-bf24-c061efc6e6dc.jpeg", "r": 1.329}, {"id": "2921364619", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/fe7093ba-3d15-47b9-9397-a6ec6a5757c0.jpeg", "r": 0.753}, {"id": "2921353596", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/4cd0e352-b3b3-4d43-b1b1-68eb01dc17fe.jpeg", "r": 0.753}, {"id": "2921353977", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/c8c3f0ee-2458-4ee5-a00c-5e37d9184320.jpeg", "r": 1.328}, {"id": "2920457704", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/2e3e0c6f-f355-4a20-9ee4-371062de1434.jpeg", "r": 0.751}, {"id": "2920457729", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/225afa50-ad79-4402-a4e0-e5b78a2d72b7.jpeg", "r": 0.698}, {"id": "2920457706", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/7d061096-cd11-4c61-a1ec-7347f394f1dc.jpeg", "r": 0.753}, {"id": "2921354907", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/666b8cd9-7269-4d6b-b2a2-a2b355fe4b09.jpeg", "r": 0.753}, {"id": "2920458145", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/df9d8b5d-7702-47d7-82ea-99cf22f3e736.jpeg", "r": 1.328}, {"id": "2921355458", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/19bca7ff-00ae-4f7a-96fb-a19c3d1cc53c.jpeg", "r": 1.328}, {"id": "2920458401", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/6705d7b1-891e-4086-bd4c-f671ba5b995a.jpeg", "r": 0.753}, {"id": "2920458488", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/d1c807fb-835a-4fbc-9243-79349780b237.jpeg", "r": 1.326}, {"id": "2920458426", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/49d2e53d-bb04-44ed-93db-444060ae7d9d.jpeg", "r": 1.328}, {"id": "2846986593", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/a1ca4a9f-8bb5-4561-9b78-51a1470ee373.jpeg", "r": 0.914}, {"id": "2920458188", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/e8403faf-6ddd-42ad-8b98-02f20c1c0685.jpeg", "r": 1.328}, {"id": "2920458299", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/fd67564b-e6fc-45f0-aebb-45ecb5709955.jpeg", "r": 1.329}, {"id": "2920458291", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/d3d94d99-18af-4c96-8550-cab99e063042.jpeg", "r": 0.753}, {"id": "2920458499", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/1a09e897-a607-4cad-873f-87a5e96bd7c5.jpeg", "r": 1.317}, {"id": "2920458077", "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1790223105874456559/original/9a90ded8-6b1f-4205-8efa-3285685d360e.jpeg", "r": 1.335}]];
+const fallback=null;
+const stays=[
+{title:'Skyline Retreat',place:'Surfers Paradise',id:'1806571364619817655',start:4,
+sections:[
+['Living room',[4,5,6,7,8,9,10,13],'The seventh guest sleeps on the lounge. The four beds sleep six.'],
+['Balcony',[18,19],'A private balcony looks across the city towards the ocean.'],
+['Kitchen',[12,11],'The breakfast bar faces the dining space and the lounge.'],
+['Queen room',[1,14],'The listing groups these views with the queen bed.'],
+['Twin beds',[2],'Two single beds are shown here.'],
+['Large bedroom',[3],'A large bed and a seat by the window.'],
+['Bath',[15,16],'A bathtub with a dark stone surround.'],
+['Shower',[17],'A second bathroom has a walk-in shower.'],
+['Resort pool',[20],'Shared resort facility. Seen here from above.'],
+['Off site',[21,22,23],'Local attractions, separate from the apartment.']],
+names:['Queen room','Twin beds','Large bedroom','Living room','Dining table','Lounge','Window seats','Looking back','Sofa detail','Open plan','Kitchen','Breakfast bar','Games night','Bedroom view','Bathtub','Vanity','Walk-in shower','Balcony','Ocean view','Resort pool','Surfers Paradise Beach','Cavill Avenue','Movie World'],
+pins:{4:[[40,46,18,'Balcony'],[66,59,8,'Turn around'],[52,75,10,'Dining']],5:[[76,50,18,'Balcony'],[38,67,10,'Dining']],6:[[64,48,18,'Balcony'],[25,53,8,'Turn around']],7:[[72,42,18,'Balcony'],[39,54,8,'Turn around']],8:[[25,50,12,'Kitchen'],[39,67,10,'Dining']],9:[[45,60,6,'Lounge']],10:[[21,50,6,'Lounge'],[78,61,11,'Kitchen']],11:[[70,61,12,'Bar stools']],12:[[50,38,11,'Kitchen']],13:[[56,60,10,'Dining']],1:[[72,41,14,'View']],14:[[32,68,1,'Turn around']],15:[[25,60,16,'Vanity']],16:[[48,54,15,'Bath']],18:[[39,42,19,'City view'],[56,72,6,'Lounge']],19:[[51,64,18,'Balcony']]},
+notes:[['Where does guest seven sleep?','On the couch in the shared living room. The host lists a queen, a double and two singles for the other six guests.',6],['Which room has twin beds?','See the photo with two single beds. Ask the host which room to request.',2],['Is the pool private?','No. This is the shared resort pool, pictured from above.',20]],
+where:'Chevron Renaissance · Surfers Paradise, Queensland.',
+evidence:'The room guide groups spaces separately. Use the tiles for bedrooms and bathrooms. See Photos for the shared pool and local sights.',
+extra:''},
+{title:'Afterglow',place:'Eumundi',id:'1790223105874456559',start:14,
+sections:[
+['Patio',[14,15,17],'The approach has sandstone steps and a handrail. There is no step-free entrance.'],
+['Studio',[1,2],'The sofa, kitchenette and bed share one open studio.'],
+['Kitchenette',[3,4,5,6,7],'The host lists an induction cooktop and bar fridge.'],
+['Queen bed',[9,8],'One queen bed for two. The bed opens directly onto the sitting area.'],
+['Ensuite',[10,11,12,13],'The shower and vanity sit through the doorway beside the television.'],
+['Fire pit',[18,16],'Private gravel terrace. The fire pit is subject to fire bans.'],
+['Boardwalk',[22,20],'Timber boards lead to a glass gate at the pool.'],
+['Plunge pool',[19,21,23,24],'Private pool on a shared rural block. The host says the main house is visible from the pool.']],
+names:['Open studio','Sitting area','Kitchenette','Cooktop','Sofa to kitchen','Bathroom doorway','Bench detail','Bedside','Queen bed','Ensuite','Vanity','Rain shower','Basin','Covered patio','Studio entrance','Hoop pine','Dusk on the patio','Fire pit','Pool at sunset','Pool deck','Pasture view','Boardwalk','After dark','Hinterland'],
+pins:{14:[[38,63,18,'Fire pit'],[57,51,22,'Boardwalk'],[85,55,15,'Entrance']],15:[[69,52,1,'Step inside'],[32,64,14,'Patio']],1:[[16,47,10,'Ensuite'],[58,54,9,'Bed'],[80,70,2,'Sofa']],2:[[24,54,9,'Bed'],[53,67,3,'Kitchenette']],3:[[72,54,4,'Cooktop'],[26,68,2,'Sofa']],4:[[33,59,5,'Turn around'],[77,60,7,'Detail']],5:[[30,47,3,'Counter'],[65,46,6,'Doorway'],[43,71,1,'Studio']],6:[[75,44,12,'Shower'],[25,50,3,'Kitchenette']],7:[[52,45,3,'Kitchenette']],8:[[50,62,9,'Queen bed']],9:[[43,42,10,'Ensuite'],[22,53,3,'Kitchenette'],[72,59,8,'Bedside']],10:[[34,57,11,'Vanity'],[74,46,12,'Shower']],11:[[48,55,13,'Basin']],12:[[43,43,10,'Turn around'],[74,58,13,'Basin']],13:[[46,57,11,'Vanity']],16:[[44,64,18,'Fire pit'],[77,67,20,'Pool deck']],17:[[42,62,18,'Terrace'],[77,52,22,'Walkway']],18:[[65,47,22,'Boardwalk'],[37,63,14,'Patio']],19:[[52,60,23,'After dark']],20:[[70,52,19,'Pool'],[27,71,22,'Walkway']],21:[[27,65,20,'Pool deck'],[61,39,24,'Daylight']],22:[[51,45,20,'Pool gate'],[25,70,18,'Terrace']],23:[[50,62,20,'Daylight']],24:[[26,65,20,'Pool deck'],[62,40,21,'Twilight']]},
+notes:[['Can I avoid stairs?','No. The host describes large sandstone steps with a handrail. They are visible beyond the patio.',14],['Is there a separate bedroom?','The bed and sitting area share one open space. You can see both in this view.',1],['Is the pool secluded?','The pool is for cabin guests only. Two other homes share the block and the main house is visible from the pool.',20]],
+where:'Eumundi, Queensland. The guest studio shares the property with two other homes.',
+evidence:'The entrance steps climb from the patio towards the hill. The timber path runs from the terrace to the pool gate.'}];
+
+const plates=["../media/map-30.webp", "../media/map-40.webp"];
+const anchors=[
+[[793,420,85],[788,124,85],[785,770,119],[1240,736,95],[1240,335,95],[300,330,95],[390,740,92],[156,726,92]],
+[[364,234,34],[320,135,39],[231,142,52],[443,72,46],[276,53,51],[358,350,28],[208,402,26],[198,578,30]]];
+const stops=anchors;
+let stairCam=-1;let renderer,scene,cam,focus,zoom=1,tilt,angle,panX,panY,frame,held={},stick=[],walls=[],things=[],layers=0,previousPlate=null,tex,roof,modelNo=-1,stairData;
+const T=THREE, pi=Math.PI;
+function resetOrbit(){stairCam=-1;angle=idx?-.17:.16;tilt=1.16;zoom=innerWidth<700?.88:.93;panX=panY=0;layers=0}
+function topView(){stairCam=-1;tilt=pi/2-.0001;angle=0;panX=panY=0;zoom=1;draw()}
+function stepView(){
+ if(noGL){angle=0;panX=-184;panY=-47;zoom=2.48;stairCam=0;draw();return}
+ stairCam=(stairCam+1)%3;
+ angle=[.78,-.95,.01][stairCam];tilt=[.51,.68,.41][stairCam];
+ zoom=innerWidth<700?2.55:3.25;panX=156-340;panY=293-340;layers=0;draw()
+}
+function makeScene(){
+ if(modelNo===idx)return;
+ if(!renderer)renderer=new T.WebGLRenderer({canvas:$('web'),alpha:true,antialias:true,preserveDrawingBuffer:true});
+ if(scene){scene.traverse(m=>{m.geometry?.dispose();if(m.material)[].concat(m.material).forEach(t=>t.dispose())});tex.dispose()}
+ scene=new T.Scene();cam=new T.OrthographicCamera(-1,1,1,-1,1,15000);
+ let W=idx?680:1536,D=idx?680:1024;
+ modelNo=idx;walls=[];things=[];roof=null;
+ tex=new T.TextureLoader().load(plates[idx],()=>draw());tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+ const print=new T.MeshBasicMaterial({map:tex}),mats=new Map();
+ function mat(c){if(c.isMaterial)return c;if(!mats.has(c))mats.set(c,new T.MeshStandardMaterial({color:c,roughness:.81}));return mats.get(c)}
+ const glass=new T.MeshPhysicalMaterial({color:0xb6e2e4,roughness:.13,transparent:true,opacity:.22,depthWrite:false,side:T.DoubleSide});
+ const steel=mat(0x3e3935),bone=mat(0xfff5e7),stone=mat(0xc7a47a),wood=mat(0x99623d);
+ function add(g,m,x,y,z,bucket){let a=new T.Mesh(g,m);a.position.set(x,y,z);scene.add(a);if(bucket)bucket.push(a);return a}
+ function slab(x,z,r,b,lo,hi,c=bone,photo=true,bucket=null){
+ let w=r-x,d=b-z,g=new T.BoxGeometry(w,hi-lo,d),m=mat(c);
+ if(photo){let uv=g.attributes.uv,p=g.attributes.position;
+ for(let j=8;j<12;j++)uv.setXY(j,(p.getX(j)+(x+r)/2)/W,1-(p.getZ(j)+(z+b)/2)/D);
+ m=[m,m,print,m,m,m]}
+ return add(g,m,(x+r)/2,(lo+hi)/2,(b+z)/2,bucket)
+ }
+ function round(x,z,r,lo,hi,c=wood,photo=true,bucket=things){
+ let g=new T.CylinderGeometry(r,r,hi-lo,64),p=g.attributes.position,uv=g.attributes.uv,m=mat(c);
+ if(photo){for(let j=0;j<p.count;j++)uv.setXY(j,(p.getX(j)+x)/W,1-(p.getZ(j)+z)/D);m=[m,print,m]}
+ return add(g,m,x,(lo+hi)/2,z,bucket)
+ }
+ function rod(a,b,r,c=steel,bucket=null){
+ let u=new T.Vector3(...a),v=new T.Vector3(...b),d=v.clone().sub(u),mid=u.clone().lerp(v,.5);
+ let ob=add(new T.CylinderGeometry(r,r,d.length(),12),mat(c),mid.x,mid.y,mid.z,bucket);
+ ob.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());return ob
+ }
+ function panel(x,z,r,b,lo,hi,patch,tint=0xffffff,useTop=false){
+ let obj=slab(x,z,r,b,lo,hi,tint,true),uv=obj.geometry.attributes.uv,[u1,v1,u2,v2]=patch;
+ for(let face of [0,1,4,5]){
+ for(let j=4*face;j<4*face+4;j++)uv.setXY(j,(j%2?u2:u1)/W,1-((j%4<2?v1:v2)/D));obj.material[face]=print
+ }
+ return obj
+ }
+ function wall(x,z,r,b,normal,h=idx?92:222){
+ let a=slab(x,z,r,b,0,h,bone,true);walls.push([a,normal,h]);
+ let onX=(r-x)>(b-z),long=onX?r-x:b-z;
+ function detail(l,u,c,offset=0,inset=0){let e=onX?0:1,f=1-e;let q=slab(x-e*.65+inset*f,z-f*.65+inset*e,r+e*.65-inset*f,b+f*.65-inset*e,l,u,c,false);walls.push([q,normal,h,l,u])}
+ detail(0,h*.04,0xbba78d);detail(h*.94,h*.965,0xfff6e8);
+ if(normal[1]===-1&&long>260){
+ let large=idx?false:!(x>70&&x<400&&z>550);
+ if(large){
+ let pane=slab(x+long*.15,b+.06,x+long*.85,b+.47,h*.23,h*.88,0xb8bdba,false);
+ walls.push([pane,normal,h,h*.23,h*.88]);
+ for(let k=0;k<5;k++){let l=x+long*(.15+.175*k);let post=slab(l,b+.5,l+2,b+1.2,h*.23,h*.88,0xfff9ee,false);walls.push([post,normal,h,h*.23,h*.88])}
+ for(let side of [.08,.83])for(let k=0;k<6;k++){let l=x+long*side+k*6;let drape=slab(l,b+1,l+6,b+6+k%2*4,3,h*.91,k%2?0xc6a886:0xd9c4a6,false);walls.push([drape,normal,h,3,h*.91])}
+ }
+ }
+ if(idx&&normal[1]===-1)for(let i=1;i<11;i++)detail(i*h/11,i*h/11+.35,0xe2daca);
+ }
+ function sides(x,z,r,b,t){wall(x,z,r,z+t,[0,-1]);wall(x,z+t,x+t,b-t,[-1,0]);wall(r-t,z+t,r,b-t,[1,0]);wall(x,b-t,r,b,[0,1])}
+ function furniture(x,z,r,b,h,c=wood,lo=0){return slab(x,z,r,b,lo,h,c,true,things)}
+ function bedding(x,z,r,b,side=0){
+ let k=idx?.45:1;
+ furniture(x+3,z+2,r-3,b-2,32*k,0x6a4833);
+ furniture(x,z,r,b,54*k,0xecdbc3,32*k);
+ let w=r-x,d=b-z;
+ if(side===0){furniture(x+5,z+4,r-5,z+d*.19,66*k,bone,54*k);furniture(x,z+d*.72,r,b-2,57*k,0xc5a98a,54*k)}
+ else furniture(side===1?x+6:r-w*.2,z+8,side===1?x+w*.2:r-6,b-8,67,bone,54)
+ }
+ function lamp(x,z,r,k=1){
+ round(x,z,r,0,43*k,wood);round(x,z,r*.13,43*k,75*k,steel,false);
+ round(x,z,r*.68,67*k,89*k,0xffebb8)
+ }
+ if(!idx){
+ for(let box of [[532,186,1034,959],[114,161,493,544],[1068,161,1426,544],[1073,585,1453,926],[63,585,265,924],[295,585,497,924]]){
+ let [x,z,r,b]=box;slab(x,z,r,b,-24,0,0xbba388);if(x!==532)sides(...box,10)
+ }
+ slab(539,59,1031,195,-17,0,0xc9baa4);wall(532,183,545,952,[-1,0]);wall(1020,184,1034,952,[1,0]);wall(540,941,1023,957,[0,1]);
+ for(let z of [62,192]){
+ let h=z===62?92:218;slab(545,z,1024,z+3,0,h,glass,false);
+ for(let x of [545,665,785,905,1024])rod([x,0,z],[x,h,z],2.1,steel);
+ rod([545,h,z],[1024,h,z],2,steel)}
+ bedding(205,266,380,451,1);bedding(1128,249,1210,435);bedding(1275,249,1357,435);bedding(1173,667,1318,850,2);
+ for(let [x,z] of [[184,262],[184,459],[1110,263],[1232,263],[1261,263],[1377,263],[1157,685],[1347,685]])lamp(x,z,16);
+ furniture(744,230,971,317,48,0x19304c);furniture(884,310,970,505,48,0x19304c);
+ furniture(744,229,972,249,80,0x22344a,48);furniture(950,247,972,505,80,0x22344a,48);
+ furniture(553,318,597,450,48,0xe9dac2);furniture(555,338,561,436,132,steel,48);
+ // Glass tables on central plinths. Only the breakfast bar has a row of stools in the references.
+ for(let [x,z,w,d,h] of [[789,394,42,60,39],[798,588,92,44,72]]){
+ slab(x-w,z-d,x+w,z+d,h-3,h,glass,false,things);
+ slab(x-w*.45,z-d*.52,x+w*.45,z+d*.52,0,3,steel,false,things);
+ slab(x-w*.33,z-d*.37,x+w*.33,z+d*.37,3,h-3,0xe8d8c5,false,things);
+ slab(x-4,z-d*.37-.5,x+4,z+d*.37+.5,3,h-3,steel,false,things);
+ }
+ // Continue the clear carpet beside the dining table through the table footprint.
+ let floor=slab(672,511,912,665,0,.3,0x736354,true,things),uv=floor.geometry.attributes.uv;
+ for(let j=8;j<12;j++)uv.setXY(j,(j%2?663:616)/W,1-((j<10?515:653)/D));
+ for(let x of [700,787,873]){round(x,720,22,62,68,steel);round(x,720,4,0,62,steel,false)}
+ for(let x=649;x<940;x+=49)slab(x,803,x+48,807,0,83,0x87502c,false);
+ for(let z of [791,832,873,914])slab(956,z,1014,z+1,0,165,0x514b47,false);
+ furniture(648,740,944,806,83,wood);furniture(643,736,947,807,89,0x392c27,83);furniture(608,874,951,939,89,wood);furniture(957,792,1013,940,171,steel);
+ for(let x of [722,850]){round(x,127,39,39,46,0x887259);for(let j of [-1,1])for(let a of [-1,1])rod([x+26*j,0,127+25*a],[x+21*j,44,127+21*a],2.3,wood)}
+ round(786,142,20,0,47,wood);
+ for(let x of [71,303]){furniture(x+141,612,x+182,700,81,wood);slab(x+77,716,x+79,898,0,175,glass,false,things)}
+ furniture(442,709,485,820,47,bone);
+ for(let [x,z,r] of [[604,140,32],[982,243,25],[420,489,26],[1390,862,31],[1360,490,22]])round(x,z,r,0,60,0x485628);
+ }else{
+ // Site coordinates. x increases right when facing the cabin. z increases towards the pool.
+ const terrain=new T.PlaneGeometry(W,D,170,170);terrain.rotateX(-pi/2);
+ const pos=terrain.attributes.position;
+ for(let i=0;i<pos.count;i++)pos.setY(i,grade(pos.getX(i)+340,pos.getZ(i)+340));
+ terrain.computeVertexNormals();add(terrain,print,340,0,340);
+ for(let side of [0,1,2,3]){
+ let p=[],faces=[];for(let i=0;i<=170;i++){let v=i*4,x=side===0?0:side===1?680:v,z=side===2?0:side===3?680:v;p.push(x,grade(x,z),z,x,-67,z);let j=i*2;if(i)faces.push(j-2,j-1,j,j,j-1,j+1)}
+ let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setIndex(faces);g.computeVertexNormals();add(g,new T.MeshStandardMaterial({color:0x806749,side:T.DoubleSide}),0,0,0)}
+ slab(208,14,506,268,-8,0,0xbdab91);slab(230,268,486,461,-19,-.25,stone);
+ wall(209,14,506,21,[0,-1]);wall(209,19,216,187,[-1,0]);wall(499,19,506,187,[1,0]);
+ wall(335,20,344,91,[1,0],81);
+ wall(215,81,251,89,[0,1],80);wall(275,81,342,89,[0,1],80);wall(245,20,249,76,[1,0],72);
+ for(let x of [211,390,502])rod([x,0,265],[x,101,265],1.55,bone);
+ for(let x of [275,368,398,465])rod([x,0,190],[x,92,190],1.4,bone);
+ for(let pair of [[276,366],[401,465]])slab(pair[0],189,pair[1],190,0,85,glass,false);
+ bedding(404,25,477,115);lamp(393,42,8,.45);lamp(487,42,8,.45);
+ furniture(217,95,242,179,38,wood);furniture(217,94,243,179,41,0xd2beaa,38);
+ furniture(282,144,370,184,21,0xe3d3bb);furniture(282,172,370,184,36,0xd4bfa4,21);
+ furniture(215,196,243,229,22,0x483e36);round(327,131,15,16,18,wood);
+ for(let a=0;a<2*pi;a+=pi/10){let x=327+14*Math.cos(a),z=131+14*Math.sin(a);rod([x,0,z],[x,16,z],.32,wood)}
+ for(let i=0;i<4;i++)slab(218,96+i*20,242,114+i*20,2,37,wood,true);
+ // Ensuite vanity faces the doorway, shower on left and WC on right.
+ slab(253,21,291,38,3,28,0x996b48,false);
+ slab(253,21,291,38,28,29,0xc99369,false);
+ slab(262,21,282,22,39,63,0xb6c9c9,false);
+ round(272,31,6,29,33,0xf6efe5,false);
+ round(272,31,5,33,33.2,0xd9d0bd,false);
+ rod([272,24,23],[272,37,23],.55,0xbc8b45);
+ rod([272,37,23],[272,37,29],.55,0xbc8b45);
+ slab(345,29,347,71,27,54,0x262728,false);
+ for(let i of [0,1])slab(283+43*i,145,324+43*i,167,21,23,0xf5e5d7,true);
+ for(let x of [292,354])slab(x,152,x+7,175,23,29,0xccbaa3,true);
+ round(305,38,6,0,15,bone);round(305,38,4,15,16,0xded7cd,false);
+ round(232,33,4,68,70,0xb6b4ac);rod([232,70,20],[232,70,33],.75,steel);
+
+ for(let x of [303,360]){
+ round(x,226,12,16,18,steel);
+ for(let j of [-8,8])for(let f of [-8,8])rod([x+j,0,226+f],[x+.77*j,17,226+.77*f],.65,steel);
+ for(let a=pi;a<pi*2;a+=.17)rod([x+11*Math.cos(a),18,226+11*Math.sin(a)],[x+13*Math.cos(a),34,226+13*Math.sin(a)],.58,steel)
+ }
+ round(333,224,11,19,21,steel);rod([333,0,224],[333,20,224],1,steel);
+ round(359,349,22,8,13,0x3d2d24);round(359,349,13,5,8,0x463322);
+ for(let a=0;a<2*pi;a+=pi*2/3)rod([359+17*Math.cos(a),0,349+17*Math.sin(a)],[359+10*Math.cos(a),8,349+10*Math.sin(a)],1.2,steel)
+ for(let x=237;x<489;x+=36)panel(x,457,x+35,475,-18,11,[x,458,x+35,471]);
+ for(let x=101;x<184;x+=28)for(let y=0;y<3;y++)panel(x,239,x+27.8,261,y*14,(y+1)*14,[105+27*y,242,128+27*y,257]);
+ for(let z=117;z<235;z+=24)for(let y=0;y<3;y++)panel(185,z,204,z+23.8,y*14,(y+1)*14,[105+27*y,242,128+27*y,257]);
+ stairData=flight();
+ for(let s of stairData){
+ let a=panel(s.x-8.4,261,s.x+8.4,325,-7,s.y,[s.x-7.9,263,s.x+7.9,310]);let uv=a.geometry.attributes.uv;
+ for(let j=8;j<12;j++)uv.setY(j,1-(j<10?265:307)/680);
+ a.name='tread-'+s.i;
+ let edge=slab(s.x+7.9,261,s.x+8.5,325,s.y-1,s.y+.01,0xd5ae7a,false);edge.name='lip-'+s.i
+ }
+ slab(185,261,233,326,-12,0,wood).name='lower-landing';slab(84,261,101,325,-5,42,0x555533).name='upper-landing';
+ for(let d of [0,.5,1])rod([185-84*d,42*d,315],[185-84*d,42*d+34,315],1.5,steel);
+ rod([187,33,315],[99,77,315],1.9,steel).name='uphill-rail';rod([185,23,315],[101,65,315],1.25,steel);
+ const pathY=z=>-Math.max(0,Math.min(1,(z-326)/155))*12;
+ for(let z=326;z<481;z+=6)slab(185,z,235,z+6,pathY(z)-4,pathY(z),wood);
+ slab(132,477,267,567,-39,-12.3,wood);
+ for(let x of [153,233])rod([x,-12,475],[x,29,475],1.5,steel);
+ slab(153,474,233,475,-12,28,glass,false);slab(266,478,267,565,-12,28,glass,false);
+ round(197,578,62,-62,-10,0xd0c3ab,true,null).name='pool-lip';round(197,578,57,-10,-9.4,0x3f7e80,true,null);
+ for(let x=25;x<=665;x+=80)rod([x,-51,649],[x,-8,649],2,steel);
+ for(let y of [-19,-29,-40])rod([0,y,649],[680,y,649],1.5,steel);
+ // Wall cladding, skirting and doorway reveals, cut in sections so the roof lifts cleanly.
+ for(let range of [[210,276],[365,397],[464,502]]){
+ let [l,r]=range;wall(l,187,r,194,[0,1],94);
+ for(let k=0;k<12;k++){
+ let y=k*7.75,t=slab(l,194,r,195,y,y+7.42,k%2?0xf1e7db:0xf5ebde,false);
+ walls.push([t,[0,1],94,y,y+7.42])
+ }}
+ for(let x=218;x<241;x+=2.5)slab(x,228,x+1.85,229.65,.8,20,0x4a4139,false);
+ for(let i=0;i<4;i++){let z=96+i*20;panel(242,z,243,z+19.5,2,37,[255,99,268,143]);rod([243,31,z+5],[243,31,z+14],.33,steel)}
+ // Keep the tub lip and the boardwalk deck within the grass bank.
+ for(let i=0;i<72;i++){
+ let a=i*pi/36,b=(i+1)*pi/36;rod([197+60*Math.cos(a),-9,578+60*Math.sin(a)],[197+60*Math.cos(b),-9,578+60*Math.sin(b)],1.8,0xf3e3cb)
+ }
+ roof=new T.Group();scene.add(roof);
+ for(let side of [-1,1]){
+ let panel=new T.Mesh(new T.BoxGeometry(317,3,136),mat(0xc4c5bd));panel.position.set(357,107,141+side*66);panel.rotation.x=side*.12;roof.add(panel);
+ for(let x=202;x<515;x+=7){let seam=new T.Mesh(new T.BoxGeometry(.9,1.6,136),mat(0x999f9d));seam.position.set(x,109,141+side*66);seam.rotation.x=side*.12;roof.add(seam)}}
+ }
+ scene.add(new T.HemisphereLight(0xfff9ec,0xccb39e,1.68));
+ let light=new T.DirectionalLight(0xfff3da,1.95);light.position.set(-700,1300,480);scene.add(light);
+}
+function flight(){return Array.from({length:5},(_,i)=>({i,x:185-(i+.5)*16.8,z:293,y:(i+1)*42/5}))}
+function grade(x,z){
+ const clamp=x=>Math.max(0,Math.min(1,x)),smooth=t=>clamp(t)**2*(3-2*clamp(t));
+ const rim=1-smooth((x-185)/22),hill=1-smooth((x-101)/81);
+ let frac=1-smooth((z-238)/28);
+ let y=42*(rim*frac+hill*(1-frac))*(1-smooth((z-326)/157))-53*smooth((z-399)/246);
+ if(x>=101&&x<=185&&z>=260&&z<=325)y=Math.max(-2,(185-x)*.5-6);
+ if(x<101&&z>=260&&z<326)y=42;
+ if(x>=184&&x<=232&&z>=326&&z<485)y=Math.min(y,-3-(z-326)*.079);
+ if(x>=209&&x<=505&&z<=455)y=Math.min(y,-2);
+ if(x>=132&&x<=269&&z>=475&&z<=568)y=Math.min(y,-17);
+ return y
+}
+function draw(){
+ if(mode!==1)return; if(noGL)angle=0;
+ let close=idx&&stairCam>=0;
+ $('sourceStep').hidden=!close;
+ $('stairs').textContent=close?'Next angle':'Stairs';
+ $('stairs').title=close?'Change stair view':'See the sandstone steps';
+ txt('title',close&&noGL?'Sandstone steps':close?['From the patio','From the hill','Side view'][stairCam]:s.title);
+ txt('caption',close?'The steps lead uphill. The boardwalk leads to the pool.':noGL?'Tap a number to explore.':innerWidth<700?'Drag to orbit. Pinch to zoom. Tap a number.':'Drag to orbit. Shift-drag to pan. Tap a number to step inside.');
+ const w=$('stage').clientWidth,h=$('stage').clientHeight,W=idx?680:1536,H=idx?680:1024;
+ if(!h||!w)return;
+ const fit=Math.min((w-(w<=690?18:112))/W,(h-(h<360?80:w<=690?172:105))/H),scale=fit*zoom;
+ let u=W/2+panX,v=H/2+panY,y=idx?10:45;
+ const el=$('static');
+ if(noGL){
+ el.style.width=W*scale+'px';el.style.height=H*scale+'px';el.style.left=((w-W*scale)/2-panX*scale)+'px';el.style.top=((h-H*scale)/2-panY*scale)+'px';el.style.transform='rotate('+angle+'rad)';
+ }else{
+ let ratio=Math.min(2,window.devicePixelRatio||1,3100/Math.max(w,h));
+ if(renderer.getPixelRatio()!==ratio)renderer.setPixelRatio(ratio);
+ if(renderer.domElement.width!==Math.floor(w*ratio)||renderer.domElement.height!==Math.floor(h*ratio))renderer.setSize(w,h,false);
+ let sx=Math.sin(angle),cz=Math.cos(angle);
+ Object.assign(cam,{left:-w/scale/2,right:w/scale/2,top:h/scale/2,bottom:-h/scale/2});
+ cam.position.set(u+5000*sx*Math.cos(tilt),y+5000*Math.sin(tilt),v+5000*cz*Math.cos(tilt));cam.lookAt(u,y,v);cam.updateProjectionMatrix();cam.updateMatrixWorld();
+ for(let [a,[i,j],height,lower=0,upper=height] of walls){
+ let front=i*sx+j*cz;
+ let collapse=layers===1||layers===2?1:Math.max(.06,1-Math.max(0,front+.08)*3.6);
+ a.scale.y=layers===3?.065:collapse;a.position.y=(lower+upper)*a.scale.y*.5
+ }
+ if(roof)roof.visible=layers===2;
+ renderer.render(scene,cam)
+ }
+ let projected=[];
+ for(let [i,m] of [...$('marks').children].entries()){
+ let [x,z,alt]=anchors[idx][i],dx=x-u,dz=z-v;
+ let p=noGL?{x:(dx*Math.cos(angle)-dz*Math.sin(angle))*scale*2/w,y:-(dx*Math.sin(angle)+dz*Math.cos(angle))*scale*2/h}:new T.Vector3(x,alt,z).project(cam);
+ let l=w*(p.x+1)/2,t=h*(1-p.y)/2;
+ m.hidden=close||(idx&&layers===2&&i<=4)||l<15||l>w-15||t<18||t>h-15||projected.some(([a,b])=>Math.hypot(a-l,b-t)<29);
+ m.style.left=l+'px';m.style.top=t+'px';if(!m.hidden)projected.push([l,t])
+ }
+ $('layers').textContent=['Cutaway','Full walls','Roof','Low walls'][layers];
+ $('layers').setAttribute('aria-label','Change layer. Showing '+$('layers').textContent);
+}
+function overhead(){
+ resetOrbit();if(previousPlate){[angle,tilt,zoom,panX,panY,layers,stairCam]=previousPlate;previousPlate=null}
+ if(!noGL){try{makeScene()}catch(e){console.warn(e);noGL=true}}
+ $('web').hidden=noGL;$('static').hidden=!noGL;$('pad').hidden=$('notice').hidden=true;$('tools').hidden=false;
+ $('stairs').hidden=!idx||noGL;$('layers').hidden=noGL;
+ if(noGL){$('static').src=plates[idx];angle=0}
+ $('marks').innerHTML=anchors[idx].map((a,i)=>'<button class="'+(i===sec?'chosen':'')+'" aria-label="Walk in '+s.sections[i][0]+'" onclick="walkTo('+i+')"><i>'+(i+1)+'</i><b>'+s.sections[i][0]+'</b></button>').join('');
+ txt('eyebrow',s.place+'  /  '+(noGL?'Overhead':'3D cutaway'));txt('title',s.title);txt('caption',innerWidth<700&&!noGL?'Drag to orbit. Pinch to zoom. Tap a number.':noGL?'Tap a number to explore.':'Drag to orbit. Shift-drag to pan. Tap a number to step inside.');
+ action();draw()
+}
+function magnify(f){zoom=Math.min(4,Math.max(.55,zoom*f));draw()}
+function changeLayer(){if(stairCam>=0)resetOrbit();layers=(layers+1)%4;if(!idx&&layers===2)layers=3;draw()}
+function bindScene(){
+ let cv=$('web'),pts=new Map(),snap;
+ function take(){let [a,b]=[...pts.values()];return b?[(a[0]+b[0])/2,(a[1]+b[1])/2,Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1]))]:a&&[...a,0]}
+ $('static').style.touchAction='none';
+ $('static').onpointerdown=e=>{e.target.setPointerCapture(e.pointerId);dragging=[e.clientX,e.clientY]};
+ $('static').onpointermove=e=>{if(!dragging)return;let k=(idx?680:1536)/e.target.clientWidth;panX+=(dragging[0]-e.clientX)*k;panY+=(dragging[1]-e.clientY)*k;dragging=[e.clientX,e.clientY];draw()};
+ $('static').onlostpointercapture=()=>dragging=null;
+ cv.onwheel=e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.0016))};
+ cv.oncontextmenu=e=>e.preventDefault();
+ cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);snap=take()};
+ cv.onpointermove=e=>{if(!snap||!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);let q=take(),dx=q[0]-snap[0],dy=q[1]-snap[1];
+ if(q[2]||e.shiftKey||e.buttons===2){
+ if(q[2]&&snap[2])zoom=Math.min(4,Math.max(.55,zoom*q[2]/snap[2]));
+ let k=(cam.right-cam.left)/cv.clientWidth,sn=Math.sin(angle),cs=Math.cos(angle);dy/=Math.sin(tilt);
+ panX-=(dx*cs+dy*sn)*k;panY-=(dy*cs-dx*sn)*k
+ }else {angle-=dx*.008;tilt=Math.max(.30,Math.min(1.5706,tilt+dy*.007))}
+ snap=q;draw()};
+ cv.onlostpointercapture=e=>{pts.delete(e.pointerId);snap=take()};
+ $('photo').onpointerdown=e=>{if(!e.target.closest('button')){dragging=e.clientX;$('photo').setPointerCapture(e.pointerId)}};
+ $('photo').onpointerup=e=>{if(dragging!=null&&Math.abs(e.clientX-dragging)>44)cycle(e.clientX>dragging?-1:1);dragging=null};
+}
+
+const hillPhoto="../media/pasture.webp";const minis=[["../media/small-54.webp", "../media/small-21.webp", "../media/small-22.webp", "../media/small-23.webp", "../media/small-24.webp", "../media/small-25.webp", "../media/small-26.webp", "../media/small-55.webp"], ["../media/small-50.webp", "../media/small-1.webp", "../media/small-2.webp", "../media/small-3.webp", "../media/small-56.webp", "../media/small-53.webp", "../media/small-6.webp", "../media/small-52.webp", "../media/small-41.webp"]],aggregate="../media/terrace.webp";
+function sphere(canvas,change){
+ const gl=canvas.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});
+ let program,pic,ctx,field,raf,loadId=0,drag=null,active=false,source,srcw,srch,rendered=0;
+ const rad=Math.PI/180,clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ const touches=new Map();let lon=0,lat=0,fov=76,aspect=1;
+ if(gl){
+ const shader=(kind,body)=>{let s=gl.createShader(kind);gl.shaderSource(s,body);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s};
+ program=gl.createProgram();
+ gl.attachShader(program,shader(gl.VERTEX_SHADER,'attribute vec2 p; varying vec2 q;void main(){q=p;gl_Position=vec4(p,0.,1.);}'));
+ gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`precision highp float;
+ uniform vec4 camera;uniform sampler2D grit;uniform float patio;uniform float fire;uniform sampler2D vista;uniform float hasVista;uniform vec2 stepUV;uniform sampler2D img;varying vec2 q;
+ void main(){
+ vec2 uv=q*vec2(camera.z,camera.w);
+ float ca=cos(camera.y),sa=sin(camera.y);
+ vec3 d=normalize(vec3(uv.x,uv.y*ca+sa,ca-uv.y*sa));
+ float u=fract(0.5+(atan(d.x,d.z)+camera.x)/6.283185307);
+ float v=0.5-asin(clamp(d.y,-1.,1.))/3.14159265;
+ float edge=min(u,1.-u);
+ vec3 c=texture2D(img,vec2(u,v)).rgb;
+ vec2 s=vec2(stepUV.x,0.);
+ vec2 t=vec2(0.,stepUV.y);
+ vec3 around=(texture2D(img,vec2(u,v)+s).rgb+texture2D(img,vec2(u,v)-s).rgb+texture2D(img,vec2(u,v)+t).rgb+texture2D(img,vec2(u,v)-t).rgb)*.25;
+ c+=clamp(.21*(c-around),vec3(-.045),vec3(.045));
+ if(edge<.013)c=mix(c,texture2D(img,vec2(1.-u,v)).rgb,0.5*(1.-smoothstep(0.,.013,edge)));
+ float pole=smoothstep(.0,.075,min(v,1.-v));
+ if(pole<1.){vec3 s=vec3(0.);for(int j=0;j<8;j++){s+=texture2D(img,vec2((float(j)+.5)/8.,v)).rgb;}c=mix(s*.125,c,pole);}
+  // Patio bed is a horizontal plane. Match the graded terrace perimeter, poles and fire bowl.
+ if(patio>.5 && v>.58 && (u<.2||u>.78)){
+ float x=u*1774., y=v*887.;
+ float left=step(x,350.);
+ float lip=mix(529.-.056*(x-1550.),530.-.12*min(x,100.)+.117*max(0.,x-100.),left);
+ float rim=mix(706.-.00132*(1774.-x)*(1774.-x),706.-.00130*x*x-.00077*max(0.,x-210.)*max(0.,x-210.),left);
+ float inside=smoothstep(lip-1.,lip+2.,y)*(1.-smoothstep(rim-3.,rim+3.,y));
+ inside*=smoothstep(7.,9.,abs(x-246.))*smoothstep(7.,9.,abs(x-1525.));
+ float pit=length((vec2(x,y)-vec2(1639.,556.))/vec2(33.,25.));inside*=smoothstep(.96,1.22,pit);
+ float az=(u-.5)*6.2831853;float down=max(.06,(v-.5)*3.14159265);
+ vec2 ground=vec2(sin(az),cos(az))*1.15/tan(down);
+ vec3 chip=texture2D(grit,ground).rgb;
+ vec3 chip2=texture2D(grit,ground.yx*.73).rgb;
+ vec3 stones=(chip*.83+chip2*.17)*vec3(.84,.80,.80);
+ c=mix(c,stones,inside*.99);
+ }
+ if(patio>.5){
+ float az=(u-.00555556)*6.28318531;
+ float t=(.5-v)*3.14159265;
+ float z=cos(az)*cos(t);
+ float x=sin(az)*cos(t);
+ float y=sin(t);
+ float dep=z*.99254615-y*.12186934;
+ if(dep>.14){
+ vec2 fc=vec2(.5+x/(2.125*dep),.5-(y*.99254615+z*.12186934)/(1.53465*dep));
+ float theta=(fract(u+.5)-.5)*6.28318531;
+ float hemi=theta>0.? .866: .879;
+ if(abs(theta)<hemi){
+ fc.x=.5+.500*(.38*theta/hemi+.62*tan(theta)/tan(hemi));
+ vec2 margin=min(fc,1.-fc);
+ float w=smoothstep(.002,.018,margin.x)*smoothstep(.0,.105,margin.y);
+ c=mix(c,texture2D(vista,fc).rgb,w*hasVista);}
+ }}
+ if(fire>.5 && v>.59){
+ float x=u*1774., y=v*887.;
+ float edge=755.-217.*smoothstep(.0,.215,min(u,1.-u));
+ edge=max(edge,538.+35.*smoothstep(.61,.83,u));
+ float cover=smoothstep(edge+3.,edge+20.,y);
+ float pit=length((vec2(x,y)-vec2(834.,631.))/vec2(112.,74.));
+ cover*=smoothstep(.93,1.16,pit);
+ float az=(u-.5)*6.2831853;
+ vec2 st=vec2(sin(az),cos(az))*1.4/tan((v-.5)*3.14159265);
+ vec3 stone=texture2D(grit,st).rgb*vec3(.89,.84,.80);
+ c=mix(c,stone,cover*.83);
+ }
+
+ gl_FragColor=vec4(c,1.);}`));
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+ const vert=gl.getAttribLocation(program,'p');gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);gl.enableVertexAttribArray(vert);gl.vertexAttribPointer(vert,2,gl.FLOAT,false,0,0);
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(let axis of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,axis,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);field=gl.getUniformLocation(program,'camera');
+ gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([188,168,150,255]));
+ gl.uniform1i(gl.getUniformLocation(program,'grit'),1);
+ gl.activeTexture(gl.TEXTURE0);let tile=new Image();tile.onload=()=>{gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,tile);gl.generateMipmap(gl.TEXTURE_2D);gl.activeTexture(gl.TEXTURE0);paint()};tile.src=aggregate;
+ gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([188,168,150,255]));
+ gl.uniform1i(gl.getUniformLocation(program,'vista'),2);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ gl.activeTexture(gl.TEXTURE0);
+ let vpic=new Image();vpic.onload=()=>{gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,vpic);gl.uniform1f(gl.getUniformLocation(program,'hasVista'),1.);gl.activeTexture(gl.TEXTURE0);paint()};vpic.src=hillPhoto;
+ }else ctx=canvas.getContext('2d');
+ function resize(){
+ if(!active||!pic)return;
+ const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
+ aspect=w/h;let scale=Math.min(gl?2.5:1,gl?devicePixelRatio:1,(gl?4096:1440)/Math.max(w,h));
+ if(canvas.width!==Math.round(w*scale)||canvas.height!==Math.round(h*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale)}
+ paint()
+ }
+ function paint(){
+ if(!active||!pic)return;
+ const w=canvas.width,h=canvas.height,a=lon*rad,b=lat*rad,cp=Math.cos(b),sp=Math.sin(b);
+ const fy=Math.tan(fov*rad*.5)/Math.max(1,aspect/1.65),fx=fy*aspect;
+ if(gl){gl.viewport(0,0,w,h);gl.uniform4f(field,a,b,fx,fy);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+ else{
+ const pixels=ctx.createImageData(w,h),dst=new Uint32Array(pixels.data.buffer);
+ for(let py=0;py<h;py++){
+ let y=(1-2*py/h)*fy,z=cp-y*sp,b1=y*cp+sp;
+ for(let px=0;px<w;px++){
+ let x=(2*px/w-1)*fx,u=.5+(Math.atan2(x,z)+a)/(2*Math.PI),v=.5-Math.atan2(b1,Math.sqrt(z*z+x*x))/Math.PI;
+ dst[py*w+px]=source[Math.min(srch-1,Math.floor(v*srch))*srcw+Math.floor((u-Math.floor(u))*srcw)]
+ }}ctx.putImageData(pixels,0,0)}
+ rendered++;
+ change?.((x,y)=>{
+ const h=(x-lon)*rad,t=y*rad,l=Math.cos(t),z=l*Math.cos(h),right=l*Math.sin(h),up=Math.sin(t),depth=cp*z+sp*up;
+ return depth<=.01?[-1,-1]:[.5+.5*right/(depth*fx),.5-.5*(cp*up-sp*z)/(depth*fy)]},lon,lat);
+ }
+ function move(dx,dy,dz=0){lon=(lon+dx+3600180)%360-180;lat=clamp(lat+dy,-90,90);fov=clamp(fov+dz,39,93);cancelAnimationFrame(raf);raf=requestAnimationFrame(paint)}
+ const open=(url,x=0,y=-7,z=75)=>{
+ const request=++loadId;source=null;active=true;lon=x;lat=y;fov=z;touches.clear();drag=null;pic=null;
+ const im=new Image();im.decoding='async';canvas.style.backgroundImage='url('+minis[idx][vrScene]+')';canvas.style.backgroundSize='cover';canvas.style.opacity='.45';canvas.dataset.ready='0';
+ im.onload=()=>{if(request!==loadId)return;pic=im;
+ canvas.dataset.native=im.naturalWidth;
+ if(gl){let src=im;const lim=gl.getParameter(gl.MAX_TEXTURE_SIZE);
+ if(im.naturalWidth>lim){src=document.createElement('canvas');src.width=lim;src.height=lim/2;src.getContext('2d').drawImage(im,0,0,lim,lim/2)}
+ gl.uniform1f(gl.getUniformLocation(program,'fire'),idx===1&&vrScene===5?1:0);gl.uniform1f(gl.getUniformLocation(program,'patio'),idx===1&&vrScene===0?1:0);
+ gl.uniform2f(gl.getUniformLocation(program,'stepUV'),1/im.naturalWidth,1/im.naturalHeight);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,src);}
+ else{const tmp=document.createElement('canvas');srcw=tmp.width=Math.min(3800,im.naturalWidth);srch=tmp.height=srcw/2;let c=tmp.getContext('2d');c.drawImage(im,0,0,srcw,srch);source=new Uint32Array(c.getImageData(0,0,srcw,srch).data.buffer)}
+ resize();canvas.style.backgroundImage='none';canvas.style.opacity='1';canvas.dataset.ready='1'};
+ im.onerror=()=>{if(request===loadId){canvas.dataset.ready='error';canvas.dispatchEvent(new Event('panofail'))}};im.src=url};
+
+ function gesture(){
+ const [a,b]=[...touches.values()];if(!a)return null;
+ return b?[(a[0]+b[0])/2,(a[1]+b[1])/2,Math.max(2,Math.hypot(b[0]-a[0],b[1]-a[1]))]:[...a,0];
+ }
+ canvas.addEventListener('pointerdown',e=>{if(!active)return;canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);touches.set(e.pointerId,[e.clientX,e.clientY]);drag=gesture()});
+ canvas.addEventListener('pointermove',e=>{
+ if(!drag||!touches.has(e.pointerId))return;
+ touches.set(e.pointerId,[e.clientX,e.clientY]);const g=gesture(),k=fov/Math.max(1,Math.min(canvas.clientHeight,canvas.clientWidth*1.27));
+ move((drag[0]-g[0])*k,(g[1]-drag[1])*k,g[2]&&drag[2]?fov*(drag[2]/g[2]-1):0);drag=g
+ });
+ for(const name of ['pointercancel','pointerup','lostpointercapture'])canvas.addEventListener(name,e=>{touches.delete(e.pointerId);drag=gesture()});
+ canvas.addEventListener('dblclick',e=>{if(active)move(0,0,fov<58?78-fov:46-fov)});
+ canvas.addEventListener('wheel',e=>{if(active){e.preventDefault();move(0,0,e.deltaY*.04)}},{passive:false});
+ canvas.addEventListener('keydown',e=>{const d={ArrowRight:[9,0],ArrowLeft:[-9,0],ArrowUp:[0,8],ArrowDown:[0,-8],'+':[0,0,-6],'-':[0,0,6]}[e.key];if(d){e.preventDefault();e.stopPropagation();move(...d)}});
+ new ResizeObserver(resize).observe(canvas);
+ return {open,move,resize,stop:()=>{loadId++;active=false;touches.clear();pic=null;drag=null},state:()=>({lon,lat,fov,rendered,accelerated:!!gl})}
+}
+
+const banks=[["../media/scene-54.webp", "../media/scene-21.webp", "../media/scene-22.webp", "../media/scene-23.webp", "../media/scene-24.webp", "../media/scene-25.webp", "../media/scene-26.webp", "../media/scene-55.webp"], ["../media/scene-50.webp", "../media/scene-1.webp", "../media/scene-2.webp", "../media/scene-3.webp", "../media/scene-56.webp", "../media/scene-53.webp", "../media/scene-6.webp", "../media/scene-52.webp", "../media/scene-41.webp"]];
+const routes=[[[[1, -7, -11], [2, 142, -11]], [[0, 166, -12]], [[0, 119, -6]], [], [], [], [], []], [[[1, 36, -11], [5, 152, -22], [6, -142, -17]], [[4, -26, -12], [2, -96, -21], [3, 77, -16], [0, 151, -9]], [[1, -127, -19], [3, 145, -14]], [[1, -160, -17], [2, -134, -4]], [[1, 167, -17]], [[0, 161, -13], [6, 84, -16]], [[7, 0, -16], [5, -94, -21], [0, -139, -7]], [[6, 136, -15]], [[0, 8, -2], [5, 0, -15], [7, -72, -37]]]],views=[[[0, -8], [0, -12], [-17, -9], [-24, -9], [17, -12], [-9, -10], [15, -10], [-13, -11]], [[31, -8], [9, -10], [0, -11], [0, -12], [-9, -10], [18, -11], [4, -12], [14, -25], [0, -14]]];let panoramas,doors,looks;
+let vrActive=false,vrScene,vr,previousAngle=null;
+function vrEnter(j){
+ vrActive=true;vrScene=j;panoramas=banks[idx];doors=routes[idx];looks=views[idx];
+ $('stage').className='walk immersive';$('web').hidden=$('pad').hidden=$('arrows').hidden=$('marks').hidden=true;
+ $('pano').hidden=$('way').hidden=$('spin').hidden=false;$('notice').hidden=true;
+
+ $('shortcut').hidden=!(idx&&j===0);txt('eyebrow',s.title+'   /   '+(j===8?'Aerial concept':'360° concept   /   '+(j+1)+' of 8'));
+ txt('title',j===8?'Above the terrace':s.sections[j][0]);txt('caption',idx&&j===7?'The pool is for cabin guests. The main house is visible from the pool.':doors[j].length?'Drag to look. Tap a marker to move.':'Drag to look. Pick another room below.');
+ $('action').innerHTML=icon('reset');$('action').title='Reset view';$('action').setAttribute('aria-label','Reset view');
+ $('way').innerHTML=doors[j].map(([k])=>'<button hidden aria-label="Move to '+s.sections[k][0]+'" onclick="walkTo('+k+')"><i>'+icon('up')+'</i><span>'+s.sections[k][0]+'</span></button>').join('');
+ const entry=idx&&[0,5,6,8].includes(j);
+ if(entry)$('way').insertAdjacentHTML('beforeend','<button hidden aria-label="See uphill stairs" onclick="jump(14,1);stepView()"><i>'+icon('map')+'</i><span>Stairs</span></button>');
+ if(!vr)vr=sphere($('pano'),(project,heading,tilt)=>{
+ const w=$('stage').clientWidth,h=$('stage').clientHeight;
+ let used=[];
+ [...$('way').children].forEach((e,i)=>{
+ let [,u,v]=doors[vrScene][i]||[0,({0:-112,5:112,6:160,8:-53})[vrScene],-7],[x,y]=project(u,v);
+ x*=w;y*=h;
+ e.hidden=!(x>=52&&x<=w-52&&y>=110&&y<h-110)||used.some(([l,t])=>Math.abs(x-l)<95&&Math.abs(y-t)<66);
+ if(!e.hidden){e.style.left=x+'px';e.style.top=y+'px';used.push([x,y])}
+ });
+ $('heading').style.transform='rotate('+(-heading)+'deg)';
+ });
+
+ const a=previousAngle||looks[j];previousAngle=null;vr.open(panoramas[j],a[0],a[1],a[2]||(innerWidth<650?88:75));
+ $('rail').querySelectorAll('img').forEach((el,i)=>{el.onerror=null;el.hidden=false;el.src=minis[idx][i]});
+}
+function walkTo(j){jump(s.sections[j][1][0],2)}
+function exitVR(){if(!mode&&document.body.classList.contains('wide'))expandView();if(vrActive){vr.stop();vrActive=false}for(let t of ['pano','way','spin','shortcut'])$(t).hidden=true}
+function walkStep(k){
+ let h=vr.state().lon+(k<0?180:0);
+ if(!doors[vrScene].length){walkTo((sec+1)%8);return}let nearest=doors[vrScene].map(([j,dir])=>[j,Math.abs(((dir-h+900)%360)-180)]).sort((a,b)=>a[1]-b[1])[0];
+ if(nearest[1]>69)vr.move(((doors[vrScene].find(d=>d[0]===nearest[0])[1]-vr.state().lon+540)%360)-180,-8-vr.state().lat);
+ else walkTo(nearest[0])
+}
+
+document.getElementById('pano').addEventListener('panofail',()=>{$('notice').hidden=false;txt('notice','View unavailable · Choose another room')});
+
+function expandView(){
+ let on=document.body.classList.toggle('wide');$('full').setAttribute('aria-label',on?'Exit expanded view':'Expand view');
+ if(on){document.body.requestFullscreen?.().catch(()=>{})}else if(document.fullscreenElement)document.exitFullscreen?.().catch(()=>{});resize()
+}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){document.body.classList.remove('wide');$('full').setAttribute('aria-label','Expand view')}resize()});
+const $=id=>document.getElementById(id);
+const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+({
+info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11v6M12 7v.5',back:'M9 5l-6 6 6 6M3 11h12q6 0 6 7',photo:'M3 4h18v16H3zM3 18l6-7 5 5 3-3 4 4M16 8a1 1 0 1 0 2 0 1 1 0 1 0-2 0',map:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',walk:'M14 4a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0M5 13l2-4 6-2 3 5 4 1M13 7l-2 7 5 3 1 5M11 14l-3 5-4 2',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',close:'M5 5l14 14M5 19L19 5',plus:'M4 12h16M12 4v16',minus:'M4 12h16',reset:'M3 11a9 9 0 1 1 2 7M3 4v7h7',grid:'M3 3h7v7H3zM3 14h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7z',eye:'M2 12Q12-3 22 12 12 27 2 12ZM9 12a3 3 0 1 1 6 0 3 3 0 1 1-6 0',off:'M2 2l20 20M4 9l-2 3q6 8 12 7M9 5q6-2 13 7l-3 4',up:'M5 15l7-7 7 7',arrow:'M4 12h16M14 6l6 6-6 6'
+})[name]+'"/></svg>';
+document.querySelectorAll('[data-icon]').forEach(e=>e.outerHTML=icon(e.dataset.icon));
+let idx,n,mode,s,sec,trail=[],order=[],visible=true,dragging,noGL=false,railKey='',seq=0;
+const txt=(key,t)=>$(key).textContent=t;
+stays[1].pins[0]=[[62,24,15,'Entrance'],[39,30,14,'Patio'],[54,47,18,'Fire pit'],[34,48,22,'Boardwalk'],[31,72,20,'Pool']];
+const imgURL=(k,width=1920)=>k===0?art:photos[idx][k-1].url+'?im_w='+width;
+function choose(i){
+ if(idx===i)return; if(idx!=null){let u=new URL(i?'../afterglow/':'../skyline-retreat/',location.href);history.replaceState(null,'',u)}
+ idx=i;s=stays[i];trail=[];n=idx?15:s.start;mode=2;visible=true;previousAngle=previousPlate=null;$('aerial').hidden=!idx;
+ order=s.sections.flatMap(gr=>gr[1]);railKey='';
+ [...$('switch').children].forEach((el,k)=>el.setAttribute('aria-pressed',k===1-idx));
+ txt('total',order.length+' photos');txt('location',s.place+'  /  QLD');txt('stayTitle',s.title);document.title=s.title+' · 360° concept | Automate Your Office';txt('where',s.where);txt('evidence',s.evidence);
+ $('facts').innerHTML=s.notes.map(([q,a,k])=>'<button onclick="$(\'guide\').close();jump('+k+',0)"><span><strong>'+q+'</strong>'+a+'</span>'+icon('arrow')+'</button>').join('');
+ $('sources').innerHTML='<a rel="noopener noreferrer" target="_blank" href="https://www.airbnb.com.au/rooms/'+s.id+'">View on Airbnb ↗</a>'+(false?'<a rel="noopener noreferrer" target="_blank" href="'+s.extra+'">Resort aerial ↗</a>':'');
+ $('grid').innerHTML='';render()
+}
+function showAll(){
+ $('grid').innerHTML=s.names.map((name,i)=>'<button onclick="$(\'gallery\').close();jump('+(i+1)+',0)"><img alt="" src="'+imgURL(i+1,480)+'">'+(i+1)+' · '+name+'</button>').join('');$('gallery').showModal()
+}
+function jump(k,m=mode){
+ if(n!==k||mode!==m){trail.push([n,mode,vrActive?[vr.state().lon,vr.state().lat,vr.state().fov]:null,mode===1?[angle,tilt,zoom,panX,panY,layers,stairCam]:null]);if(trail.length>120)trail.shift()}
+ n=k;mode=m;render()
+}
+function goBack(){if(trail.length){[n,mode,previousAngle,previousPlate]=trail.pop();render()}}
+function setMode(m){jump(n===0||m===2&&sec>=stops[idx].length?s.start:n,m)}
+function cycle(delta){if(n===0)return jump(delta>0?s.start:order.at(-1),0);jump(order[(order.indexOf(n)+delta+order.length)%order.length],0)}
+function resize(){
+ if(vrActive){vr.resize();return}if(mode){draw();return}
+ const st=$('stage'),w=st.clientWidth,h=st.clientHeight,r=n===0?1.5:photos[idx][n-1].r;
+ let pw=Math.min(w,h*r);
+ if(w<=690&&h>420)pw=Math.min(w,Math.max(h-214,140)*r);
+ $('photo').style.width=pw+'px';$('photo').style.height=pw/r+'px';
+ $('photo').style.bottom=w<=690&&h>420?'80px':'0'
+}
+function action(){
+ let name=mode===2?'Reset position':visible?'Hide hotspots':'Show hotspots';
+ $('action').title=name;$('action').setAttribute('aria-label',name);$('action').innerHTML=icon(mode===2?'reset':visible?'eye':'off');
+ $('pins').hidden=!visible||!!mode;$('marks').hidden=!visible||mode!==1
+}
+$('action').onclick=()=>{if(vrActive){vr.open(panoramas[vrScene],...looks[vrScene],innerWidth<650?88:75)}else{visible=!visible;action()}};
+function setRail(){
+ let key=idx+':'+mode;
+ if(key!==railKey){railKey=key;$('rail').innerHTML=s.sections.slice(0,mode?stops[idx].length:undefined).map(([label,ids],i)=>'<button title="Jump to '+label+'" onclick="jump('+ids[0]+',mode?2:0)"><img alt="" onerror="this.hidden=true" src="'+(mode?minis[idx][i]:imgURL(ids[0],480))+'"><span>'+(i+1)+'</span>'+label+'</button>').join('')}
+ Array.from($('rail').children).forEach((b,i)=>{b.setAttribute('aria-current',sec===i);if(sec===i)b.scrollIntoView({inline:'nearest',block:'nearest'})})
+}
+function render(){
+ exitVR();const version=++seq;cancelAnimationFrame(frame);held={};stick=[0,0];dragging=null;
+ sec=n===0?0:s.sections.findIndex(v=>v[1].includes(n));let [label,ids,copy]=s.sections[sec];
+ $('stage').className=['gallery','air','walk'][mode];$('back').disabled=!trail.length;
+ [...$('modes').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===(n===0?3:mode)));
+ $('photo').hidden=$('blur').hidden=!!mode;$('arrows').hidden=!!mode||n===0;
+ $('empty').hidden=$('static').hidden=true;$('web').hidden=!mode;$('notice').hidden=!mode;
+ $('pad').hidden=mode!==2;$('tools').hidden=mode!==1;setRail();
+ if(mode===2){vrEnter(n===0?8:sec);return}
+ if(mode===1){overhead();return}
+ if(!mode){
+ let hero=$('hero');hero.style.visibility='hidden';$('blur').style.backgroundImage='none';$('pins').innerHTML='';
+ hero.onload=()=>{if(seq!==version)return;hero.style.visibility='visible';$('blur').style.backgroundImage='url("'+hero.src+'")';
+ $('pins').innerHTML=(s.pins[n]||[]).map(([x,y,k,name])=>'<button style="left:'+x+'%;top:'+y+'%" onclick="jump('+k+')" aria-label="'+name+'"><i>'+icon('up')+'</i><b>'+name+'</b></button>').join('')};
+ hero.onerror=()=>{if(seq!==version)return;if(hero.src.endsWith('=1920'))hero.src=imgURL(n,1200);else {$('empty').hidden=false;$('photo').hidden=true}};
+ hero.alt=n===0?'Afterglow':s.names[n-1]+' in '+s.title;hero.src=imgURL(n);
+ txt('eyebrow',s.place+'  /  '+(sec===8?'Shared':sec===9?'Off site':label));txt('title',s.names[n-1]);txt('caption',copy);txt('count',String(order.indexOf(n)+1).padStart(2,'0')+'  /  '+order.length);
+
+ }
+ action();resize()
+}
+onkeydown=e=>{if(document.querySelector('dialog[open]')||e.altKey||e.metaKey||e.ctrlKey)return;let k=e.key.toLowerCase();if(k==='escape'&&document.body.classList.contains('wide')){expandView();return}
+ if(vrActive&&k!=='escape'){
+ let turn={a:[-9,0],d:[9,0],arrowleft:[-9,0],arrowright:[9,0],arrowup:[0,9],arrowdown:[0,-9],'+':[0,0,-7],'-':[0,0,7]}[k];
+ if(turn){e.preventDefault();vr.move(...turn)}else if(!e.repeat&&k==='w')walkStep(1);else if(!e.repeat&&k==='s')goBack();else if(k==='f')expandView();return}
+ if(mode===1&&'wasd+-'.includes(k)&&k.length===1){
+ let xx=k==='a'?-1:k==='d'?1:0,zz=k==='w'?-1:k==='s'?1:0;
+ if(k==='+'||k==='-')magnify(k==='+'?1.12:.89);
+ else{let d=(idx?38:78)/zoom;panX+=(Math.cos(angle)*xx+Math.sin(angle)*zz)*d;panY+=(Math.cos(angle)*zz-Math.sin(angle)*xx)*d;draw()}return}
+ if(k==='escape')goBack();else if(!mode&&['arrowleft','arrowright'].includes(k))cycle(k==='arrowleft'?-1:1);else if(mode===2)held[k]=true;else if(mode===1&&k.startsWith('arrow')){if(k==='arrowleft'||k==='arrowright')angle+=k==='arrowleft'?-.12:.12;else tilt=Math.min(1.5706,Math.max(.30,tilt+(k==='arrowup'?.1:-.1)));draw()}};
+onkeyup=e=>delete held[e.key.toLowerCase()];onblur=()=>{held={};stick=[0,0]};
+window.addEventListener('resize',resize);
+bindScene();choose(location.pathname.includes('/skyline-retreat/')?0:1);if(idx&&location.hash==='#aerial'){jump(0,2);trail=[];$('back').disabled=true}
+if(idx&&location.hash==='#steps'){jump(14,0)}
+if(idx&&location.hash==='#boardwalk'){walkTo(6)}
+if(!idx&&location.hash==='#twins'){walkTo(4)}
+if(!idx&&location.hash==='#beds'){jump(2,0)}
+
+</script></body></html>
