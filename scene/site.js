@@ -64,7 +64,7 @@
 
   // Glide in on scroll, once each. Only things still below the screen are offset, so nothing already on screen can jump.
   if (calm.matches) return
-  const wait = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting || e.boundingClientRect.top < 0) { wait.unobserve(e.target); e.target.classList.add('in'); setTimeout(() => e.target.classList.remove('rise', 'in'), 1200) } }), { rootMargin: '99999px 0px 0px 0px' })
+  const wait = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting || e.boundingClientRect.top < 0) { wait.unobserve(e.target); e.target.classList.add('rise-in'); setTimeout(() => e.target.classList.remove('rise', 'rise-in'), 1200) } }), { rootMargin: '99999px 0px 0px 0px' })
   const start = () => {
     const fold = innerHeight, picks = []
     for (const s of $$('main > section:not(.hero)')) {
