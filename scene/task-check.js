@@ -53,7 +53,7 @@
    const wages=small&&raw>=FLOOR-.005?'<$500':raw<.005?'<$0.01':cash(round(raw)),fee=Math.round(raw*30)/100
    el('hours').textContent=time(now.secs/4);el('month').textContent=time(secs);el('cost').textContent=wages
    el('fee').textContent=small?'From $150':cash(fee);el('rest').textContent=small?'—':cash(round(round(raw)-fee))
-   el('fit').textContent=small?cash(Math.max(.01,round(FLOOR-raw)))+' to go. Add another small job. Together they need to reach $500 a month in wages.':'We charge 30% of the wages. A month is four weeks.'
+   el('fit').textContent=small?cash(Math.max(.01,round(FLOOR-raw)))+' to go. Add another small job. Together they need to reach $500 a month in wages.':'You save 70% of the wages. Our fee is 30%. A month is four weeks.'
    const list=all.length===1?now.task+now.detail:all.map(j=>j.name.toLowerCase()+' '+time(j.secs/4)).join(', ')
    const msg=(all.length===1?'Hi Rob, we spend about '+time(secs/4)+' a week '+list+'. ':'Hi Rob, we spend about '+time(secs/4)+' a week on '+all.length+' jobs: '+list+'. ')+(small?'What else could we add to it?':'Could you and Josh check this for us?')+' (From '+box.dataset.source+via+')'
    el('text').href='sms:0450316345?&body='+encodeURIComponent(msg)
