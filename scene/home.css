@@ -1,0 +1,52 @@
+/* Home page only: the evening sky, the 70% section, colour bands and drawn icons. Everything shared is in site.css. */
+.day[data-scene=desk] .scene-view:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#2c2f78,#8466b4 46%,#f3a678 82%,#ffd9ae);opacity:0;transition:opacity 1.3s ease-in-out}
+.day[data-scene=desk][data-at="3"] .scene-view:before{opacity:1}
+
+/* the 70% */
+body main .use h2{max-width:none}
+.use-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,70px);align-items:center}
+.use-top p{font-size:18px;color:var(--mute);margin:0}
+.slabs{perspective:1100px;perspective-origin:50% -30%;padding:34px 46px 30px 0}
+.slabs dl{display:grid;grid-template-columns:30fr 70fr;margin:0;transform-style:preserve-3d;transform:rotateX(-16deg) rotateY(calc(-13deg + var(--tilt,0deg)));transition:transform .5s var(--soft)}
+.slab{position:relative;height:96px;padding:0 16px;display:flex;flex-direction:column;justify-content:center;transform-style:preserve-3d;background:var(--f);color:var(--t)}
+.slab:before{content:"";position:absolute;left:0;right:0;bottom:100%;height:54px;background:var(--u);transform-origin:50% 100%;transform:rotateX(90deg)}
+.slab:after{content:"";position:absolute;left:100%;top:0;bottom:0;width:54px;background:var(--s);transform-origin:0 50%;transform:rotateY(90deg)}
+.slab.fee{--f:#1f4fd1;--u:#6d93f5;--s:#12348f;--t:#fff}.slab.yours{--f:#ffd23f;--u:#ffe99a;--s:#dba700;--t:#10244b;transform:translateX(0)}
+.js .use.seen .slab.yours{animation:split 1s var(--soft) .25s both}
+.slab dt{font:600 15px/1.35 system-ui;letter-spacing:-.01em}.slab dd{margin:0;font:690 clamp(25px,2.7vw,36px)/1.1 system-ui;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+@keyframes split{from{transform:translateX(0)}to{transform:translateX(16px)}}
+body main .use .slabs-note{font-size:15px;margin:0;color:var(--mute)}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,70px);align-items:center;margin-top:clamp(20px,3vw,38px)}
+.pick-list{display:grid;gap:12px}
+.pick-list button{display:block;text-align:left;width:100%;padding:16px 20px;border:1px solid var(--line);border-radius:17px;background:#fff;color:var(--ink);font:inherit;cursor:pointer;touch-action:manipulation;transition:background-color .25s,border-color .25s,box-shadow .35s var(--soft)}
+.pick-list button b{display:block;font:640 20px/1.3 system-ui;letter-spacing:-.03em}
+.pick-list button:hover{border-color:var(--acc)}
+.pick-list button[aria-pressed=true]{background:#fff8dd;border-color:#efc22a;box-shadow:var(--lift)}
+.pick-view{position:relative;aspect-ratio:840/680;border-radius:30px;background:radial-gradient(90% 70% at 50% 30%,#fff,#e4ecff 70%,#d3e0ff);box-shadow:inset 0 0 0 1px #fff,0 30px 60px -30px #143aa666;perspective:1000px}
+.pick-view figure{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .25s ease-out,visibility 0s .25s}
+.pick-view figure.on{opacity:1;visibility:visible;transition:opacity .25s ease-out}
+.pick-view figure>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;scale:1.1;translate:0 -3.5%;transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .5s var(--soft)}
+.js .pick-view figure.on>img{animation:turn .75s var(--soft)}
+.pick-view .pop{position:absolute;translate:var(--mx,0) var(--my,0)}
+.pick-view .pop.a{left:4%;top:8%;--k:1}.pick-view .pop.b{right:3%;bottom:3.5%;--k:1.8}
+.js .use.seen .pick-view figure.on .pop{animation:popin .6s var(--spring) .3s both}.js .use.seen .pick-view figure.on .pop.b{animation-delay:.75s}
+@keyframes turn{from{transform:rotateY(-38deg) scale(.86)}}
+
+.toast{position:absolute;z-index:4;right:-10px;top:-30px;pointer-events:none;opacity:0;visibility:hidden}
+body main .work-art .toast{top:auto;bottom:22px;right:18px}
+.toast.on{opacity:1;visibility:visible;animation:popin .6s var(--spring) both}
+
+@media(max-width:759px){
+ .use-top,.pick{grid-template-columns:minmax(0,1fr)}
+ .pick-view{border-radius:22px}
+ .slabs{padding:26px 30px 22px 0}.slabs dl{transform:rotateX(-15deg) rotateY(-9deg)}.slab{height:84px;padding:0 10px}.slab:before{height:40px}.slab:after{width:40px}.slab dt{font-size:14px}
+ .use-top{gap:8px}.pick{gap:20px}.pick-view{order:-1}
+ .pick-list{grid-template-columns:1fr 1fr;gap:10px}.pick-list button{padding:13px 12px;min-height:64px}.pick-list button b{font-size:17px;line-height:1.5}
+ .pick-view .pop.a{left:3%;top:5%}.pick-view .pop.b{right:3%;bottom:3%}
+ body main .jobs-start .choose a{padding:9px 9px 9px 7px;gap:8px}body main .jobs-start .choose a img{width:42px;height:42px}
+ .toast{right:6px;top:-26px}
+}
+@media(prefers-reduced-motion:reduce){
+ .use *,.pick *,.toast{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}
+ .js .use .slab.yours{transform:translateX(16px)}
+}
