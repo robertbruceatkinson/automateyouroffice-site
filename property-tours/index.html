@@ -101,6 +101,11 @@ section{padding:clamp(56px,7vw,104px) 0}
 .plan p{margin-top:16px;color:var(--dim);font-size:16px}
 .plan a{margin-top:auto;padding-top:22px;font-weight:700;text-decoration:none}.plan a:hover{text-decoration:underline}
 .fine{margin-top:20px;font-size:15px;color:var(--dim);max-width:56em}
+.extras{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:12px;margin-top:16px}
+.extras p{margin:0;padding:16px 18px;border-radius:14px;font-size:15px;color:var(--dim);line-height:1.45}
+.extras .volume{background:#fff;border:1px solid var(--rule)}
+.extras .founding{background:#fff8e8;border:1px dashed #c9a24a}
+.extras strong{display:block;color:var(--ink);font-size:16px;letter-spacing:-.02em;margin-bottom:4px}
 
 /* Questions */
 .faq{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px 6%}
@@ -126,7 +131,7 @@ footer span{font-weight:750}footer nav{display:flex;gap:16px;flex-wrap:wrap}foot
  header nav{display:none}
  .hero,.head,.faq,.call,.where{grid-template-columns:minmax(0,1fr)}
  .ask{position:static;width:auto;margin-top:12px}
- .plans{grid-template-columns:minmax(0,1fr)}
+ .plans,.extras{grid-template-columns:minmax(0,1fr)}
  .plan+.plan{border-left:0;border-top:1px solid var(--rule)}
  .plan.mid{box-shadow:inset 4px 0 0 var(--blue)}
 }
@@ -148,7 +153,7 @@ footer span{font-weight:750}footer nav{display:flex;gap:16px;flex-wrap:wrap}foot
  <div>
   <h1>Show guests how the place <mark>fits together.</mark></h1>
   <p>“Are there steps to the cabin?” “Can the kids sleep in separate beds?” Give guests one link that shows them the answer while they’re still choosing where to stay.</p>
-  <div class="acts"><a class="btn go" href="#demo">Try a tour <span aria-hidden="true">↓</span></a><a class="btn alt" href="#pricing">Prices from A$149</a></div>
+  <div class="acts"><a class="btn go" href="#demo">Try a tour <span aria-hidden="true">↓</span></a><a class="btn alt" href="#pricing">Prices from A$395</a></div>
  </div>
  <figure class="shot">
   <div class="frame">
@@ -188,19 +193,24 @@ footer span{font-weight:750}footer nav{display:flex;gap:16px;flex-wrap:wrap}foot
 </section>
 
 <section id="pricing" aria-labelledby="price-h"><div class="wrap">
- <div class="head"><h2 id="price-h">Keep the files or get ongoing help.</h2><p>Pilot prices in Australian dollars, per property. These guide prices cover a tour on your own site. We’ll quote any extra work, including cutaways and aerial illustrations, before you commit.</p></div>
+ <div class="head"><h2 id="price-h">Keep the files or get ongoing help.</h2><p>Prices in Australian dollars, per property. These prices cover a tour on your own site. We’ll quote any extra work, including cutaways and aerial illustrations, before you commit.</p></div>
  <div class="plans">
-  <div class="plan"><h3>Photo walk-through</h3><span class="num">A$149</span><small>Once</small><p>Up to 20 of your still photos, linked by room. Three guest questions answered in the tour. We put the tour on your site. Invite us as a user, or ask your web person to add one line. We never ask for a password by email.</p><a href="#contact">Ask about photos ↗</a></div>
-  <div class="plan mid"><h3>360° walk-through</h3><span class="num">A$495</span><small>Once</small><p>Up to eight 360° views you supply. Guests can turn, move through doors and retrace their steps. We check phone and desktop layouts and put the tour on your site for you.</p><a href="#contact">Ask about 360° ↗</a></div>
-  <div class="plan"><h3>360° with care</h3><span class="num">A$495</span><small>Setup, plus A$59 per month</small><p>The same tour, installed on a compatible site you control. We check it monthly, send a short report and update one supplied view or one room note each month.</p><a href="#contact">Ask about care ↗</a></div>
+  <div class="plan"><h3>Photo walk-through</h3><span class="num">A$395</span><small>Once</small><p>Up to 20 of your still photos, linked by room. Three guest questions answered in the tour. We put the tour on your site. Invite us as a user, or ask your web person to add one line. We never ask for a password by email.</p><a href="#contact">Ask about photos ↗</a></div>
+  <div class="plan mid"><h3>360° walk-through</h3><span class="num">A$795</span><small>Once</small><p>Up to eight 360° views you supply. Guests can turn, move through doors and retrace their steps. We check phone and desktop layouts and put the tour on your site for you.</p><a href="#contact">Ask about 360° ↗</a></div>
+  <div class="plan"><h3>360° with care</h3><span class="num">A$795</span><small>Setup, plus A$79 per month</small><p>The same tour, with ongoing updates, hosting and care. We check it monthly, send a short report and update one supplied view or one room note each month.</p><a href="#contact">Ask about care ↗</a></div>
  </div>
- <p class="fine">Care starts when the tour goes live. Twelve months with setup comes to A$1,203. Cancel before the next monthly invoice and keep the latest files. Unused updates expire each month. You provide hosting. Photography, travel, extra changes and custom website work are outside these prices.</p>
+ <div class="extras">
+  <p class="volume"><strong>Five or more properties</strong>A$295 per property.</p>
+  <p class="founding"><strong>Limited founding offer</strong>The first three new clients pay A$149, in exchange for a short testimonial. This is not the standard price.</p>
+ </div>
+ <p class="fine">Care starts when the tour goes live and covers ongoing updates, hosting and a monthly check. Twelve months with setup comes to A$1,743. Cancel before the next monthly invoice and keep the latest files. Unused updates expire each month. Photography, travel, extra changes and custom website work are outside these prices.</p>
 </div></section>
 
 <section class="wrap faq" aria-labelledby="faq-h"><h2 id="faq-h">What can guests rely on?</h2><div>
 <details open><summary>Will you make up missing rooms?</summary><p>We leave out missing rooms. The examples above show how an illustrated concept works. For a guest tour we use images you have the right to share and ask you to confirm the layout. If a view is missing, we leave it out or ask for another photo.</p></details>
 <details><summary>Can I put this on Airbnb?</summary><p>We build for your own website. Airbnb <a href="https://www.airbnb.com.au/help/article/2799">restricts external links</a> in listings and messages. Keep Airbnb enquiries on Airbnb.</p></details>
-<details><summary>What if I manage several homes?</summary><p>Start with one home. We can quote the rest once we’ve checked the layouts and your site. We show which unit each tour covers, especially when beds and views vary.</p></details>
+<details><summary>What if I manage several homes?</summary><p>Five or more properties are A$295 each. We’ll check the layouts and your site, and show which unit each tour covers, especially when beds and views vary.</p></details>
+<details><summary>What is the founding offer?</summary><p>The first three new clients pay A$149, in exchange for a short testimonial. It is a limited offer, not the standard price. A photo walk-through is A$395. A 360° walk-through is A$795, or A$795 plus A$79 per month with ongoing updates, hosting and care.</p></details>
 <details><summary>Who controls the finished tour?</summary><p>You keep the delivered files for your site. Your images stay subject to their original licences. Keep out key codes, people, private addresses and guest details. Show stairs and shared areas clearly. A tour can’t certify measurements or access.</p></details>
 </div></section>
 
