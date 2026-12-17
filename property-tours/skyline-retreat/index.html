@@ -151,15 +151,16 @@ footer{min-height:0;padding:7px 0 max(7px,env(safe-area-inset-bottom)) 8px;gap:7
  #homeRoute{min-height:37px;height:37px}
  .hot b{font-size:9px;padding:3px 5px}
 }
-</style><link rel="preload" as="image" href="../media/917bffba9c3e0cb00047.jpg" fetchpriority="high"><link rel="icon" href="data:,"></head>
+</style>
+<link rel="stylesheet" href="../tours.css"><link rel="preload" as="image" href="../media/917bffba9c3e0cb00047.jpg" fetchpriority="high"><link rel="icon" href="data:,"></head>
 <body>
-<template id="emblem"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M2 39V18a16 16 0 1 1 32 0v21H2Zm7 0V18a9 9 0 0 1 18 0v21M18 9v30M2 24h32M9 39l9-15 9 15"/></svg></template>
+<template id="emblem"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="white" stroke-width="2.4" d="M3 19 11 4h2l8 15M7 14h10"/><circle cx="18" cy="6" r="3" fill="#ffd23f" stroke="none"/></svg></template>
 <div id="book" hidden></div>
 <div id="app" hidden>
 <header>
-<button id="brand" onclick="leave()" aria-label="Both stays"><span class="emblem"></span><span>Both stays</span></button>
+<button id="brand" onclick="location.href='../'" aria-label="All holiday home tours"><span class="emblem"></span><span>Holiday home tours</span></button>
 <div id="switch" class="seg"><button onclick="enter(1)">Afterglow</button><button onclick="enter(0)">Skyline Retreat</button></div>
-<div id="extras"><button class="chip" aria-pressed="false" id="sound" aria-label="Turn sound on" title="Turn sound on" onclick="toggleAudio()"><i data-ic="mute"></i><span>Sound off</span></button><button id="notes" class="chip" aria-label="Stay notes" onclick="$('guide').showModal()"><i data-ic="info"></i><span>Stay notes</span></button></div>
+<div id="extras"><button class="chip" aria-pressed="false" id="sound" aria-label="Turn sound on" title="Turn sound on" onclick="toggleAudio()"><i data-ic="mute"></i><span>Sound off</span></button><button id="notes" class="chip" aria-label="Stay notes" onclick="$('guide').showModal()"><i data-ic="info"></i><span>Stay notes</span></button><a class="ask" href="../#contact">Ask Rob <span aria-hidden="true">↗</span></a></div>
 </header>
 <main id="stage">
 <div id="backdrop"></div>
