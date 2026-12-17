@@ -248,11 +248,11 @@ pins:{
 11:[[51,59,13,'Basin']],
 12:[[84,52,11,'Vanity']],
 13:[[62,64,11,'Vanity']],
-14:[[43.4,63.5,18,'Fire pit'],[56.7,60.8,22,'Boardwalk'],[67.5,55.7,'steps','Stairs'],[95.7,51,15,'Entrance']],
+14:[[43.4,63.5,18,'Fire pit'],[56.7,60.8,22,'Boardwalk'],[95.7,51,15,'Entrance']],
 15:[[71.7,48,1,'Step inside'],[45,61,14,'Patio']],
 16:[[25,70,18,'Fire terrace'],[57,86,22,'Boardwalk'],[89,75,20,'Pool deck']],
 17:[[56,71,18,'Fire pit'],[85,65,22,'Boardwalk']],
-18:[[37,57,19,'Plunge pool'],[69,64,22,'Boardwalk'],[95.5,53,'steps','Stairs']],
+18:[[37,57,19,'Plunge pool'],[69,64,22,'Boardwalk']],
 19:[[45,72,23,'After dark']],
 20:[[23,86.5,22,'Boardwalk'],[71,67,19,'Plunge pool']],
 21:[[24,77.6,19,'Plunge pool']],
@@ -722,7 +722,7 @@ function overhead(){
  resetOrbit();if(idx&&n===0){layers=2;tilt=.93;angle=.28;zoom=innerWidth<700?.80:1.025}if(previousPlate){[angle,tilt,zoom,panX,panY,layers,stairCam]=previousPlate;previousPlate=null}
  if(!noGL){try{makeScene()}catch(e){console.warn(e);noGL=true}}
  $('web').hidden=noGL;$('static').hidden=!noGL;$('notice').hidden=true;$('tools').hidden=false;
- $('stairs').hidden=!idx||noGL;$('layers').hidden=noGL;
+ $('stairs').hidden=true;$('layers').hidden=noGL;
  if(noGL){$('static').src=plates[idx];angle=0;layers=0}
  $('marks').innerHTML=anchors[idx].map((a,i)=>'<button class="'+(n!==0&&i===sec?'chosen':'')+'" aria-label="See '+s.sections[i][0]+'" onclick="area('+i+')"><i>'+(i+1)+'</i><b>'+s.sections[i][0]+'</b></button>').join('');
  txt('eyebrow',s.place+'  /  '+(!idx?'Room guide':noGL?'Overhead':n===0?'Aerial concept':'3D cutaway'));txt('title',s.title);txt('caption',innerWidth<700&&!noGL?'Drag to orbit. Pinch to zoom. Tap a number.':noGL?'Tap a number to explore.':'Drag to orbit. Shift-drag to pan. Tap a number to explore.');
