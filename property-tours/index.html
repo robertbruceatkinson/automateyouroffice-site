@@ -29,8 +29,9 @@ mark{background:linear-gradient(transparent 66%,var(--sun) 66%,var(--sun) 93%,tr
 
 /* Header: the same bar as the property pages */
 header{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;border-bottom:1px solid var(--rule)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:840;letter-spacing:-.6px;color:#10172b;font-size:18px;text-decoration:none}
-.logo{width:30px;height:30px;display:grid;place-items:center;background:var(--blue);border-radius:8px}.logo svg{width:21px;height:21px}
+.brand{display:flex;align-items:center;gap:5px;font-weight:680;letter-spacing:-.042em;color:var(--ink);font-size:18px;text-decoration:none;white-space:nowrap}
+.ayo{display:block;aspect-ratio:1;width:46px;margin:-6px 0 -6px -5px;background:url(/office-guide.webp) 0 0/200% 200% no-repeat;flex-shrink:0;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.brand .ayo{transition:transform .17s}.brand:hover .ayo{transform:translateX(3px) rotate(5deg)}}
 header nav{display:flex;gap:28px}header nav a{font-size:15px;font-weight:600;color:#182039;text-decoration:none}header nav a:hover{text-decoration:underline}
 header .btn{min-height:42px;padding:0 15px;font-size:14px}
 
@@ -60,19 +61,17 @@ section{padding:clamp(56px,7vw,104px) 0}
 .head p{color:var(--dim);font-size:18px;max-width:34em}
 
 /* The two stays */
-#demo{border-top:1px solid var(--rule)}
+#demo{border-top:1px solid var(--rule);padding-top:clamp(44px,5vw,72px)}
 .stays{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
-.stay{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:18px;overflow:hidden;color:var(--ink);text-decoration:none;background:#fff;transition:box-shadow .2s,transform .2s}
-.stay:hover{box-shadow:0 22px 44px -26px #0b102073;transform:translateY(-2px)}
-.stay .pic{aspect-ratio:3/2;overflow:hidden;background:#0d1220}
+.stay{display:flex;flex-direction:column;color:var(--ink);text-decoration:none}
+.stay .pic{aspect-ratio:3/2;overflow:hidden;background:#0d1220;border-radius:16px}
 .stay img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .stay:hover img{transform:scale(1.03)}
-.stay .body{display:grid;gap:10px;padding:22px 24px 24px;border-top:4px solid var(--acc)}
+.stay .body{display:grid;gap:8px;padding:20px 2px 0}
 .stay small{font-size:14px;font-weight:650;color:var(--dim)}
 .stay strong{font-size:clamp(28px,2.6vw,38px);font-weight:780;letter-spacing:-.05em;line-height:1.05}
-.stay ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:4px 0 0;padding:0}
-.stay li{font-size:13px;font-weight:650;background:var(--tint);padding:7px 12px;border-radius:20px}
-.stay .more{margin-top:6px;font-weight:700;color:var(--blue)}
+.stay .meta{font-size:15px;font-weight:650;color:var(--ink)}
+.stay .more{margin-top:4px;font-weight:700;color:var(--blue)}.stay:hover .more{text-decoration:underline}
 .note{margin-top:18px;font-size:15px;color:var(--dim)}
 
 /* How it works: three steps on one line */
@@ -83,15 +82,16 @@ section{padding:clamp(56px,7vw,104px) 0}
 .steps p{margin-top:10px;color:var(--dim)}
 
 /* Where a tour goes */
-.where{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
-.where>div{padding:clamp(22px,2.6vw,34px);border-radius:16px;border:1px solid var(--rule)}
-.where>div:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.where{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);align-items:start}
+.where>div{padding:clamp(22px,2.6vw,34px)}
+.where>div:last-child{padding-left:0;padding-right:0}
+.where>div:first-child{background:var(--ink);color:#fff;border-radius:16px}
 .where>div:first-child p{color:#cfd7e6}
 .where p{margin-top:12px;color:var(--dim)}
 .where .links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;font-weight:650}
 
 /* Prices */
-#pricing{background:var(--tint)}
+#pricing{background:var(--tint);padding-bottom:clamp(44px,5vw,72px)}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);border-radius:18px;background:#fff;overflow:hidden}
 .plan{display:flex;flex-direction:column;padding:clamp(22px,2.6vw,34px)}
 .plan+.plan{border-left:1px solid var(--rule)}
@@ -132,7 +132,7 @@ footer span{font-weight:750}footer nav{display:flex;gap:16px;flex-wrap:wrap}foot
 }
 @media(max-width:700px){
  body{font-size:16px}
- header{min-height:60px}.brand{font-size:16px;gap:7px}.logo{width:26px;height:26px}
+ header{min-height:60px}.brand{font-size:16px}.ayo{width:40px}
  .stays,.steps{grid-template-columns:minmax(0,1fr)}
  .steps{gap:28px}
  .pin b{font-size:11px}.pin i{width:28px;height:28px}
@@ -142,7 +142,7 @@ footer span{font-weight:750}footer nav{display:flex;gap:16px;flex-wrap:wrap}foot
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.stay:hover{transform:none}.stay:hover img{transform:none}}
 </style></head>
 <body>
-<header class="wrap"><a class="brand" href="/"><span class="logo"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path stroke="white" stroke-width="2.4" d="M3 19 11 4h2l8 15M7 14h10"/><circle cx="18" cy="6" r="3" fill="#ffd23f"/></svg></span>Automate Your Office</a><nav aria-label="Main"><a href="#demo">Try a tour</a><a href="#how">How it works</a><a href="#pricing">Prices</a></nav><a class="btn go" href="#contact">Ask Rob <span aria-hidden="true">↗</span></a></header>
+<header class="wrap"><a class="brand" href="/"><i class="ayo" aria-hidden="true"></i>Automate Your Office</a><nav aria-label="Main"><a href="#demo">Try a tour</a><a href="#how">How it works</a><a href="#pricing">Prices</a></nav><a class="btn go" href="#contact">Ask Rob <span aria-hidden="true">↗</span></a></header>
 <main>
 <div class="wrap hero">
  <div>
@@ -162,10 +162,10 @@ footer span{font-weight:750}footer nav{display:flex;gap:16px;flex-wrap:wrap}foot
 </div>
 
 <section id="demo" class="wrap" aria-labelledby="stays-h">
- <div class="head"><h2 id="stays-h">Two stays to explore.</h2><p>Tap a marker in a photo to change rooms. Try the path to the pool or step onto the balcony.</p></div>
+ <div class="head"><h2 id="stays-h">Two stays to explore.</h2><p>Tap a marker in a photo to change rooms.</p></div>
  <div class="stays">
-  <a class="stay" href="afterglow/" style="--acc:var(--sand)"><span class="pic"><img alt="Afterglow’s boardwalk leading across the lawn to the plunge pool" src="media/5d5c73992bea8e91ff89.jpg" loading="lazy"></span><span class="body"><small>Eumundi · Hinterland cabin</small><strong>Afterglow</strong><span class="dim">Follow the boardwalk from the patio to the plunge pool.</span><ul><li>24 photos</li><li>Cutaway</li><li>Aerial view</li></ul><span class="more">Explore the stay ↗</span></span></a>
-  <a class="stay" href="skyline-retreat/" style="--acc:var(--harbour)"><span class="pic"><img alt="Skyline Retreat’s dining area, sofas and balcony overlooking the coast" src="media/917bffba9c3e0cb00047.jpg" loading="lazy"></span><span class="body"><small>Surfers Paradise · Apartment</small><strong>Skyline Retreat</strong><span class="dim">Look out over the skyline, then step onto the balcony.</span><ul><li>23 photos</li><li>Room guide</li></ul><span class="more">Explore the stay ↗</span></span></a>
+  <a class="stay" href="afterglow/"><span class="pic"><img alt="Afterglow’s boardwalk leading across the lawn to the plunge pool" src="media/5d5c73992bea8e91ff89.jpg" loading="lazy"></span><span class="body"><small>Eumundi · Hinterland cabin</small><strong>Afterglow</strong><span class="dim">Follow the boardwalk from the patio to the plunge pool.</span><span class="meta">24 photos · Cutaway · Aerial view</span><span class="more">Explore the stay ↗</span></span></a>
+  <a class="stay" href="skyline-retreat/"><span class="pic"><img alt="Skyline Retreat’s dining area, sofas and balcony overlooking the coast" src="media/917bffba9c3e0cb00047.jpg" loading="lazy"></span><span class="body"><small>Surfers Paradise · Apartment</small><strong>Skyline Retreat</strong><span class="dim">Look out over the skyline, then step onto the balcony.</span><span class="meta">23 photos · Room guide</span><span class="more">Explore the stay ↗</span></span></a>
  </div>
  <p class="note">The room guides and aerial view are illustrations. The photos show the property.</p>
 </section>

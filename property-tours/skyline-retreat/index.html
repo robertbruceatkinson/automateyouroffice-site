@@ -154,11 +154,11 @@ footer{min-height:0;padding:7px 0 max(7px,env(safe-area-inset-bottom)) 8px;gap:7
 </style>
 <link rel="stylesheet" href="../tours.css"><link rel="preload" as="image" href="../media/917bffba9c3e0cb00047.jpg" fetchpriority="high"><link rel="icon" href="data:,"></head>
 <body>
-<template id="emblem"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="white" stroke-width="2.4" d="M3 19 11 4h2l8 15M7 14h10"/><circle cx="18" cy="6" r="3" fill="#ffd23f" stroke="none"/></svg></template>
+
 <div id="book" hidden></div>
 <div id="app" hidden>
 <header>
-<button id="brand" onclick="location.href='../'" aria-label="All holiday home tours"><span class="emblem"></span><span>Holiday home tours</span></button>
+<button id="brand" onclick="location.href='../'" aria-label="All holiday home tours"><i class="ayo" aria-hidden="true"></i><span>Holiday home tours</span></button>
 <div id="switch" class="seg"><button onclick="enter(1)">Afterglow</button><button onclick="enter(0)">Skyline Retreat</button></div>
 <div id="extras"><button class="chip" aria-pressed="false" id="sound" aria-label="Turn sound on" title="Turn sound on" onclick="toggleAudio()"><i data-ic="mute"></i><span>Sound off</span></button><button id="notes" class="chip" aria-label="Stay notes" onclick="$('guide').showModal()"><i data-ic="info"></i><span>Stay notes</span></button><a class="ask" href="../#contact">Ask Rob <span aria-hidden="true">↗</span></a></div>
 </header>
@@ -829,7 +829,7 @@ const $=id=>document.getElementById(id),txt=(id,t)=>$(id).textContent=t;
 const paths={diagonal:'M5 19 19 5M5 5h14v14',photo:'M3 4h18v16H3zM3 17l6-6 4 4 3-3 5 5M16 8h.1',map:'m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5',eye:'M1 12Q12 -3 23 12Q12 27 1 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',hidden:'M3 3l18 18M3 9l-2 3q6 8 13 7M8 6q8-4 15 6l-2 3',expand:'M3 9V3h6M15 3h6v6M3 15v6h6M15 21h6v-6',shrink:'M3 9h6V3M15 3v6h6M9 21v-6H3M21 15h-6v6',back:'M20 12H4m7-7-7 7 7 7',prev:'m15 5-7 7 7 7',next:'m9 5 7 7-7 7',up:'m5 15 7-7 7 7',plus:'M5 12h14M12 5v14',minus:'M5 12h14',close:'M5 5l14 14M5 19 19 5',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11v5m0-9v.5',reset:'M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6',sound:'M2 9h4l6-5v16l-6-5H2zM16 8q4 4 0 8m3-11q7 7 0 14',mute:'M2 9h4l6-5v16l-6-5H2zM16 9l6 6m0-6-6 6'};
 function icon(k){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'}
 document.querySelectorAll('[data-ic]').forEach(el=>el.innerHTML=icon(el.dataset.ic));
-document.querySelectorAll('.emblem').forEach(el=>el.append($('emblem').content.cloneNode(true)));
+
 let idx,n=0,s,mode=0,sec=0,visible=true,noGL=false,dragging=null,trail=[],order=[],sequence=0,scaleP=1,tx=0,ty=0,noticeTimer,loaded=false,ghost;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 function imageURL(i,k){
