@@ -103,7 +103,9 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
 .adds button[aria-pressed=true]{background:var(--tint);border-color:var(--acc)}
 .adds button[aria-pressed=true]:before{background:var(--acc);box-shadow:inset 0 0 0 3px #fff}
 .adds .out{display:block;margin-top:4px;font-size:15px;line-height:1.4;font-weight:450}
-#stackTotal h3{font-size:clamp(26px,3vw,36px);letter-spacing:-.03em;margin:4px 0}
+#stackCompare{margin:0;max-width:none;font-size:18px;font-weight:650;letter-spacing:-.02em;line-height:1.45}
+.quick,#roiForm,.q-out,.adds,.tablewrap{min-width:0;max-width:100%}
+#roiForm select,#roiForm input{width:100%;max-width:100%;min-width:0}
 #stackTotal .outcomes{margin-top:12px}
 #stackTotal .outcomes li{background:transparent;border:0;border-radius:0;padding:4px 0 4px 22px}
 #callOut{margin:10px 0 0;font-weight:650}
@@ -131,10 +133,50 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
       <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_8801ma4ebffge7jr0r5zj213j7vj" target="_blank" rel="noopener"><span>Cosmetic / Skin Clinic demo</span><span>Talk to Chloe</span></a></li>
      </ul>
     </aside>
-    <p class="suite-line"><a href="mailto:rob@automateyouroffice.com.au?subject=7-day%20AI%20receptionist%20trial">A$2,500 trial</a>. A full suite of AI employees covers the rest of the business.</p>
+    <p class="suite-line">Your number stays the same. A full suite of AI employees covers the rest of the business.</p>
     <a href="/about/" class="byline"><span class="duo"><figure><picture><img src="/rob-150.webp" width="150" height="152" alt="Rob Atkinson" decoding="async"></picture></figure><figure><picture><img src="/josh-150.webp" width="120" height="120" alt="Josh Stirling" decoding="async"></picture></figure></span><span><b>Rob and Josh</b>, Brisbane</span></a>
    </div>
    <div class="day" data-scene="desk" data-still="day" data-at="0" role="group" aria-label="Chloe's afternoon: calls, files and admin"><div class="scene-view"><img class="day-pic" src="/scene/day-0.webp" srcset="/scene/day-0-s.webp 720w, /scene/day-0.webp 1040w" sizes="(max-width:759px) 60vw, 640px" width="1040" height="957" alt="Drawn example. Mel works at a desk beside a tall pile of paper while Tom carries more." draggable="false"><span class="day-tag">Chloe's afternoon</span><span class="day-time">3:10 pm</span><div class="pop a" data-on="0"><svg class="ring" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6M21 3l-6 6M4 5c0 8 7 15 15 15l1.5-4-4.5-2-1.5 1.5C12 14 10 12 8.5 9.5L10 8 8 3.5z"/></svg><span><b>Chloe answered</b>Under a second</span></div><div class="pop b" data-on="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Booking link sent</b>Thu 10 am</span></div><div class="pop a" data-on="1"><img src="/scene/icon-quotes.webp" alt="" width="40" height="40" decoding="async"><span><b>Quote filed</b>Follow-up sent</span></div><div class="pop b" data-on="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>In the diary</b>Priya said yes</span></div><div class="pop a" data-on="2"><img src="/scene/icon-bills.webp" alt="" width="40" height="40" decoding="async"><span><b>Invoice sorted</b>Sam has paid</span></div><div class="pop b" data-on="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Off her list</b>Reminder stopped</span></div><div class="pop a" data-on="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Admin done</b>5:05 pm</span></div><div class="pop b" data-on="3"><img src="/scene/icon-times.webp" alt="" width="40" height="40" decoding="async"><span><b>Home on time</b>Tomorrow booked</span></div></div><div class="day-steps" role="group" aria-label="Pick a step"><button type="button" data-step="0" data-time="3:10 pm" aria-pressed="true">Call</button><button type="button" data-step="1" data-time="3:45 pm" aria-pressed="false">Quote</button><button type="button" data-step="2" data-time="4:20 pm" aria-pressed="false">Invoice</button><button type="button" data-step="3" data-time="5:05 pm" aria-pressed="false">Home</button><button type="button" class="day-play" aria-label="Pause"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><svg class="i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div></div>
+  </div>
+ </section>
+
+ <section id="chloe">
+  <h2>Chloe, included</h2>
+  <ul class="outcomes">
+   <li>Every call is answered in under a second, 24/7, in an Aussie voice, so the lunch, weekend, and after-hours job stays yours.</li>
+   <li>She already knows your fees, clinicians, health funds, parking, and rules, so the caller gets a time, not a promise that someone will ring them back.</li>
+   <li>Every caller books on the spot instead of ringing your competitor next, and you see the exact summary in 5 seconds.</li>
+   <li>Your quotes, intake forms, inbox, and calendar get sorted without paying an extra A$84,000 a year in wages.</li>
+   <li>An urgent job reaches your on-call mobile while you can still win it.</li>
+   <li>Your number stays. If you want the phones back, forwarding is off in about 10 seconds.</li>
+   <li>Prove it on your own real calls for 7 days first, credited in full if you keep her.</li>
+  </ul>
+ </section>
+
+ <section id="stack">
+  <h2>Add-ons and AI employees</h2>
+  <div class="presets" role="group" aria-label="Presets">
+   <button type="button" data-preset="clinics" aria-pressed="false"><b>Clinics</b><span>Fill chairs from patients you already have</span></button>
+   <button type="button" data-preset="trades" aria-pressed="false"><b>Trades</b><span>Win the after-hours job and the quiet quote</span></button>
+   <button type="button" data-preset="front" aria-pressed="false"><b>Full front office</b><span>Calls, admin, and the cash still in your files</span></button>
+  </div>
+  <div class="quick">
+   <div class="adds" role="group" aria-label="Add-ons">
+    <button type="button" data-add="suite" data-out="Inbox, files, reports, and daily admin get done without hiring another person." aria-pressed="false"><b>Full suite of AI employees</b><span class="out">Inbox, files, reports, and daily admin get done without hiring another person.</span></button>
+    <button type="button" data-add="dormant" data-out="Turn old patients and dead quotes you already paid for into booked cash this month, before you spend a dollar on ads." aria-pressed="false"><b>Dormant database reactivation</b><span class="out">Turn old patients and dead quotes you already paid for into booked cash this month, before you spend a dollar on ads.</span></button>
+    <button type="button" data-add="quotes" data-out="Stop leaving A$10,000s in unfollowed quotes. Every open estimate is followed up until they book or say no." aria-pressed="false"><b>Quote and treatment-plan chaser</b><span class="out">Stop leaving A$10,000s in unfollowed quotes. Every open estimate is followed up until they book or say no.</span></button>
+    <button type="button" data-add="speed" data-out="A new web or ad enquiry is called and texted in under 30 seconds, before they book your competitor." aria-pressed="false"><b>Speed-to-lead callback</b><span class="fee">Included with the quote chaser</span><span class="out">A new web or ad enquiry is called and texted in under 30 seconds, before they book your competitor.</span></button>
+    <button type="button" data-add="crm" data-out="Zero double-entry: bookings and notes land straight in Cliniko, Halaxy, ServiceM8, Tradify, HubSpot, or Xero." aria-pressed="false"><b>CRM and practice sync</b><span class="out">Zero double-entry: bookings and notes land straight in Cliniko, Halaxy, ServiceM8, Tradify, HubSpot, or Xero.</span></button>
+    <button type="button" data-add="gaps" data-out="Turn empty last-minute gaps and overdue 6-month recalls back into paid appointments." aria-pressed="false"><b>Gap-filler and recalls</b><span class="fee">Included with the suite</span><span class="out">Turn empty last-minute gaps and overdue 6-month recalls back into paid appointments.</span></button>
+    <button type="button" data-add="location" data-out="A second clinic or overflow line picks up like the first, without another receptionist on the payroll." aria-pressed="false"><b>Extra location or phone line</b><span class="out">A second clinic or overflow line picks up like the first, without another receptionist on the payroll.</span></button>
+    <button type="button" data-add="reviews" data-out="Stack 5-star Google reviews after every job, so you outrank local competitors without paying for ads." aria-pressed="false"><b>Google reviews and referrals</b><span class="out">Stack 5-star Google reviews after every job, so you outrank local competitors without paying for ads.</span></button>
+    <button type="button" data-add="invoices" data-out="Get overdue cash in the bank faster, without the awkward phone call, plus one plain English weekly scorecard of revenue won." aria-pressed="false"><b>Invoice chaser and owner brief</b><span class="fee">Included with the suite</span><span class="out">Get overdue cash in the bank faster, without the awkward phone call, plus one plain English weekly scorecard of revenue won.</span></button>
+   </div>
+   <div class="q-out" id="stackTotal" aria-live="polite">
+    <p class="q-cap">Against a full-time receptionist</p>
+    <p id="stackCompare">Compared to A$270,000 for 1 full-time receptionist over 3 years: your stack is A$79,000 over 3 years (~A$191,000 saved).</p>
+    <ul class="outcomes" id="stackOutcomes"></ul>
+   </div>
   </div>
  </section>
 
@@ -162,9 +204,9 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     <input type="number" id="job" value="0" min="0" step="50" inputmode="numeric">
     <label for="plan">Chloe rollout</label>
     <select id="plan">
-     <option value="t2" selected>Full rollout: A$25,000 + A$1,500/month</option>
-     <option value="t1low">After hours: A$7,500 + A$1,000/month</option>
-     <option value="t1high">After hours: A$10,000 + A$1,000/month</option>
+     <option value="t2" selected>Full rollout</option>
+     <option value="t1low">After hours, from A$7,500</option>
+     <option value="t1high">After hours, A$10,000 setup</option>
     </select>
    </form>
    <div class="q-out">
@@ -175,7 +217,9 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
       <thead><tr><th>Cost (AUD)</th><th class="num">Year 1</th><th class="num">3 years</th></tr></thead>
       <tbody>
        <tr><td id="recName">1 full-time receptionist<span class="small" id="recBreak">Salary A$75,000 + 12% super + A$6,000 on-costs, per year</span></td><td class="num" id="recY1">A$90,000</td><td class="num" id="recY3">A$270,000</td></tr>
-       <tr><td><span id="ayoName">AYO Full Front-Desk Rollout</span><span class="small" id="ayoBreak">A$25,000 setup + A$1,500/month</span></td><td class="num" id="ayoY1">A$43,000</td><td class="num" id="ayoY3">A$79,000</td></tr>
+       <tr><td>7-day trial<span class="small">A$2,500, credited in full if you keep her</span></td><td class="num">A$2,500</td><td class="num">Credited</td></tr>
+       <tr><td>After hours<span class="small">A$7,500 to A$10,000 setup + A$1,000/month</span></td><td class="num">A$19,500 to A$22,000</td><td class="num">A$43,500 to A$46,000</td></tr>
+       <tr><td>Full rollout<span class="small">A$25,000 setup + A$1,500/month</span></td><td class="num">A$43,000</td><td class="num">A$79,000</td></tr>
       </tbody>
      </table>
     </div>
@@ -185,54 +229,6 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     </div>
     <p id="callOut">10 after-hours calls a week. Drag the slider to your count.</p>
     <p class="q-fine">Payroll estimate, not a quote. Add-ons are extra. Job value is yours.</p>
-   </div>
-  </div>
- </section>
-
- <section id="chloe">
-  <h2>Chloe, included</h2>
-  <div class="path" role="radiogroup" aria-label="Chloe rollout">
-   <button type="button" role="radio" data-tier="trial" aria-checked="false"><b>7-day trial</b><span>A$2,500, credited in full</span></button>
-   <button type="button" role="radio" data-tier="t1low" aria-checked="false"><b>After hours</b><span>A$7,500 to A$10,000 + A$1,000/month</span></button>
-   <button type="button" role="radio" data-tier="t2" aria-checked="true"><b>Full rollout</b><span>A$25,000 + A$1,500/month</span></button>
-  </div>
-  <p id="tierNote">Calls booked, and the files, inbox, and diary done, without a second full-time wage.</p>
-  <ul class="outcomes">
-   <li>Every call is answered in under a second, 24/7, in an Aussie voice, so the lunch, weekend, and after-hours job stays yours.</li>
-   <li>She already knows your fees, clinicians, health funds, parking, and rules, so the caller gets a time, not a promise that someone will ring them back.</li>
-   <li>Every caller books on the spot instead of ringing your competitor next, and you see the exact summary in 5 seconds.</li>
-   <li>Your quotes, intake forms, inbox, and calendar get sorted without paying an extra A$84,000 a year in wages.</li>
-   <li>An urgent job reaches your on-call mobile while you can still win it.</li>
-   <li>Your number stays. If you want the phones back, forwarding is off in about 10 seconds.</li>
-   <li>Prove it on your own calls for 7 days. The A$2,500 is credited in full if you keep her.</li>
-  </ul>
- </section>
-
- <section id="stack">
-  <h2>Add-ons and AI employees</h2>
-  <div class="presets" role="group" aria-label="Presets">
-   <button type="button" data-preset="clinics" aria-pressed="false"><b>Clinics</b><span>Fill chairs from patients you already have</span></button>
-   <button type="button" data-preset="trades" aria-pressed="false"><b>Trades</b><span>Win the after-hours job and the quiet quote</span></button>
-   <button type="button" data-preset="front" aria-pressed="false"><b>Full front office</b><span>Calls, admin, and the cash still in your files</span></button>
-  </div>
-  <div class="quick">
-   <div class="adds" role="group" aria-label="Add-ons">
-    <button type="button" data-add="suite" data-out="Inbox, files, reports, and daily admin get done without hiring another person." aria-pressed="false"><b>Full suite of AI employees</b><span class="fee">From A$5,000 + A$500/month</span><span class="out">Inbox, files, reports, and daily admin get done without hiring another person. Quoted up to A$10,000 + A$1,000/month.</span></button>
-    <button type="button" data-add="dormant" data-out="Turn old patients and dead quotes you already paid for into booked cash this month, before you spend a dollar on ads." aria-pressed="false"><b>Dormant database reactivation</b><span class="fee">A$3,500, or a 50/50 split</span><span class="out">Turn old patients and dead quotes you already paid for into booked cash this month, before you spend a dollar on ads.</span></button>
-    <button type="button" data-add="quotes" data-out="Stop leaving A$10,000s in unfollowed quotes. Every open estimate is followed up until they book or say no." aria-pressed="false"><b>Quote and treatment-plan chaser</b><span class="fee">A$4,500</span><span class="out">Stop leaving A$10,000s in unfollowed quotes. Every open estimate is followed up until they book or say no.</span></button>
-    <button type="button" data-add="speed" data-out="A new web or ad enquiry is called and texted in under 30 seconds, before they book your competitor." aria-pressed="false"><b>Speed-to-lead callback</b><span class="fee">Included with the quote chaser</span><span class="out">A new web or ad enquiry is called and texted in under 30 seconds, before they book your competitor.</span></button>
-    <button type="button" data-add="crm" data-out="Zero double-entry: bookings and notes land straight in Cliniko, Halaxy, ServiceM8, Tradify, HubSpot, or Xero." aria-pressed="false"><b>CRM and practice sync</b><span class="fee">A$4,000</span><span class="out">Zero double-entry: bookings and notes land straight in Cliniko, Halaxy, ServiceM8, Tradify, HubSpot, or Xero.</span></button>
-    <button type="button" data-add="gaps" data-out="Turn empty last-minute gaps and overdue 6-month recalls back into paid appointments." aria-pressed="false"><b>Gap-filler and recalls</b><span class="fee">Included with the suite</span><span class="out">Turn empty last-minute gaps and overdue 6-month recalls back into paid appointments.</span></button>
-    <button type="button" data-add="location" data-out="A second clinic or overflow line picks up like the first, without another receptionist on the payroll." aria-pressed="false"><b>Extra location or phone line</b><span class="fee">A$5,000</span><span class="out">A second clinic or overflow line picks up like the first, without another receptionist on the payroll.</span></button>
-    <button type="button" data-add="reviews" data-out="Stack 5-star Google reviews after every job, so you outrank local competitors without paying for ads." aria-pressed="false"><b>Google reviews and referrals</b><span class="fee">A$2,500</span><span class="out">Stack 5-star Google reviews after every job, so you outrank local competitors without paying for ads.</span></button>
-    <button type="button" data-add="invoices" data-out="Get overdue cash in the bank faster, without the awkward phone call, plus one plain English weekly scorecard of revenue won." aria-pressed="false"><b>Invoice chaser and owner brief</b><span class="fee">Included with the suite</span><span class="out">Get overdue cash in the bank faster, without the awkward phone call, plus one plain English weekly scorecard of revenue won.</span></button>
-   </div>
-   <div class="q-out" id="stackTotal" aria-live="polite">
-    <p class="q-cap">Your stack, from</p>
-    <h3 id="stackSetup">A$25,000 setup</h3>
-    <p id="stackMonth">A$1,500/month</p>
-    <p id="stackY3"><b>A$79,000</b> over 3 years</p>
-    <ul class="outcomes" id="stackOutcomes"></ul>
    </div>
   </div>
  </section>
@@ -349,8 +345,11 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     var line=calls+" after-hours calls a week ("+year.toLocaleString("en-AU")+" a year) Chloe picks up.";
     if(job>0) line+=" At your "+aud(job)+" a booked job, that is "+aud(year*job)+" if every one booked.";
     set("callOut",line);
+    money();
   }
   function money(){
+    var s=num("salary"),sup=num("super"),o=num("oncost");
+    var recY3=(s*(1+sup/100)+o)*team*3;
     var t=tiers[tier];
     var setup=t.setup, monthly=t.monthly;
     document.querySelectorAll(".adds [data-add]").forEach(function(btn){
@@ -359,9 +358,11 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
         setup+=pr.setup; monthly+=pr.monthly;
       }
     });
-    set("stackSetup","From "+aud(setup)+" setup");
-    set("stackMonth",monthly?"From "+aud(monthly)+"/month":"No monthly fee on the items ticked");
-    document.getElementById("stackY3").innerHTML="<b>"+aud(setup+monthly*36)+"</b> over 3 years";
+    var stack3=setup+monthly*36;
+    var diff=recY3-stack3;
+    var who=team===1?"1 full-time receptionist":team+" full-time receptionists";
+    var saved=diff>=0?"(~"+aud(diff)+" saved)":"(~"+aud(-diff)+" more)";
+    set("stackCompare","Compared to "+aud(recY3)+" for "+who+" over 3 years: your stack is "+aud(stack3)+" over 3 years "+saved+".");
     var list=document.getElementById("stackOutcomes");
     list.innerHTML="";
     document.querySelectorAll(".adds [aria-pressed='true']").forEach(function(btn){
@@ -374,21 +375,11 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
       li.textContent="Chloe only. Tick an add-on, or start from Clinics, Trades, or Full front office.";
       list.appendChild(li);
     }
-    if(addOn("suite")){
-      var note=document.createElement("li");
-      note.textContent="Suite is quoted from A$5,000 to A$10,000 setup, and A$500 to A$1,000/month.";
-      list.appendChild(note);
-    }
   }
   function paintTier(){
-    document.querySelectorAll("[data-tier]").forEach(function(b){
-      var on=b.dataset.tier===tier||(tier==="t1high"&&b.dataset.tier==="t1low");
-      b.setAttribute("aria-checked",on?"true":"false");
-    });
-    set("tierNote",tiers[tier].note);
     var plan=document.getElementById("plan");
     if(plans[tier]&&plan.value!==tier){plan.value=tier;calc();}
-    money();
+    else money();
     markPreset();
   }
   function setAdd(id,on){
