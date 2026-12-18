@@ -41,7 +41,7 @@ body main .demos a.btn.p{width:100%;text-align:center}
 .demos .note{margin:12px 0 0;color:var(--mute);font-size:15px;max-width:none}
 .demos .rel a span:last-child{color:var(--acc-d);font-weight:650;white-space:nowrap}
 .demos .rel>li{grid-column:auto}
-@media(max-width:759px){body main .hero.sc .demos{order:2;margin-top:14px}body main .demos>a.btn{display:none}.demos{padding:14px 12px 12px}}
+@media(max-width:759px){body main .hero.sc .demos{order:2;margin-top:14px}.demos{padding:14px 12px 12px}}
 body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-path:inset(0 -100vmax);border-color:transparent}
 #roi .quick{align-items:start;margin-top:8px}
 #roiForm label{display:block;font:650 15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:14px 0 6px}
@@ -77,10 +77,11 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
 @media(min-width:1100px){.ladder{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .fine{color:var(--mute);font-size:15px;margin-top:14px}
 .suite-line{margin:16px 0 0;max-width:42ch;font-size:16px;color:var(--ink)}
+.htxt .demos{margin-top:18px}
 @media(max-width:759px){body main .hero.sc .htxt>.suite-line{order:3}}
 .robbox .ticks li.tile span{min-width:0;flex:1}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I have to change my phone number?","acceptedAnswer":{"@type":"Answer","text":"No. Your number stays the same. Conditional call forwarding on your existing Telstra, Optus or other business line sends only the calls you choose to Chloe."}},{"@type":"Question","name":"What if I don't like it?","acceptedAnswer":{"@type":"Answer","text":"Switch call forwarding off in about 10 seconds and your phones go back to how they were. There is no lock-in after the 7-day trial."}},{"@type":"Question","name":"How quickly can it go live?","acceptedAnswer":{"@type":"Answer","text":"Setup usually takes 24 to 48 hours once the trial is paid and we have your details. An Australian phone number can take 1 to 3 business days to be approved, so we give you a firm go-live date at the start."}},{"@type":"Question","name":"Will it replace my receptionist?","acceptedAnswer":{"@type":"Answer","text":"That is up to you. Chloe can cover the calls your team misses, and she can take the files, inbox, scheduling and follow-ups as well. Most businesses start with the calls."}},{"@type":"Question","name":"Can I hear it before I pay anything?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use Hear Chloe Answer Live at the top of this page and talk to her yourself. No login is required."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I change my number?","acceptedAnswer":{"@type":"Answer","text":"No. Conditional call forwarding. Only the calls you choose go to Chloe."}},{"@type":"Question","name":"What if I don't want it?","acceptedAnswer":{"@type":"Answer","text":"Switch forwarding off. About 10 seconds. No lock-in after the trial."}},{"@type":"Question","name":"Can I hear her first?","acceptedAnswer":{"@type":"Answer","text":"Yes. Talk to Chloe on this page. No login."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -92,53 +93,45 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
   <div class="hgrid">
    <div class="htxt">
     <h1>Meet Chloe, your <mark>AI receptionist.</mark></h1>
-    <p class="lede">Your complete AI receptionist and admin employee. She answers every call 24/7, in under a second, in a natural Aussie voice. At the same time she handles your files, inbox, scheduling, follow-ups and day-to-day admin.</p>
-    <div class="direct">
-     <a class="btn p goal" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0701ma4ef7n8fh7va4gxrby2c2vd" target="_blank" rel="noopener">Hear Chloe Answer Live</a>
-     <a href="mailto:rob@automateyouroffice.com.au?subject=7-day%20AI%20receptionist%20trial">Ask about the A$2,500 trial</a>
-    </div>
+    <p class="lede">She answers every call, and she does the files, inbox and follow-ups.</p>
+    <aside class="demos" aria-label="Talk to Chloe, no login">
+     <p class="hd"><span class="live"><i class="dot" aria-hidden="true"></i>Talk to Chloe</span><span>No login</span></p>
+     <a class="btn p" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0701ma4ef7n8fh7va4gxrby2c2vd" target="_blank" rel="noopener">Hear Chloe Answer Live</a>
+     <ul class="rel">
+      <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_5901ma4eaxj8fnqsgzsg7ay9heh3" target="_blank" rel="noopener"><span>Dental Clinic demo</span><span>Talk to Chloe</span></a></li>
+      <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_2701ma4ebf8jemcaan1k0yjq0ncm" target="_blank" rel="noopener"><span>Plumbing &amp; 24/7 Trades demo</span><span>Talk to Chloe</span></a></li>
+      <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_8801ma4ebffge7jr0r5zj213j7vj" target="_blank" rel="noopener"><span>Cosmetic / Skin Clinic demo</span><span>Talk to Chloe</span></a></li>
+     </ul>
+    </aside>
+    <p class="suite-line"><a href="mailto:rob@automateyouroffice.com.au?subject=7-day%20AI%20receptionist%20trial">A$2,500 trial</a>. A full suite of AI employees covers the rest of the business.</p>
     <a href="/about/" class="byline"><span class="duo"><figure><picture><img src="/rob-150.webp" width="150" height="152" alt="Rob Atkinson" decoding="async"></picture></figure><figure><picture><img src="/josh-150.webp" width="120" height="120" alt="Josh Stirling" decoding="async"></picture></figure></span><span><b>Rob and Josh</b>, Brisbane</span></a>
-    <p class="suite-line">Backed by a full suite of AI employees for the rest of your business.</p>
    </div>
-   <aside class="demos" aria-label="Live demos, no login required">
-    <p class="hd"><span class="live"><i class="dot" aria-hidden="true"></i>Live talking demos</span><span>No login</span></p>
-    <a class="btn p" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0701ma4ef7n8fh7va4gxrby2c2vd" target="_blank" rel="noopener">Hear Chloe Answer Live</a>
-    <ul class="rel">
-     <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_5901ma4eaxj8fnqsgzsg7ay9heh3" target="_blank" rel="noopener"><span>Dental Clinic demo</span><span>Talk to Chloe</span></a></li>
-     <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_2701ma4ebf8jemcaan1k0yjq0ncm" target="_blank" rel="noopener"><span>Plumbing &amp; 24/7 Trades demo</span><span>Talk to Chloe</span></a></li>
-     <li class="tile"><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_8801ma4ebffge7jr0r5zj213j7vj" target="_blank" rel="noopener"><span>Cosmetic / Skin Clinic demo</span><span>Talk to Chloe</span></a></li>
-    </ul>
-    <p class="note">No login. Allow the microphone and talk.</p>
-   </aside>
+   <div class="day" data-scene="desk" data-still="day" data-at="0" role="group" aria-label="Chloe's afternoon: calls, files and admin"><div class="scene-view"><img class="day-pic" src="/scene/day-0.webp" srcset="/scene/day-0-s.webp 720w, /scene/day-0.webp 1040w" sizes="(max-width:759px) 60vw, 640px" width="1040" height="957" alt="Drawn example. Mel works at a desk beside a tall pile of paper while Tom carries more." draggable="false"><span class="day-tag">Chloe's afternoon</span><span class="day-time">3:10 pm</span><div class="pop a" data-on="0"><svg class="ring" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6M21 3l-6 6M4 5c0 8 7 15 15 15l1.5-4-4.5-2-1.5 1.5C12 14 10 12 8.5 9.5L10 8 8 3.5z"/></svg><span><b>Chloe answered</b>Under a second</span></div><div class="pop b" data-on="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Booking link sent</b>Thu 10 am</span></div><div class="pop a" data-on="1"><img src="/scene/icon-quotes.webp" alt="" width="40" height="40" decoding="async"><span><b>Quote filed</b>Follow-up sent</span></div><div class="pop b" data-on="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>In the diary</b>Priya said yes</span></div><div class="pop a" data-on="2"><img src="/scene/icon-bills.webp" alt="" width="40" height="40" decoding="async"><span><b>Invoice sorted</b>Sam has paid</span></div><div class="pop b" data-on="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Off her list</b>Reminder stopped</span></div><div class="pop a" data-on="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Admin done</b>5:05 pm</span></div><div class="pop b" data-on="3"><img src="/scene/icon-times.webp" alt="" width="40" height="40" decoding="async"><span><b>Home on time</b>Tomorrow booked</span></div></div><div class="day-steps" role="group" aria-label="Pick a step"><button type="button" data-step="0" data-time="3:10 pm" aria-pressed="true">Call</button><button type="button" data-step="1" data-time="3:45 pm" aria-pressed="false">Quote</button><button type="button" data-step="2" data-time="4:20 pm" aria-pressed="false">Invoice</button><button type="button" data-step="3" data-time="5:05 pm" aria-pressed="false">Home</button><button type="button" class="day-play" aria-label="Pause"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><svg class="i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div></div>
   </div>
  </section>
 
  <section id="how">
-  <h2>How Chloe works</h2>
-  <p>Chloe is your receptionist and your admin employee. She answers the phone, and she works through the files, inbox, scheduling, follow-ups and day-to-day admin at the same time. Your number stays exactly the same. Nothing gets ported or cancelled. Conditional call forwarding on Telstra, Optus or VoIP sends only the calls you choose to her.</p>
+  <h2>Three things she does</h2>
   <ul class="flow f3">
-   <li class="tile"><div><b>We train Chloe on your business</b><span>Your services, prices, hours, files, inbox and booking rules, taken from your website and what you tell us.</span></div></li>
-   <li class="tile"><div><b>She answers every call you choose</b><span>In under a second, in a natural Aussie voice. She qualifies the caller, texts them your booking link, and emails and texts reception a clean summary.</span></div></li>
-   <li class="tile"><div><b>She runs the admin with it</b><span>Files, inbox, scheduling, follow-ups and the rest of the day's admin, while the phone is covered. Your team can still answer during the day.</span></div></li>
+   <li class="tile"><div><b>Same phone number</b><span>Telstra, Optus or VoIP. Off in about 10 seconds.</span></div></li>
+   <li class="tile"><div><b>Answers every call</b><span>Under a second. Aussie voice. Booking link by text.</span></div></li>
+   <li class="tile"><div><b>Admin in the same pass</b><span>Files, inbox, scheduling and follow-ups.</span></div></li>
   </ul>
-  <p>Beyond the front desk, we build and train a full suite of AI employees for the rest of your business: database reactivation, quote chasing, invoicing, reporting, reviews, CRM updates and operations.</p>
-  <p><b>10-second off-switch.</b> If you want the phones back the way they were, switch call forwarding off. It takes about 10 seconds.</p>
  </section>
 
  <section id="roi">
-  <h2>What a front desk costs over 3 years</h2>
-  <p>One full-time Australian receptionist on A$75,000 a year, plus 12% super (A$9,000) and A$6,000 for leave cover and WorkCover, is A$90,000 a year. Over 3 years that is A$270,000. The full AYO rollout is A$25,000 to set up plus A$1,500 a month, which is A$79,000 over 3 years. The difference is about A$191,000.</p>
-  <p>Change the numbers to match what you actually pay. Prices for AYO are ex GST.</p>
+  <h2>A$270,000 or A$79,000</h2>
+  <p>One full-time receptionist over 3 years, versus the full rollout. Ex GST. Change the numbers.</p>
   <div class="quick">
    <form class="q-in" id="roiForm">
     <label for="salary">Receptionist base salary (A$ a year)</label>
     <input type="number" id="salary" value="75000" min="0" step="1000" inputmode="numeric">
     <label for="super">Superannuation (%)</label>
     <input type="number" id="super" value="12" min="0" max="30" step="0.5" inputmode="decimal">
-    <label for="oncost">Leave cover, loading and WorkCover (A$ a year)</label>
+    <label for="oncost">Leave cover and WorkCover (A$ a year)</label>
     <input type="number" id="oncost" value="6000" min="0" step="500" inputmode="numeric">
-    <p class="hint">The A$6,000 default is an allowance for annual leave cover, leave loading and WorkCover. Put in your own figure if you know it.</p>
-    <label for="plan">AYO option to compare</label>
+    <p class="hint">A$6,000 is leave cover and WorkCover. Use your own figure if you know it.</p>
+    <label for="plan">AYO option</label>
     <select id="plan">
      <option value="t2" selected>Full rollout: A$25,000 + A$1,500/month</option>
      <option value="t1low">After hours: A$7,500 + A$1,000/month</option>
@@ -146,7 +139,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     </select>
    </form>
    <div class="q-out">
-    <p class="q-cap">Estimated difference over 3 years</p>
+    <p class="q-cap">Difference over 3 years</p>
     <h3 id="saved">~A$191,000 saved</h3>
     <div class="tablewrap" style="margin-top:14px">
      <table class="cmp">
@@ -161,60 +154,52 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
      <div><div class="lab"><span>Receptionist, 3 years</span><span id="barRecLab">A$270,000</span></div><div class="track"><span class="fill" id="barRec" style="width:100%"></span></div></div>
      <div><div class="lab"><span>AYO, 3 years</span><span id="barAyoLab">A$79,000</span></div><div class="track"><span class="fill ayo" id="barAyo" style="width:29.3%"></span></div></div>
     </div>
-    <p class="q-fine">An estimate to help you compare, not a quote. A receptionist also covers walk-ins and in-person jobs, so plenty of businesses keep their front desk and use Chloe for the calls and the admin. The AI employees suite is priced separately and is not in these figures.</p>
+    <p class="q-fine">An estimate, not a quote. The AI employees suite is extra.</p>
    </div>
   </div>
  </section>
 
  <section id="pricing">
   <h2>Pricing</h2>
-  <p>Chloe is your receptionist and your admin employee. A full suite of AI employees covers the rest of the business. Start with a 7-day live trial, then pick the rollout that fits. All prices are in Australian dollars, ex GST.</p>
+  <p>Australian dollars, ex GST.</p>
   <ul class="ladder">
    <li class="tile feat">
     <span class="tag">Start here</span>
     <h3>7-Day Live Trial</h3>
     <p class="amt">A$2,500</p>
     <ul>
-     <li>Chloe trained on your business and live on your real calls for 7 days</li>
-     <li>100% credited towards your rollout if you continue</li>
-     <li>Your number stays the same, using Telstra, Optus or VoIP conditional call forwarding</li>
-     <li>10-second off-switch</li>
-     <li>Usually starts on missed, busy and after-hours calls</li>
+     <li>Chloe live on your calls for 7 days</li>
+     <li>Credited if you continue</li>
     </ul>
    </li>
    <li class="tile">
     <span class="tag">Tier 1</span>
-    <h3>After-Hours &amp; Missed Calls Only</h3>
+    <h3>After-Hours &amp; Missed Calls</h3>
     <p class="amt">A$7,500 to A$10,000</p>
-    <p class="sub">setup, plus A$1,000/month</p>
+    <p class="sub">plus A$1,000/month</p>
     <ul>
-     <li>Chloe answers when your team can't: after hours, weekends, lunch and busy periods</li>
-     <li>Booking-link texts and call summaries to your inbox</li>
-     <li>Monitoring, tuning and script updates included</li>
+     <li>After hours, weekends, lunch and busy</li>
+     <li>Booking texts and call summaries</li>
     </ul>
    </li>
    <li class="tile">
     <span class="tag">Tier 2</span>
-    <h3>Full Front-Desk &amp; CRM Rollout</h3>
+    <h3>Calls and admin</h3>
     <p class="amt">A$25,000</p>
-    <p class="sub">setup, plus A$1,500/month</p>
+    <p class="sub">plus A$1,500/month</p>
     <ul>
-     <li>Chloe as your 24/7 receptionist and admin employee, on every call or backing up your team</li>
-     <li>Files, inbox, scheduling, follow-ups and day-to-day admin included</li>
-     <li>Connected to your practice management or CRM system</li>
-     <li>50% deposit to start, 50% on go-live</li>
+     <li>24/7 calls, files, inbox and follow-ups</li>
+     <li>50% to start, 50% on go-live</li>
     </ul>
    </li>
    <li class="tile">
     <span class="tag">Suite</span>
     <h3>AI Employees</h3>
     <p class="amt">+A$5,000 to A$10,000</p>
-    <p class="sub">setup, plus A$500 to A$1,000/month</p>
+    <p class="sub">plus A$500 to A$1,000/month</p>
     <ul>
-     <li>Your own team of AI employees for the rest of the business</li>
-     <li>Database reactivation, quote chasing and invoicing</li>
-     <li>Reporting, reviews, CRM updates and operations</li>
-     <li>Hands-on training for your staff</li>
+     <li>Quote chasing, invoicing, reporting</li>
+     <li>Reviews, CRM updates, operations</li>
     </ul>
    </li>
   </ul>
@@ -222,13 +207,12 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
    <table class="addon">
     <thead><tr><th>More AI employees</th><th>What it does</th><th class="num">Price</th></tr></thead>
     <tbody>
-     <tr><td><b>Dormant Database Reactivation</b></td><td>Contacts past clients who haven't been back in a while. Your business is named, and every message has an opt-out.</td><td class="num">A$3,500</td></tr>
-     <tr><td><b>Outbound Quote-Chaser</b></td><td>Follows up quotes and missed leads that went quiet.</td><td class="num">A$4,500</td></tr>
-     <tr><td><b>Review &amp; Referral Engine</b></td><td>Asks happy clients for a Google review and makes a referral easy to send.</td><td class="num">A$2,500</td></tr>
+     <tr><td><b>Dormant database</b></td><td>Past clients. Your name on it. Opt-out on every message.</td><td class="num">A$3,500</td></tr>
+     <tr><td><b>Quote chaser</b></td><td>Follows up quotes that went quiet.</td><td class="num">A$4,500</td></tr>
+     <tr><td><b>Reviews and referrals</b></td><td>Asks happy clients for a Google review.</td><td class="num">A$2,500</td></tr>
     </tbody>
    </table>
   </div>
-  <p class="fine">The monthly fee for other office jobs, such as quote follow-ups and invoice reminders, is still on the <a href="/pricing/">pricing page</a>.</p>
  </section>
 
  <section class="offer robbox" id="local">
@@ -237,54 +221,42 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
    <figure><picture><img src="/josh.jpg" width="843" height="843" alt="Josh Stirling" loading="lazy" decoding="async"></picture><figcaption>Josh Stirling</figcaption></figure>
   </div>
   <div>
-   <h2>Local, and set up the Australian way</h2>
-   <p class="team-brief">Rob and Josh built Automate Your Office in Brisbane. You deal with us directly, and we can come and see you.</p>
+   <h2>Brisbane</h2>
+   <p class="team-brief">Rob and Josh. You deal with us.</p>
    <ul class="ticks">
-    <li class="tile"><span><b>Privacy Act 1988.</b> Caller details are collected only to handle the enquiry and the booking, and are shared only with your team. You own your call data.</span></li>
-    <li class="tile"><span><b>Call disclosure.</b> Each call opens by letting the caller know they are speaking with an AI assistant, and that the call is recorded to help book them in.</span></li>
-    <li class="tile"><span><b>Spam Act 2003.</b> Booking-link texts only go to people who called you. Any message to past clients names your business and includes an opt-out.</span></li>
-    <li class="tile"><span><b>000 emergencies.</b> Chloe is not an emergency service. Callers with a life-threatening emergency are told to hang up and call 000.</span></li>
-    <li class="tile"><span><b>No professional advice.</b> Chloe does not give medical, clinical or legal advice.</span></li>
+    <li class="tile"><span><b>Privacy Act 1988.</b> You own the call data.</span></li>
+    <li class="tile"><span><b>Spam Act 2003.</b> Opt-out on every message.</span></li>
+    <li class="tile"><span><b>000.</b> Emergencies are told to hang up and call 000.</span></li>
    </ul>
    <p><a href="mailto:rob@automateyouroffice.com.au">rob@automateyouroffice.com.au</a><br><a href="tel:0450316345">0450 316 345</a></p>
   </div>
  </section>
 
  <section class="faq" id="faq">
-  <h2>Questions owners ask</h2>
+  <h2>Questions</h2>
   <details>
-   <summary>Do I have to change my phone number?</summary>
-   <p>No. Your number stays the same. We use conditional call forwarding on your existing Telstra, Optus or other business line, so only the calls you choose go to Chloe.</p>
+   <summary>Do I change my number?</summary>
+   <p>No. Conditional call forwarding. Only the calls you choose go to Chloe.</p>
   </details>
   <details>
-   <summary>What if I don't like it?</summary>
-   <p>Switch call forwarding off in about 10 seconds and your phones go back to how they were. There's no lock-in after the 7-day trial.</p>
+   <summary>What if I don't want it?</summary>
+   <p>Switch forwarding off. About 10 seconds. No lock-in after the trial.</p>
   </details>
   <details>
-   <summary>How quickly can it go live?</summary>
-   <p>Setup usually takes 24 to 48 hours once the trial is paid and we have your details. An Australian phone number can take 1 to 3 business days to be approved, so we give you a firm go-live date at the start.</p>
-  </details>
-  <details>
-   <summary>Will it replace my receptionist?</summary>
-   <p>That's up to you. Chloe can cover the calls your team misses, and she can take the files, inbox, scheduling and follow-ups as well. Most businesses start with the calls.</p>
-  </details>
-  <details>
-   <summary>Can I hear it before I pay anything?</summary>
-   <p>Yes. Tap Hear Chloe Answer Live at the top of this page and talk to her yourself. No login.</p>
+   <summary>Can I hear her first?</summary>
+   <p>Yes. Talk to Chloe above. No login.</p>
   </details>
  </section>
 
  <section class="final">
-  <h2>Hear it for yourself</h2>
-  <p>Talk to Chloe the way one of your callers would. If you want her on your phones and your admin, email Rob.</p>
+  <h2>Hear Chloe</h2>
   <div class="btns">
    <a class="btn p" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0701ma4ef7n8fh7va4gxrby2c2vd" target="_blank" rel="noopener">Hear Chloe Answer Live</a>
    <a class="btn s" href="mailto:rob@automateyouroffice.com.au?subject=AI%20receptionist%20enquiry">Email Rob</a>
   </div>
-  <p class="tel">Or call <a href="tel:0450316345">0450 316 345</a>. Quote follow-ups, invoice reminders and the other office jobs are still on the <a href="/office-automation/">office automation page</a>.</p>
  </section>
 
- </main>
+</main>
  <footer>
   <p>Rob Atkinson, Brisbane. ABN 98 492 469 875</p>
   <p>automateyouroffice.com.au</p>
