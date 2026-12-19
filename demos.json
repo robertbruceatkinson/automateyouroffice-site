@@ -1,0 +1,25 @@
+{
+  "chloe": {
+    "businessName": "",
+    "agentId": "agent_0701ma4ef7n8fh7va4gxrby2c2vd"
+  },
+  "plumbers-qld": {
+    "businessName": "Plumbers QLD",
+    "agentId": "agent_2501ma5w0rf9et598b0tbj75t79q",
+    "industry": "Plumbing"
+  },
+  "grk-plumbing": {
+    "businessName": "GRK Plumbing",
+    "agentId": "agent_9301ma5ybmftevnbat49mjghfmbz",
+    "industry": "Plumbing"
+  },
+  "be-dental": {
+    "businessName": "BE Dental",
+    "agentId": "agent_7301ma5ybeypff2atmqtyekxfn10",
+    "industry": "Dental"
+  },
+  "welcome-ready": {
+    "businessName": "Welcome Ready",
+    "agentId": "agent_3301ma602pjsenb95dnr6zfq2ppt"
+  }
+}
