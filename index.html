@@ -42,22 +42,54 @@ body main .demos a.btn.p{width:100%;text-align:center}
 .demos .rel a span:last-child{color:var(--acc-d);font-weight:650;white-space:nowrap}
 .demos .rel>li{grid-column:auto}
 @media(max-width:759px){body main .hero.sc .demos{order:2;margin-top:14px}.demos{padding:14px 12px 12px}}
-body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 0 0 100vmax var(--wm);clip-path:inset(0 -100vmax);border-color:transparent}
-#fees dl{margin:16px 0}
-#fees dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.5}
-#fees dt{font-weight:650}
-#fees dd{margin:0;font-variant-numeric:tabular-nums}
-#fees summary{cursor:pointer;font-weight:650;min-height:44px;padding:10px 0}
-@media(max-width:759px){#fees dl>div{grid-template-columns:minmax(0,1fr);gap:4px;font-size:16px}}
+body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-path:inset(0 -100vmax);border-color:transparent}
+#roi .quick{align-items:start;margin-top:8px}
+#roiForm label{display:block;font:650 15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:14px 0 6px}
+#roiForm label:first-of-type{margin-top:0}
+#roiForm input,#roiForm select{width:100%;max-width:none}
+#roiForm .hint{margin:6px 0 0;color:var(--mute);font-size:14px;max-width:none}
+.cmp,.addon{width:100%;border-collapse:collapse;font-size:16px}
+.cmp th,.cmp td,.addon th,.addon td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th.num,.cmp td.num,.addon td.num,.addon th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650}
+.cmp .small{display:block;margin-top:2px;font-weight:450;font-size:14px;color:var(--mute)}
+.cmp th{font-size:14px;color:var(--mute);font-weight:650}
+.meter2{display:grid;gap:12px;margin:16px 0 8px}
+.meter2 .lab{display:flex;justify-content:space-between;gap:10px;font-weight:650;font-size:15px}
+.meter2 .track{height:14px;margin-top:4px;border-radius:99px;background:#e7eefc;overflow:hidden}
+.meter2 .fill{display:block;height:100%;background:var(--ink);border-radius:inherit}
+.meter2 .fill.ayo{background:var(--acc)}
+#saved{font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-height:1.15;margin:4px 0 0}
+.ladder{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:14px}
+.ladder .tile{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;height:100%}
+.ladder .tag{font:650 12px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.ladder h3{font-size:clamp(18px,1.6vw,22px);margin:0;letter-spacing:-.02em}
+.ladder .amt{font:680 clamp(22px,2vw,28px)/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.03em;margin:2px 0 0}
+.ladder .sub{margin:0;color:var(--mute);font-size:15px}
+.ladder ul{margin:8px 0 0;padding-left:18px}
+.ladder li{margin:0 0 6px;font-size:16px;line-height:1.45;font-weight:450}
+.ladder .feat{background:#fffdf6;box-shadow:0 5px 0 var(--y),0 20px 30px -20px #10244b59!important}
+.tablewrap{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.tablewrap .addon{margin:0}
+.tablewrap .addon th,.tablewrap .addon td{padding:14px 16px}
+.tablewrap .addon tr:last-child td{border-bottom:0}
+.addon th{font-size:14px;color:var(--mute);font-weight:650}
+@media(min-width:760px){.ladder{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.ladder{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fine{color:var(--mute);font-size:15px;margin-top:14px}
 .suite-line{margin:16px 0 0;max-width:42ch;font-size:16px;color:var(--ink)}
 .htxt .demos{margin-top:18px}
 @media(max-width:759px){body main .hero.sc .htxt>.suite-line{order:3}}
 .robbox .ticks li.tile span{min-width:0;flex:1}
+.meter2 .fill{transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.team{display:flex;gap:8px;margin:8px 0 4px}
+.team button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;font:650 16px/1.2 system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.team button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+#roiForm input[type=range]{width:100%;height:36px;margin:4px 0 0;padding:0;border:0;box-shadow:none;background:transparent;accent-color:var(--acc)}
 .path,.presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .path button,.presets button,.adds button{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:14px;cursor:pointer;text-align:left}
 .path button,.presets button{padding:12px 14px;min-height:64px;flex:1 1 180px}
 .path button b,.adds button b{display:block;font-size:16px;letter-spacing:-.02em}
-.path button span{display:block;margin-top:2px;color:var(--mute);font-size:14px;font-weight:550}
+.path button span,.adds .fee{display:block;margin-top:2px;color:var(--mute);font-size:14px;font-weight:550}
 .path button[aria-checked=true],.presets button[aria-pressed=true]{background:#fffdf6;border-color:var(--ink);box-shadow:0 4px 0 var(--y)}
 .presets button b,.presets button span{display:block}
 .presets button span{margin-top:2px;color:var(--mute);font-size:14px;font-weight:550}
@@ -68,11 +100,45 @@ body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 
 @media(min-width:760px){.adds{grid-template-columns:1fr 1fr}}
 .adds button[aria-pressed=true]{background:var(--tint);border-color:var(--acc)}
 .adds .out{display:block;margin-top:4px;font-size:15px;line-height:1.4;font-weight:450}
-.quick,.q-out,.adds{min-width:0;max-width:100%}
+#stackCompare{margin:0;max-width:none;font-size:18px;font-weight:650;letter-spacing:-.02em;line-height:1.45}
+.quick,#roiForm,.q-out,.adds,.tablewrap{min-width:0;max-width:100%}
+#roiForm select,#roiForm input{width:100%;max-width:100%;min-width:0}
 #stackTotal .outcomes{margin-top:12px}
 #stackTotal .outcomes li{background:transparent;border:0;border-radius:0;padding:4px 0}
-
+#callOut{margin:10px 0 0;font-weight:650}
+@media(prefers-reduced-motion:reduce){.meter2 .fill{transition:none}}
 #stack .quick{grid-template-columns:minmax(0,1fr);align-items:start}
+#stack .q-out{order:-1}
+#stack .adds{grid-template-columns:1fr}
+#stack .adds button{height:100%}
+#roiForm>label{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#roi .quick,#stack .quick{align-items:start}
+@media(min-width:760px){
+  #stack .adds{grid-template-columns:1fr 1fr}
+}
+@media(min-width:1100px){
+  #stack .adds{grid-template-columns:1fr 1fr 1fr}
+}
+@media(max-width:759px){
+  body main .demos a.btn.p{min-height:56px;font-size:17px;padding:12px 16px}
+  .day-steps{grid-template-columns:repeat(4,minmax(0,1fr)) 48px}
+  .day-steps button{min-height:48px;font-size:13px;padding:6px 2px}
+  .presets{display:grid;grid-template-columns:1fr}
+  .presets button{width:100%;min-height:56px;flex:none}
+  .adds button{min-height:64px}
+  #stackCompare,.outcomes li{font-size:16px}
+  #roi .tablewrap{overflow:visible;border:0;background:transparent;margin-top:12px}
+  #roi .cmp{display:block;width:100%}
+  #roi .cmp thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  #roi .cmp tbody,#roi .cmp tr,#roi .cmp td{display:block;width:auto;min-width:0}
+  #roi .cmp tr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}
+  #roi .cmp td,#roi .cmp td.num{text-align:left;white-space:normal;border:0;padding:3px 0;font-weight:600}
+  #roi .cmp td:first-child{font-weight:750;margin-bottom:6px}
+  #roi .cmp td.num{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  #roi .cmp td.num:before{content:attr(data-label);font-weight:550;color:var(--mute)}
+  .final .btns{display:grid;grid-template-columns:1fr;gap:10px}
+  .final .btn{width:100%;min-height:52px}
+}
 
 #stack .adds button{display:grid;grid-template-columns:20px minmax(0,1fr);align-content:start;align-items:start;gap:6px 11px;min-width:0;width:100%;padding:16px;height:100%;overflow-wrap:anywhere}
 #stack .adds button::before{content:"";grid-area:1/1;box-sizing:border-box;margin-top:1px;width:20px;height:20px;border:2px solid var(--line);border-radius:6px;background:#fff}
@@ -113,24 +179,25 @@ body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 
 #take-home .last-word strong{display:block;width:fit-content;margin-top:8px;background:linear-gradient(transparent 66%,var(--y) 66%,var(--y) 94%,transparent 94%);font-weight:730}
 @media(max-width:759px){#take-home{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){#take-home dl>div{grid-template-columns:minmax(0,1fr);gap:4px}#take-home .peace svg{width:54px}}
-@media(max-width:759px){
-  body main .demos a.btn.p{min-height:56px;font-size:17px;padding:12px 16px}
-  .day-steps{grid-template-columns:repeat(4,minmax(0,1fr)) 48px}
-  .day-steps button{min-height:48px;font-size:13px;padding:6px 2px}
-  .presets{display:grid;grid-template-columns:1fr}
-  .presets button{width:100%;min-height:56px;flex:none}
-  .adds button{min-height:64px}
-  .outcomes li{font-size:16px}
-  .final .btns{display:grid;grid-template-columns:1fr;gap:10px}
-  .final .btn{width:100%;min-height:52px}
-}
+#stack .q-out{order:0}
+#stackTotal .numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0}
+#stackTotal .numbers div{min-width:0}
+#stackTotal .numbers dt{font-size:15px;line-height:1.4}
+#stackTotal .numbers dd{margin:4px 0 0;font-size:clamp(20px,2.5vw,32px);font-weight:720;line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#stackTotal .numbers div:last-child{color:var(--acc)}
+#stack .adds .fee{color:var(--acc);font-weight:650;margin-top:0}
+#stackTotal p{max-width:none}
+#stackTotal .assumptions,#roi .q-fine{font-size:15px;line-height:1.5;margin-top:12px}
+#stackTotal a{text-decoration:underline;color:var(--acc);font-weight:650}
+#roi,#stack{scroll-margin-top:84px}
+@media(max-width:759px){#stackTotal .numbers{grid-template-columns:1fr;gap:10px}#stackTotal .numbers div{display:flex;align-items:baseline;gap:12px;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}#stackTotal .numbers dd{flex-shrink:0;font-size:20px}#stackTotal .numbers dt{font-size:14px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I change my number?","acceptedAnswer":{"@type":"Answer","text":"No. Conditional call forwarding. Only the calls you choose go to Chloe."}},{"@type":"Question","name":"What if I don't want it?","acceptedAnswer":{"@type":"Answer","text":"Switch forwarding off. No lock-in after the trial."}},{"@type":"Question","name":"Can I hear her first?","acceptedAnswer":{"@type":"Answer","text":"Yes. Talk to Chloe on this page. No login."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
- <header class="top"><a class="brand" href="/"><i class="ayo" aria-hidden="true"></i><span>Automate Your Office</span></a><nav class="mn" aria-label="Main"><a href="/portfolio/">Examples</a><a href="#fees">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">What you get</a></nav><a href="tel:0450316345"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1C10 20 4 14 3 7q-1-4 1-4"/></svg>0450 316 345</a></header>
+ <header class="top"><a class="brand" href="/"><i class="ayo" aria-hidden="true"></i><span>Automate Your Office</span></a><nav class="mn" aria-label="Main"><a href="/portfolio/">Examples</a><a href="#roi">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">What you get</a></nav><a href="tel:0450316345"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1C10 20 4 14 3 7q-1-4 1-4"/></svg>0450 316 345</a></header>
  <main id="main">
 
  <section class="hero sc" id="top">
@@ -167,7 +234,7 @@ body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 
 
  <section id="stack">
   <h2>Add-ons and AI employees</h2>
-  <p class="stack-lead">Pick a starting point or tick the jobs you’d like a hand with. You can change the list as you go.</p>
+  <p class="stack-lead">Choose the jobs you want off your plate. See what they cost today and what you’d pay us to do them.</p>
   <div class="presets" role="group" aria-label="Presets">
    <button type="button" data-preset="clinics" aria-pressed="false"><b>Clinics</b><span>Bookings, cancellations and recalls</span></button>
    <button type="button" data-preset="trades" aria-pressed="false"><b>Trades</b><span>After-hours calls and open quotes</span></button>
@@ -175,42 +242,85 @@ body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 
   </div>
   <div class="quick">
    <div class="adds" role="group" aria-label="Add-ons">
-    <button type="button" data-add="suite" data-out="Sort the inbox, file the paperwork and see what still needs you." aria-pressed="false"><b>Full suite of AI employees</b><span class="out">Sort the inbox, file the paperwork and see what still needs you.</span></button>
-    <button type="button" data-add="dormant" data-out="Pick up an old enquiry where you left off and see who still wants a time." aria-pressed="false"><b>Past enquiries</b><span class="out">Pick up an old enquiry where you left off and see who still wants a time.</span></button>
-    <button type="button" data-add="quotes" data-out="Follow up open quotes so you know who’s keen, who’s passed and who hasn’t replied." aria-pressed="false"><b>Quotes and treatment plans</b><span class="out">Follow up open quotes so you know who’s keen, who’s passed and who hasn’t replied.</span></button>
-    <button type="button" data-add="speed" data-out="Offer a call or text while the person who filled in your form still has the job in mind." aria-pressed="false"><b>New enquiry callback</b><span class="out">Offer a call or text while the person who filled in your form still has the job in mind.</span></button>
-    <button type="button" data-add="crm" data-out="We’ll check your software first. Where it connects, you can skip typing the same booking twice." aria-pressed="false"><b>Diary and customer records</b><span class="out">We’ll check your software first. Where it connects, you can skip typing the same booking twice.</span></button>
-    <button type="button" data-add="gaps" data-out="Offer a free spot to someone on your waitlist or invite a regular back when they’re due." aria-pressed="false"><b>Cancellations and recalls</b><span class="out">Offer a free spot to someone on your waitlist or invite a regular back when they’re due.</span></button>
-    <button type="button" data-add="location" data-out="Give the second site its own hours and rules so callers reach the right team." aria-pressed="false"><b>Extra location or phone line</b><span class="out">Give the second site its own hours and rules so callers reach the right team.</span></button>
-    <button type="button" data-add="reviews" data-out="Give customers a simple way to leave an honest review or pass your details on." aria-pressed="false"><b>Reviews and referrals</b><span class="out">Give customers a simple way to leave an honest review or pass your details on.</span></button>
-    <button type="button" data-add="invoices" data-out="See what’s been paid and which invoices still need a call before you knock off." aria-pressed="false"><b>Invoice reminders and weekly brief</b><span class="out">See what’s been paid and which invoices still need a call before you knock off.</span></button>
+    <button type="button" data-add="suite" data-out="Sort the inbox, file the paperwork and see what still needs you." aria-pressed="false"><b>Full suite of AI employees</b><span class="fee">A$5,000 setup + A$500 a month</span><span class="out">Sort the inbox, file the paperwork and see what still needs you.</span></button>
+    <button type="button" data-add="dormant" data-out="Pick up an old enquiry where you left off and see who still wants a time." aria-pressed="false"><b>Past enquiries</b><span class="fee">A$3,500 setup</span><span class="out">Pick up an old enquiry where you left off and see who still wants a time.</span></button>
+    <button type="button" data-add="quotes" data-out="Follow up open quotes so you know who’s keen, who’s passed and who hasn’t replied." aria-pressed="false"><b>Quotes and treatment plans</b><span class="fee">A$4,500 setup</span><span class="out">Follow up open quotes so you know who’s keen, who’s passed and who hasn’t replied.</span></button>
+    <button type="button" data-add="speed" data-out="Offer a call or text while the person who filled in your form still has the job in mind." aria-pressed="false"><b>New enquiry callback</b><span class="fee">Included with quotes</span><span class="out">Offer a call or text while the person who filled in your form still has the job in mind.</span></button>
+    <button type="button" data-add="crm" data-out="We’ll check your software first. Where it connects, you can skip typing the same booking twice." aria-pressed="false"><b>Diary and customer records</b><span class="fee">A$4,000 setup</span><span class="out">We’ll check your software first. Where it connects, you can skip typing the same booking twice.</span></button>
+    <button type="button" data-add="gaps" data-out="Offer a free spot to someone on your waitlist or invite a regular back when they’re due." aria-pressed="false"><b>Cancellations and recalls</b><span class="fee">Included with the suite</span><span class="out">Offer a free spot to someone on your waitlist or invite a regular back when they’re due.</span></button>
+    <button type="button" data-add="location" data-out="Give the second site its own hours and rules so callers reach the right team." aria-pressed="false"><b>Extra location or phone line</b><span class="fee">A$5,000 setup</span><span class="out">Give the second site its own hours and rules so callers reach the right team.</span></button>
+    <button type="button" data-add="reviews" data-out="Give customers a simple way to leave an honest review or pass your details on." aria-pressed="false"><b>Reviews and referrals</b><span class="fee">A$2,500 setup</span><span class="out">Give customers a simple way to leave an honest review or pass your details on.</span></button>
+    <button type="button" data-add="invoices" data-out="See what’s been paid and which invoices still need a call before you knock off." aria-pressed="false"><b>Invoice reminders and weekly brief</b><span class="fee">Included with the suite</span><span class="out">See what’s been paid and which invoices still need a call before you knock off.</span></button>
    </div>
    <div class="q-out" id="stackTotal" aria-live="polite">
-    <p class="q-cap">Your list</p>
-    <ul class="outcomes" id="stackOutcomes"><li>Choose the jobs you’d like a hand with.</li></ul>
+    <p class="q-cap">What three years cost</p>
+    <dl class="numbers">
+     <div><dt>Reception work replaced</dt><dd id="costWork">A$270,000</dd></div>
+     <div><dt>Chloe and your add-ons</dt><dd id="costStack">A$79,000</dd></div>
+     <div><dt id="gapLabel">Potential saving</dt><dd id="costGap">A$191,000</dd></div>
+    </dl>
+    <p id="stackCompare">Full rollout. A$25,000 setup plus A$1,500 a month.</p>
+    <p class="assumptions" id="scopeLine">This example replaces 100% of one full-time role. You only save cash if you can reduce or avoid that payroll cost.</p>
+    <a href="#roi">Use your own wage and hours</a>
+    <ul class="outcomes" id="stackOutcomes"></ul>
    </div>
   </div>
  </section>
 
- <section id="fees" aria-labelledby="fees-title">
-  <h2 id="fees-title">Pricing</h2>
-  <p>All prices are in Australian dollars, ex GST.</p>
-  <dl>
-   <div><dt>7-day trial</dt><dd>A$2,500. We credit the full fee if you keep Chloe.</dd></div>
-   <div><dt>After hours</dt><dd>A$7,500 to A$10,000 setup, then A$1,000 a month.</dd></div>
-   <div><dt>Full rollout</dt><dd>A$25,000 setup, then A$1,500 a month.</dd></div>
-  </dl>
-  <details>
-   <summary>Optional add-on fees</summary>
-   <dl>
-    <div><dt>Full suite of AI employees</dt><dd>A$5,000 setup, then A$500 a month. Includes cancellations, recalls, invoice reminders and the weekly brief.</dd></div>
-    <div><dt>Past enquiries</dt><dd>A$3,500 setup.</dd></div>
-    <div><dt>Quotes and treatment plans</dt><dd>A$4,500 setup. Includes new enquiry callbacks.</dd></div>
-    <div><dt>Diary and customer records</dt><dd>A$4,000 setup.</dd></div>
-    <div><dt>Extra location or phone line</dt><dd>A$5,000 setup.</dd></div>
-    <div><dt>Reviews and referrals</dt><dd>A$2,500 setup.</dd></div>
-   </dl>
-  </details>
+ <section id="roi">
+  <h2 id="compareTitle">A$270,000 or A$79,000?</h2>
+  <p>Compare three years of reception work with your choices above. If Chloe takes 10 of 40 paid hours off your team each week, enter 25%. All prices are in Australian dollars, ex GST.</p>
+  <div class="quick">
+   <form class="q-in" id="roiForm">
+    <label for="salary">Salary per receptionist (A$ a year) <output id="salaryOut">A$75,000</output></label>
+    <input type="range" id="salaryRange" min="45000" max="140000" step="1000" value="75000" aria-valuemin="45000" aria-valuemax="140000">
+    <input type="number" id="salary" value="75000" min="0" step="1000" inputmode="numeric">
+    <p class="hint" id="teamLabel">Receptionists on the payroll</p>
+    <div class="team" role="group" aria-label="Team size">
+     <button type="button" data-team="1" aria-pressed="true">1</button>
+     <button type="button" data-team="2" aria-pressed="false">2</button>
+     <button type="button" data-team="3" aria-pressed="false">3</button>
+    </div>
+    <label for="super">Superannuation (%)</label>
+    <input type="number" id="super" value="12" min="0" max="30" step="0.5" inputmode="decimal">
+    <label for="oncost">Leave cover and WorkCover (A$ a year, each)</label>
+    <input type="number" id="oncost" value="6000" min="0" step="500" inputmode="numeric">
+    <label for="share">Share of reception work replaced <output id="shareOut">100%</output></label>
+    <input type="range" id="share" min="0" max="100" step="1" value="100">
+    <label for="calls">After-hours calls missed each week <output id="callsOut">10</output></label>
+    <input type="range" id="calls" min="0" max="40" step="1" value="10">
+    <label for="job">Your average booked job (A$)</label>
+    <input type="number" id="job" value="0" min="0" step="50" inputmode="numeric">
+    <label for="plan">Chloe rollout</label>
+    <select id="plan">
+     <option value="t2" selected>Full rollout</option>
+     <option value="t1low">After hours, from A$7,500</option>
+     <option value="t1high">After hours, A$10,000 setup</option>
+    </select>
+   </form>
+   <div class="q-out">
+    <p class="q-cap">Difference over 3 years</p>
+    <h3 id="saved">A$191,000 potential saving</h3>
+    <div class="meter2" aria-hidden="true">
+     <div><div class="lab"><span>Work replaced, 3 years</span><span id="barRecLab">A$270,000</span></div><div class="track"><span class="fill" id="barRec" style="width:100%"></span></div></div>
+     <div><div class="lab"><span>Your stack, 3 years</span><span id="barAyoLab">A$79,000</span></div><div class="track"><span class="fill ayo" id="barAyo" style="width:29.3%"></span></div></div>
+    </div>
+    <p id="callOut">10 after-hours calls a week. Drag the slider to your count.</p>
+    <p class="q-fine">The example assumes the same pay and fees for three years. If your team stays on the same pay, the benefit is time back. Missed calls are excluded from the savings figure.</p>
+   </div>
+  </div>
+  <div class="tablewrap" style="margin-top:18px">
+   <table class="cmp">
+    <thead><tr><th>Cost (AUD)</th><th class="num">Year 1</th><th class="num">3 years</th></tr></thead>
+    <tbody>
+     <tr><td id="recName">1 full-time receptionist<span class="small" id="recBreak">Salary A$75,000 + 12% super + A$6,000 on-costs, per year</span></td><td class="num" data-label="Year 1" id="recY1">A$90,000</td><td class="num" data-label="3 years" id="recY3">A$270,000</td></tr>
+     <tr><td>Chloe and your add-ons<span class="small" id="ayoBreak">Full rollout</span></td><td class="num" data-label="Year 1" id="ayoY1">A$43,000</td><td class="num" data-label="3 years" id="ayoY3">A$79,000</td></tr>
+     <tr><td>7-day trial<span class="small">A$2,500, credited in full if you keep her</span></td><td class="num" data-label="Year 1">A$2,500</td><td class="num" data-label="3 years">Credited</td></tr>
+     <tr><td>After hours only<span class="small">A$7,500 to A$10,000 setup + A$1,000/month</span></td><td class="num" data-label="Year 1">A$19,500 to A$22,000</td><td class="num" data-label="3 years">A$43,500 to A$46,000</td></tr>
+     <tr><td>Full rollout only<span class="small">A$25,000 setup + A$1,500/month</span></td><td class="num" data-label="Year 1">A$43,000</td><td class="num" data-label="3 years">A$79,000</td></tr>
+    </tbody>
+   </table>
+  </div>
  </section>
 
  <section class="offer robbox" id="local">
@@ -268,7 +378,7 @@ body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 
   <p>Rob Atkinson, Brisbane. ABN 98 492 469 875</p>
   <p>automateyouroffice.com.au</p>
   <p><a href="/guides/">Guides</a> | <a href="/software/">Software</a> | <a href="/tools/">Tools</a> | <a href="/problems/">Problems</a> | <a href="/research/brisbane-customer-complaints/">Research</a></p>
- <p><a href="/office-automation/">Office automation</a> | <a href="/property-tours/">Holiday home tours</a> | <a href="#fees">Pricing</a> | <a href="/terms/">Terms</a> | <a href="/about/">About</a> | <a href="/how-it-works/">What you get</a> | <a href="/office-task-check/">Office task check</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
+ <p><a href="/office-automation/">Office automation</a> | <a href="/property-tours/">Holiday home tours</a> | <a href="#roi">Pricing</a> | <a href="/terms/">Terms</a> | <a href="/about/">About</a> | <a href="/how-it-works/">What you get</a> | <a href="/office-task-check/">Office task check</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
 </footer>
 </div>
 <div class="bar"><a class="btn p" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0701ma4ef7n8fh7va4gxrby2c2vd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10v4h3l4 3V7L7 10H4zM16 9.2a3.2 3.2 0 0 1 0 5.6M18.6 6.6a6.4 6.4 0 0 1 0 10.8"/></svg>Hear Chloe</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div>
@@ -277,55 +387,154 @@ body main>section#fees{scroll-margin-top:84px;background:var(--wm);box-shadow:0 
 <script src="/scene/site.js" defer></script>
 <script>
 (function(){
-  const group = document.getElementById('stack');
-  const list = document.getElementById('stackOutcomes');
-  const choices = Array.from(group.querySelectorAll('[data-add]'));
-  const starts = Array.from(group.querySelectorAll('[data-preset]'));
-  const sets = {
-    clinics: ['suite','dormant','quotes','speed','crm','gaps','reviews','invoices'],
-    trades: ['quotes','speed','crm','reviews'],
-    front: choices.map(b => b.dataset.add)
+  var plans={
+    t2:{name:"Full rollout",setup:25000,monthly:1500,label:"A$25,000 setup + A$1,500/month"},
+    t1low:{name:"After-hours and missed calls",setup:7500,monthly:1000,label:"A$7,500 setup + A$1,000/month"},
+    t1high:{name:"After-hours and missed calls",setup:10000,monthly:1000,label:"A$10,000 setup + A$1,000/month"}
   };
-  const parent = {speed:'quotes',gaps:'suite',invoices:'suite'};
-  let picked = new Set();
-  function update(){
-    list.replaceChildren();
-    for(const btn of choices){
-      const on = picked.has(btn.dataset.add);
-      btn.setAttribute('aria-pressed', String(on));
-      if(on){
-        const li = document.createElement('li');
-        li.textContent = btn.dataset.out;
-        list.appendChild(li);
+  var tiers={
+    trial:{setup:2500,monthly:0,note:"7 days on your own calls. Keep her and the A$2,500 comes off the bill."},
+    t1low:{setup:7500,monthly:1000,note:"The jobs you miss at lunch, on weekends, and after hours get booked instead."},
+    t1high:{setup:10000,monthly:1000,note:"Same after-hours bookings, sized for a busier book."},
+    t2:{setup:25000,monthly:1500,note:"Calls booked, and the files, inbox, and diary done, without a second full-time wage."}
+  };
+  var prices={
+    suite:{setup:5000,monthly:500},
+    dormant:{setup:3500,monthly:0},
+    quotes:{setup:4500,monthly:0},
+    speed:{setup:0,monthly:0},
+    crm:{setup:4000,monthly:0},
+    gaps:{setup:0,monthly:0},
+    location:{setup:5000,monthly:0},
+    reviews:{setup:2500,monthly:0},
+    invoices:{setup:0,monthly:0}
+  };
+  var presets={
+    clinics:{tier:"t2",on:["suite","dormant","quotes","speed","crm","gaps","reviews","invoices"]},
+    trades:{tier:"t1low",on:["quotes","speed","crm","reviews"]},
+    front:{tier:"t2",on:["suite","dormant","quotes","speed","crm","gaps","location","reviews","invoices"]}
+  };
+  var team=1, tier="t2";
+  function num(id){var v=parseFloat(document.getElementById(id).value);return !Number.isFinite(v)||v<0?0:v;}
+  function aud(n){return "A$"+Math.round(n).toLocaleString("en-AU");}
+  function set(id,t){var n=document.getElementById(id);if(n)n.textContent=t;}
+  function pressed(sel){return document.querySelector(sel).getAttribute("aria-pressed")==="true";}
+  function setPressed(el,on){el.setAttribute("aria-pressed",on?"true":"false");}
+  function addOn(id){return pressed('.adds [data-add="'+id+'"]');}
+  function calc(){
+    var salary=num("salary"),sup=Math.min(num("super"),30),o=num("oncost");
+    var share=Math.min(100,num("share")), rec=Math.round((salary*(1+sup/100)+o)*team*share/100);
+    var plan=plans[tier], setup=plan.setup, monthly=plan.monthly;
+    document.querySelectorAll(".adds [data-add]").forEach(function(btn){
+      if(btn.getAttribute("aria-pressed")==="true"){
+        var pr=prices[btn.dataset.add];
+        setup+=pr.setup;monthly+=pr.monthly;
       }
-    }
-    if(!picked.size){
-      const li = document.createElement('li');
-      li.textContent = 'Choose the jobs you’d like a hand with.';
+    });
+    var stack=setup+monthly*36, work=rec*3, diff=work-stack, top=Math.max(work,stack,1);
+    var label=diff>0?"Potential saving":diff<0?"Extra cost":"Break-even";
+    var who=team===1?"one full-time role":team+" full-time roles";
+    set("costWork",aud(work));set("costStack",aud(stack));set("gapLabel",label);set("costGap",aud(Math.abs(diff)));
+    var fee=plan.name+" with your choices. "+aud(setup)+" setup plus "+aud(monthly)+" a month.";
+    set("stackCompare",fee);
+    set("scopeLine","This example replaces "+share+"% of "+who+". You only save cash if you can reduce or avoid that payroll cost.");
+    set("compareTitle",aud(work)+" or "+aud(stack)+"?");
+    set("shareOut",share+"%");set("salaryOut",aud(salary));
+    document.getElementById("recName").firstChild.nodeValue=share+"% of "+who;
+    set("recBreak","Each role includes "+aud(salary)+" salary, "+sup+"% super and "+aud(o)+" in other costs a year.");
+    set("recY1",aud(rec));set("recY3",aud(work));set("ayoBreak",fee);
+    set("ayoY1",aud(setup+monthly*12));set("ayoY3",aud(stack));
+    set("barRecLab",aud(work));set("barAyoLab",aud(stack));
+    document.getElementById("barRec").style.width=(work/top*100)+"%";
+    document.getElementById("barAyo").style.width=(stack/top*100)+"%";
+    set("saved",diff===0?"Break-even":aud(Math.abs(diff))+" "+label.toLowerCase());
+    var calls=num("calls"), job=num("job");
+    set("callsOut",String(calls));set("callOut",calls+" missed calls a week. "+(calls&&job?"One extra booking a week at "+aud(job)+" would mean "+aud(job*52)+" a year in sales before costs.":"Enter an average job value to model one extra booking a week."));
+    var list=document.getElementById("stackOutcomes");
+    list.innerHTML="";
+    document.querySelectorAll(".adds [aria-pressed='true']").forEach(function(btn){
+      var li=document.createElement("li");
+      li.textContent=btn.dataset.out;
+      list.appendChild(li);
+    });
+    if(!list.children.length){
+      var li=document.createElement("li");
+      li.textContent="Chloe only. Tick an add-on, or start from Clinics, Trades, or Full front office.";
       list.appendChild(li);
     }
-    for(const btn of starts){
-      const ids = sets[btn.dataset.preset];
-      btn.setAttribute('aria-pressed', String(ids.length === picked.size && ids.every(id => picked.has(id))));
-    }
   }
-  for(const btn of starts) btn.addEventListener('click', () => {
-    picked = new Set(sets[btn.dataset.preset]);
-    update();
+  function paintTier(){
+    var plan=document.getElementById("plan");
+    if(plans[tier]&&plan.value!==tier){plan.value=tier;calc();}
+    else calc();
+    markPreset();
+  }
+  function setAdd(id,on){
+    var btn=document.querySelector('.adds [data-add="'+id+'"]');
+    if(btn) setPressed(btn,on);
+  }
+  function bundle(){
+    if(addOn("quotes")) setAdd("speed",true);
+    if(addOn("suite")){setAdd("gaps",true);setAdd("invoices",true);}
+  }
+  function markPreset(){
+    var on=[];
+    document.querySelectorAll(".adds [data-add]").forEach(function(b){if(b.getAttribute("aria-pressed")==="true")on.push(b.dataset.add);});
+    on.sort();
+    document.querySelectorAll("[data-preset]").forEach(function(b){
+      var want=presets[b.dataset.preset].on.slice().sort();
+      var same=presets[b.dataset.preset].tier===tier && want.join()===on.join();
+      setPressed(b,same);
+    });
+  }
+  function applyPreset(name){
+    var p=presets[name];
+    tier=p.tier;
+    document.querySelectorAll(".adds [data-add]").forEach(function(b){setPressed(b,p.on.indexOf(b.dataset.add)>=0);});
+    paintTier();
+  }
+  document.getElementById("salaryRange").addEventListener("input",function(){
+    document.getElementById("salary").value=this.value;calc();
   });
-  for(const btn of choices) btn.addEventListener('click', () => {
-    const id = btn.dataset.add;
-    if(picked.has(id)){
-      picked.delete(id);
-      for(const child of Object.keys(parent)) if(parent[child] === id) picked.delete(child);
-    }else{
-      picked.add(id);
-      if(parent[id]) picked.add(parent[id]);
-      for(const child of Object.keys(parent)) if(parent[child] === id) picked.add(child);
-    }
-    update();
+  document.getElementById("salary").addEventListener("input",function(){
+    var v=num("salary");
+    var r=document.getElementById("salaryRange");
+    r.value=Math.max(+r.min,Math.min(+r.max,v));
+    calc();
   });
-  update();
+  ["super","oncost","share","calls","job","plan"].forEach(function(id){
+    document.getElementById(id).addEventListener("input",function(){
+      if(id==="plan"&&tiers[this.value]){tier=this.value;paintTier();}
+      else calc();
+    });
+    document.getElementById(id).addEventListener("change",calc);
+  });
+  document.querySelectorAll("[data-team]").forEach(function(b){
+    b.addEventListener("click",function(){
+      team=+b.dataset.team;
+      document.querySelectorAll("[data-team]").forEach(function(x){setPressed(x,x===b);});
+      calc();
+    });
+  });
+  document.querySelectorAll("[data-tier]").forEach(function(b){
+    b.addEventListener("click",function(){tier=b.dataset.tier;paintTier();});
+  });
+  document.querySelectorAll("[data-preset]").forEach(function(b){
+    b.addEventListener("click",function(){applyPreset(b.dataset.preset);});
+  });
+  document.querySelectorAll(".adds [data-add]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var id=b.dataset.add, next=b.getAttribute("aria-pressed")!=="true";
+      if((id==="gaps"||id==="invoices")&&!addOn("suite")&&next){setAdd("suite",true);bundle();}
+      else if(id==="speed"&&next){setAdd("quotes",true);setAdd("speed",true);}
+      else {setPressed(b,next);bundle();}
+      if(id==="quotes"&&!next) setAdd("speed",false);
+      if(id==="suite"&&!next){setAdd("gaps",false);setAdd("invoices",false);}
+      calc();markPreset();
+    });
+  });
+  document.getElementById("roiForm").addEventListener("submit",function(e){e.preventDefault();});
+  calc();paintTier();
 })();
 </script>
 </body>
