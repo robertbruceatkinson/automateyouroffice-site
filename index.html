@@ -185,16 +185,28 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
 #stackTotal .numbers dt{font-size:15px;line-height:1.4}
 #stackTotal .numbers dd{margin:4px 0 0;font-size:clamp(20px,2.5vw,32px);font-weight:720;line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .hero .savings-link{display:inline-block;color:var(--acc);font-size:18px;font-weight:700;margin:0 0 16px;text-decoration:underline;text-underline-offset:4px}
-#stackTotal .numbers div:first-child :is(dt,dd),#roi #saved{color:var(--acc)}
+#stackTotal .numbers div:last-child :is(dt,dd),#roi #saved{color:var(--acc)}
 #stackTotal .numbers div{display:block}
 #stackTotal .pay-share{font-weight:700;display:block;margin-top:24px}
 #stackTotal .pay-share output{color:var(--acc);padding-left:6px}
 #stackTotal #stackShare{width:100%}
-#stackTotal .life{border-top:1px dashed #8798b6;margin-top:24px;padding-top:14px}
-#stackTotal .life dl{margin:0}
-#stackTotal .life dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-#stackTotal .life dd{margin:0;font-weight:740;white-space:nowrap}
-#stackTotal .life dl>div:last-child{border:0}
+#stack .freedom{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start}
+#stack .freedom h2{max-width:13ch}
+#stack .freedom p{line-height:1.5;margin:18px 0 0;max-width:34ch}
+#stack .life{margin:0;padding:5px clamp(16px,2vw,30px);background:var(--wm);border-block:3px solid var(--ink)}
+#stack .life>div{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:18px;align-items:baseline;padding:17px 0;border-bottom:1px dashed #ac9960}
+#stack .life>div:last-child{border:0}
+#stack .life dt{font-size:17px;line-height:1.45}
+#stack .life dt b{display:block;font-weight:750}
+#stack .life dd{margin:0;font-size:17px;font-weight:760;color:var(--acc)}
+#stack .money-title{margin-top:clamp(44px,6vw,84px)}
+#stack .options{border-block:1px solid var(--line);margin-top:24px;padding:0}
+#stack .options summary{cursor:pointer;font-weight:700;font-size:18px;padding:19px 4px;color:var(--acc)}
+#stack .options .quick{margin-bottom:22px}
+#stackTotal .pay-share{margin-top:0}
+#stackTotal .numbers{margin-top:12px;padding-block:16px;border-block:1px solid var(--line)}
+#stackTotal .q-cap{margin-top:24px}
+#stackTotal #stackOutcomes:empty{display:none}
 #roi #goalAnswer{background:var(--wm);border-left:4px solid var(--y);padding:12px 16px;font-weight:600}
 #roi #goalResult{font-weight:700}
 #roi #goalResult:empty{display:none}
@@ -204,7 +216,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
 #chloe .call-example .time{font-weight:720;color:var(--acc);margin:0 0 12px;font-variant-numeric:tabular-nums}
 #chloe .call-example h3{font-size:clamp(21px,2vw,29px)}
 #chloe .call-example strong{margin-top:auto}
-@media(max-width:759px){#chloe .call-example{grid-template-columns:1fr;gap:6px}#stackTotal .life dl>div{display:block}#stackTotal .life dd{margin-top:4px}}
+@media(max-width:759px){#chloe .call-example{grid-template-columns:1fr;gap:6px}#stack .freedom{grid-template-columns:1fr}#stack .freedom h2,#stack .freedom p{max-width:none}#stack .life>div{display:block;padding:14px 0}#stack .life dd{margin-top:5px}}
 #stack .adds .fee{color:var(--acc);font-weight:650;margin-top:0}
 #stackTotal p{max-width:none}
 #stackTotal .assumptions,#roi .q-fine{font-size:15px;line-height:1.5;margin-top:12px}
@@ -217,7 +229,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
- <header class="top"><a class="brand" href="/"><i class="ayo" aria-hidden="true"></i><span>Automate Your Office</span></a><nav class="mn" aria-label="Main"><a href="/portfolio/">Examples</a><a href="#roi">Pricing</a><a href="/about/">About</a><a href="/how-it-works/">What you get</a></nav><a href="tel:0450316345"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1C10 20 4 14 3 7q-1-4 1-4"/></svg>0450 316 345</a></header>
+ <header class="top"><a class="brand" href="/"><i class="ayo" aria-hidden="true"></i><span>Automate Your Office</span></a><nav class="mn" aria-label="Main"><a href="/portfolio/">Examples</a><a href="#stack">Value &amp; pricing</a><a href="/about/">About</a><a href="/how-it-works/">What you get</a></nav><a href="tel:0450316345"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1C10 20 4 14 3 7q-1-4 1-4"/></svg>0450 316 345</a></header>
  <main id="main">
 
  <section class="hero sc" id="top">
@@ -252,9 +264,42 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
   </div>
  </section>
 
- <section id="stack">
-  <h2>What do you want off your plate?</h2>
-  <p class="stack-lead">Start with your type of business or pick the jobs yourself. See what you could save after you pay us.</p>
+ <section id="stack" aria-labelledby="freedom-title">
+  <div class="freedom">
+   <div>
+    <h2 id="freedom-title">You get to knock off, too.</h2>
+    <p>What’s the point of being your own boss if your phone decides when you’re done?</p>
+    <p>Leave the routine calls to Chloe. You pick what gets through and when. That gives you a choice about how you spend the next hour.</p>
+   </div>
+   <dl class="life">
+    <div><dt><b>Fewer interruptions.</b> Finish the job you’re on while the next customer books.</dt><dd>Priceless.</dd></div>
+    <div><dt><b>Admin sorted before dinner.</b> Bookings are in the diary. Callbacks are on one list.</dt><dd>Priceless.</dd></div>
+    <div><dt><b>Room to grow.</b> Quote the bigger job you’ve been putting off. Or teach your apprentice how to do it.</dt><dd>Priceless.</dd></div>
+    <div><dt><b>Peace of mind after hours.</b> You know who takes the urgent calls. Weekend bookings don’t have to come through to you.</dt><dd>Priceless.</dd></div>
+    <div><dt><b>Dinner with your wife.</b> You hear how her day went while the food’s still hot.</dt><dd>Priceless.</dd></div>
+    <div><dt><b>Saturday on the sideline.</b> You see your kid kick the goal instead of hearing about it in the car.</dt><dd>Priceless.</dd></div>
+   </dl>
+  </div>
+  <h2 class="money-title">What could you save on reception?</h2>
+  <p class="stack-lead">Start with the part of your wage bill you could cut or the extra hire you could avoid. Then see what’s left after our fee.</p>
+  <div class="quick">
+   <div class="q-out" id="stackTotal">
+    <label class="pay-share" for="stackShare">How much reception pay could you avoid? <output id="stackShareOut">100%</output></label>
+    <input type="range" id="stackShare" min="0" max="100" step="1" value="100" aria-describedby="scopeLine">
+    <p class="assumptions" id="scopeLine">Example only. One role costs A$90,000 a year. If pay stays the same, choose 0%. Time back isn’t cash saved.</p>
+    <p class="q-cap">Your three-year estimate · A$ ex GST</p>
+    <dl class="numbers" aria-live="polite">
+     <div><dt>Payroll you avoid</dt><dd id="costWork">A$270,000</dd></div>
+     <div><dt>You spend with us</dt><dd id="costStack">A$79,000</dd></div>
+     <div><dt id="gapLabel">Potential saving</dt><dd id="costGap">A$191,000</dd></div>
+    </dl>
+    <p id="stackCompare">Full rollout. A$25,000 setup plus A$1,500 a month.</p>
+    <a href="#roi">Set a savings goal and enter your own pay figures</a>
+    <ul class="outcomes" id="stackOutcomes"></ul>
+   </div>
+  </div>
+  <details class="options">
+   <summary>Adjust which jobs are in the estimate</summary>
   <div class="presets" role="group" aria-label="Presets">
    <button type="button" data-preset="clinics" aria-pressed="false"><b>Clinics</b><span>Bookings, cancellations and recalls</span></button>
    <button type="button" data-preset="trades" aria-pressed="false"><b>Trades</b><span>After-hours calls and open quotes</span></button>
@@ -272,29 +317,8 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     <button type="button" data-add="reviews" data-out="Give customers a simple way to leave an honest review or pass your details on." aria-pressed="false"><b>Reviews and referrals</b><span class="fee">A$2,500 setup</span><span class="out">Give customers a simple way to leave an honest review or pass your details on.</span></button>
     <button type="button" data-add="invoices" data-out="See what’s been paid and which invoices still need a call before you knock off." aria-pressed="false"><b>Invoice reminders and weekly brief</b><span class="fee">Included with the suite</span><span class="out">See what’s been paid and which invoices still need a call before you knock off.</span></button>
    </div>
-   <div class="q-out" id="stackTotal">
-    <p class="q-cap">Your three-year estimate · A$ ex GST</p>
-    <dl class="numbers" aria-live="polite">
-     <div><dt id="gapLabel">Potential saving</dt><dd id="costGap">A$191,000</dd></div>
-     <div><dt>You spend with us</dt><dd id="costStack">A$79,000</dd></div>
-     <div><dt>Payroll you avoid</dt><dd id="costWork">A$270,000</dd></div>
-    </dl>
-    <label class="pay-share" for="stackShare">How much reception pay could you avoid? <output id="stackShareOut">100%</output></label>
-    <input type="range" id="stackShare" min="0" max="100" step="1" value="100" aria-describedby="scopeLine">
-    <p id="stackCompare">Full rollout. A$25,000 setup plus A$1,500 a month.</p>
-    <p class="assumptions" id="scopeLine">This example replaces 100% of one full-time role. You only save cash if you can reduce or avoid that payroll cost.</p>
-    <a href="#roi">Set a savings goal and enter your own pay figures</a>
-    <ul class="outcomes" id="stackOutcomes"></ul>
-    <div class="life">
-     <h3>And the bit we can’t put a price on?</h3>
-     <dl>
-      <div><dt>Dinner with your wife, phone face down.</dt><dd>Priceless.</dd></div>
-      <div><dt>Seeing your kid kick the goal instead of hearing about it in the car.</dt><dd>Priceless.</dd></div>
-      <div><dt>A whole Sunday without a call about Monday’s bookings.</dt><dd>Priceless.</dd></div>
-     </dl>
-    </div>
-   </div>
   </div>
+  </details>
  </section>
 
  <section id="roi">
@@ -350,7 +374,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     <thead><tr><th>Cost (AUD)</th><th class="num">Year 1</th><th class="num">3 years</th></tr></thead>
     <tbody>
      <tr><td id="recName">1 full-time receptionist<span class="small" id="recBreak">Salary A$75,000 + 12% super + A$6,000 on-costs, per year</span></td><td class="num" data-label="Year 1" id="recY1">A$90,000</td><td class="num" data-label="3 years" id="recY3">A$270,000</td></tr>
-     <tr><td>Chloe and your add-ons<span class="small" id="ayoBreak">Full rollout</span></td><td class="num" data-label="Year 1" id="ayoY1">A$43,000</td><td class="num" data-label="3 years" id="ayoY3">A$79,000</td></tr>
+     <tr><td>Your estimate<span class="small" id="ayoBreak">Full rollout</span></td><td class="num" data-label="Year 1" id="ayoY1">A$43,000</td><td class="num" data-label="3 years" id="ayoY3">A$79,000</td></tr>
      <tr><td>7-day trial<span class="small">A$2,500, credited in full if you keep her</span></td><td class="num" data-label="Year 1">A$2,500</td><td class="num" data-label="3 years">Credited</td></tr>
      <tr><td>After hours only<span class="small">A$7,500 to A$10,000 setup + A$1,000/month</span></td><td class="num" data-label="Year 1">A$19,500 to A$22,000</td><td class="num" data-label="3 years">A$43,500 to A$46,000</td></tr>
      <tr><td>Full rollout only<span class="small">A$25,000 setup + A$1,500/month</span></td><td class="num" data-label="Year 1">A$43,000</td><td class="num" data-label="3 years">A$79,000</td></tr>
@@ -412,7 +436,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
   <p>Rob Atkinson, Brisbane. ABN 98 492 469 875</p>
   <p>automateyouroffice.com.au</p>
   <p><a href="/guides/">Guides</a> | <a href="/software/">Software</a> | <a href="/tools/">Tools</a> | <a href="/problems/">Problems</a> | <a href="/research/brisbane-customer-complaints/">Research</a></p>
- <p><a href="/office-automation/">Office automation</a> | <a href="/property-tours/">Holiday home tours</a> | <a href="#roi">Pricing</a> | <a href="/terms/">Terms</a> | <a href="/about/">About</a> | <a href="/how-it-works/">What you get</a> | <a href="/office-task-check/">Office task check</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
+ <p><a href="/office-automation/">Office automation</a> | <a href="/property-tours/">Holiday home tours</a> | <a href="#stack">Value &amp; pricing</a> | <a href="/terms/">Terms</a> | <a href="/about/">About</a> | <a href="/how-it-works/">What you get</a> | <a href="/office-task-check/">Office task check</a> | <a href="/contact/">Contact</a> | <a href="/privacy/">Privacy</a></p>
 </footer>
 </div>
 <div class="bar"><a class="btn p" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0701ma4ef7n8fh7va4gxrby2c2vd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10v4h3l4 3V7L7 10H4zM16 9.2a3.2 3.2 0 0 1 0 5.6M18.6 6.6a6.4 6.4 0 0 1 0 10.8"/></svg>Hear Chloe</a><a class="btn s" href="tel:0450316345"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a></div>
@@ -469,7 +493,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     var label=diff>0?"Potential saving":diff<0?"Extra cost":"Break-even";
     var who=team===1?"one full-time role":team+" full-time roles";
     set("costWork",aud(work));set("costStack",aud(stack));set("gapLabel",label);set("costGap",aud(Math.abs(diff)));
-    var fee=plan.name+" with your choices. "+aud(setup)+" setup plus "+aud(monthly)+" a month.";
+    var fee=plan.name+". "+aud(setup)+" setup plus "+aud(monthly)+" a month.";
     set("stackCompare",fee);
     set("scopeLine","Example only. You avoid "+share+"% of "+aud(total/3)+" a year for "+who+". If pay stays the same, choose 0%. Time back isn’t cash saved.");
     document.getElementById("stackShare").value=String(share);
@@ -509,7 +533,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     });
     if(!list.children.length){
       var li=document.createElement("li");
-      li.textContent="Chloe only. Tick an add-on, or start from Clinics, Trades, or Full front office.";
+      li.textContent="Routine calls, bookings and a note for each call that needs you.";
       list.appendChild(li);
     }
   }
