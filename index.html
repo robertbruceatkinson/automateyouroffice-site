@@ -110,6 +110,38 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
 #stackTotal .outcomes li{background:transparent;border:0;border-radius:0;padding:4px 0 4px 22px}
 #callOut{margin:10px 0 0;font-weight:650}
 @media(prefers-reduced-motion:reduce){.meter2 .fill{transition:none}}
+#stack .quick{grid-template-columns:minmax(0,1fr);align-items:start}
+#stack .q-out{order:-1}
+#stack .adds{grid-template-columns:1fr}
+#stack .adds button{height:100%}
+#roiForm>label{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#roi .quick,#stack .quick{align-items:start}
+@media(min-width:760px){
+  #stack .adds{grid-template-columns:1fr 1fr}
+}
+@media(min-width:1100px){
+  #stack .adds{grid-template-columns:1fr 1fr 1fr}
+}
+@media(max-width:759px){
+  body main .demos a.btn.p{min-height:56px;font-size:17px;padding:12px 16px}
+  .day-steps{grid-template-columns:repeat(4,minmax(0,1fr)) 48px}
+  .day-steps button{min-height:48px;font-size:13px;padding:6px 2px}
+  .presets{display:grid;grid-template-columns:1fr}
+  .presets button{width:100%;min-height:56px;flex:none}
+  .adds button{min-height:64px}
+  #stackCompare,.outcomes li{font-size:16px}
+  #roi .tablewrap{overflow:visible;border:0;background:transparent;margin-top:12px}
+  #roi .cmp{display:block;width:100%}
+  #roi .cmp thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  #roi .cmp tbody,#roi .cmp tr,#roi .cmp td{display:block;width:auto;min-width:0}
+  #roi .cmp tr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}
+  #roi .cmp td,#roi .cmp td.num{text-align:left;white-space:normal;border:0;padding:3px 0;font-weight:600}
+  #roi .cmp td:first-child{font-weight:750;margin-bottom:6px}
+  #roi .cmp td.num{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  #roi .cmp td.num:before{content:attr(data-label);font-weight:550;color:var(--mute)}
+  .final .btns{display:grid;grid-template-columns:1fr;gap:10px}
+  .final .btn{width:100%;min-height:52px}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I change my number?","acceptedAnswer":{"@type":"Answer","text":"No. Conditional call forwarding. Only the calls you choose go to Chloe."}},{"@type":"Question","name":"What if I don't want it?","acceptedAnswer":{"@type":"Answer","text":"Switch forwarding off. About 10 seconds. No lock-in after the trial."}},{"@type":"Question","name":"Can I hear her first?","acceptedAnswer":{"@type":"Answer","text":"Yes. Talk to Chloe on this page. No login."}}]}</script>
 </head>
@@ -136,7 +168,7 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     <p class="suite-line">Your number stays the same. A full suite of AI employees covers the rest of the business.</p>
     <a href="/about/" class="byline"><span class="duo"><figure><picture><img src="/rob-150.webp" width="150" height="152" alt="Rob Atkinson" decoding="async"></picture></figure><figure><picture><img src="/josh-150.webp" width="120" height="120" alt="Josh Stirling" decoding="async"></picture></figure></span><span><b>Rob and Josh</b>, Brisbane</span></a>
    </div>
-   <div class="day" data-scene="desk" data-still="day" data-at="0" role="group" aria-label="Chloe's afternoon: calls, files and admin"><div class="scene-view"><img class="day-pic" src="/scene/day-0.webp" srcset="/scene/day-0-s.webp 720w, /scene/day-0.webp 1040w" sizes="(max-width:759px) 60vw, 640px" width="1040" height="957" alt="Drawn example. Mel works at a desk beside a tall pile of paper while Tom carries more." draggable="false"><span class="day-tag">Chloe's afternoon</span><span class="day-time">3:10 pm</span><div class="pop a" data-on="0"><svg class="ring" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6M21 3l-6 6M4 5c0 8 7 15 15 15l1.5-4-4.5-2-1.5 1.5C12 14 10 12 8.5 9.5L10 8 8 3.5z"/></svg><span><b>Chloe answered</b>Under a second</span></div><div class="pop b" data-on="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Booking link sent</b>Thu 10 am</span></div><div class="pop a" data-on="1"><img src="/scene/icon-quotes.webp" alt="" width="40" height="40" decoding="async"><span><b>Quote filed</b>Follow-up sent</span></div><div class="pop b" data-on="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>In the diary</b>Priya said yes</span></div><div class="pop a" data-on="2"><img src="/scene/icon-bills.webp" alt="" width="40" height="40" decoding="async"><span><b>Invoice sorted</b>Sam has paid</span></div><div class="pop b" data-on="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Off her list</b>Reminder stopped</span></div><div class="pop a" data-on="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Admin done</b>5:05 pm</span></div><div class="pop b" data-on="3"><img src="/scene/icon-times.webp" alt="" width="40" height="40" decoding="async"><span><b>Home on time</b>Tomorrow booked</span></div></div><div class="day-steps" role="group" aria-label="Pick a step"><button type="button" data-step="0" data-time="3:10 pm" aria-pressed="true">Call</button><button type="button" data-step="1" data-time="3:45 pm" aria-pressed="false">Quote</button><button type="button" data-step="2" data-time="4:20 pm" aria-pressed="false">Invoice</button><button type="button" data-step="3" data-time="5:05 pm" aria-pressed="false">Home</button><button type="button" class="day-play" aria-label="Pause"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><svg class="i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div></div>
+   <div class="day" data-scene="desk" data-still="day" data-at="0" role="group" aria-label="Chloe's afternoon: calls, files and admin"><div class="scene-view"><img class="day-pic" src="/scene/day-0-s.webp" srcset="/scene/day-0-s.webp 720w, /scene/day-0.webp 1040w" sizes="(max-width:759px) 92vw, 640px" width="1040" height="957" alt="Drawn example. Mel works at a desk beside a tall pile of paper while Tom carries more." draggable="false" decoding="async" fetchpriority="high"><span class="day-tag">Chloe's afternoon</span><span class="day-time">3:10 pm</span><div class="pop a" data-on="0"><svg class="ring" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6M21 3l-6 6M4 5c0 8 7 15 15 15l1.5-4-4.5-2-1.5 1.5C12 14 10 12 8.5 9.5L10 8 8 3.5z"/></svg><span><b>Chloe answered</b>Under a second</span></div><div class="pop b" data-on="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Booking link sent</b>Thu 10 am</span></div><div class="pop a" data-on="1"><img src="/scene/icon-quotes.webp" alt="" width="40" height="40" decoding="async"><span><b>Quote filed</b>Follow-up sent</span></div><div class="pop b" data-on="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>In the diary</b>Priya said yes</span></div><div class="pop a" data-on="2"><img src="/scene/icon-bills.webp" alt="" width="40" height="40" decoding="async"><span><b>Invoice sorted</b>Sam has paid</span></div><div class="pop b" data-on="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Off her list</b>Reminder stopped</span></div><div class="pop a" data-on="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Admin done</b>5:05 pm</span></div><div class="pop b" data-on="3"><img src="/scene/icon-times.webp" alt="" width="40" height="40" decoding="async"><span><b>Home on time</b>Tomorrow booked</span></div></div><div class="day-steps" role="group" aria-label="Pick a step"><button type="button" data-step="0" data-time="3:10 pm" aria-pressed="true">Call</button><button type="button" data-step="1" data-time="3:45 pm" aria-pressed="false">Quote</button><button type="button" data-step="2" data-time="4:20 pm" aria-pressed="false">Invoice</button><button type="button" data-step="3" data-time="5:05 pm" aria-pressed="false">Home</button><button type="button" class="day-play" aria-label="Pause"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><svg class="i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div></div>
   </div>
  </section>
 
@@ -212,17 +244,6 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
    <div class="q-out">
     <p class="q-cap">Difference over 3 years</p>
     <h3 id="saved">~A$191,000 saved</h3>
-    <div class="tablewrap" style="margin-top:14px">
-     <table class="cmp">
-      <thead><tr><th>Cost (AUD)</th><th class="num">Year 1</th><th class="num">3 years</th></tr></thead>
-      <tbody>
-       <tr><td id="recName">1 full-time receptionist<span class="small" id="recBreak">Salary A$75,000 + 12% super + A$6,000 on-costs, per year</span></td><td class="num" id="recY1">A$90,000</td><td class="num" id="recY3">A$270,000</td></tr>
-       <tr><td>7-day trial<span class="small">A$2,500, credited in full if you keep her</span></td><td class="num">A$2,500</td><td class="num">Credited</td></tr>
-       <tr><td>After hours<span class="small">A$7,500 to A$10,000 setup + A$1,000/month</span></td><td class="num">A$19,500 to A$22,000</td><td class="num">A$43,500 to A$46,000</td></tr>
-       <tr><td>Full rollout<span class="small">A$25,000 setup + A$1,500/month</span></td><td class="num">A$43,000</td><td class="num">A$79,000</td></tr>
-      </tbody>
-     </table>
-    </div>
     <div class="meter2" aria-hidden="true">
      <div><div class="lab"><span>Payroll, 3 years</span><span id="barRecLab">A$270,000</span></div><div class="track"><span class="fill" id="barRec" style="width:100%"></span></div></div>
      <div><div class="lab"><span>Chloe, 3 years</span><span id="barAyoLab">A$79,000</span></div><div class="track"><span class="fill ayo" id="barAyo" style="width:29.3%"></span></div></div>
@@ -231,21 +252,27 @@ body main>section#roi{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-p
     <p class="q-fine">Payroll estimate, not a quote. Add-ons are extra. Job value is yours.</p>
    </div>
   </div>
+  <div class="tablewrap" style="margin-top:18px">
+   <table class="cmp">
+    <thead><tr><th>Cost (AUD)</th><th class="num">Year 1</th><th class="num">3 years</th></tr></thead>
+    <tbody>
+     <tr><td id="recName">1 full-time receptionist<span class="small" id="recBreak">Salary A$75,000 + 12% super + A$6,000 on-costs, per year</span></td><td class="num" data-label="Year 1" id="recY1">A$90,000</td><td class="num" data-label="3 years" id="recY3">A$270,000</td></tr>
+     <tr><td>7-day trial<span class="small">A$2,500, credited in full if you keep her</span></td><td class="num" data-label="Year 1">A$2,500</td><td class="num" data-label="3 years">Credited</td></tr>
+     <tr><td>After hours<span class="small">A$7,500 to A$10,000 setup + A$1,000/month</span></td><td class="num" data-label="Year 1">A$19,500 to A$22,000</td><td class="num" data-label="3 years">A$43,500 to A$46,000</td></tr>
+     <tr><td>Full rollout<span class="small">A$25,000 setup + A$1,500/month</span></td><td class="num" data-label="Year 1">A$43,000</td><td class="num" data-label="3 years">A$79,000</td></tr>
+    </tbody>
+   </table>
+  </div>
  </section>
 
  <section class="offer robbox" id="local">
   <div class="duo">
    <figure><picture><source type="image/webp" srcset="/rob-150.webp 150w, /rob-300.webp 300w, /rob-450.webp 450w, /rob-600.webp 600w" sizes="(max-width:759px) 45vw, 280px"><img src="/rob.jpg" width="610" height="620" alt="Rob Atkinson" loading="lazy" decoding="async"></picture><figcaption>Rob Atkinson</figcaption></figure>
-   <figure><picture><img src="/josh.jpg" width="843" height="843" alt="Josh Stirling" loading="lazy" decoding="async"></picture><figcaption>Josh Stirling</figcaption></figure>
+   <figure><picture><source type="image/webp" srcset="/josh-360.webp 360w, /josh-600.webp 600w" sizes="(max-width:759px) 45vw, 280px"><img src="/josh-360.webp" width="360" height="360" alt="Josh Stirling" loading="lazy" decoding="async"></picture><figcaption>Josh Stirling</figcaption></figure>
   </div>
   <div>
    <h2>Brisbane</h2>
    <p class="team-brief">Rob and Josh. You deal with us.</p>
-   <ul class="ticks">
-    <li class="tile"><span><b>Privacy Act 1988.</b> You own the call data.</span></li>
-    <li class="tile"><span><b>Spam Act 2003.</b> Opt-out on every message.</span></li>
-    <li class="tile"><span><b>000.</b> Emergencies are told to hang up and call 000.</span></li>
-   </ul>
    <p><a href="mailto:rob@automateyouroffice.com.au">rob@automateyouroffice.com.au</a><br><a href="tel:0450316345">0450 316 345</a></p>
   </div>
  </section>
