@@ -1,112 +1,116 @@
-# Rob Atkinson: office admin automation, Brisbane
+# Automate Your Office
 
-> Rob Atkinson and Josh Stirling, Brisbane, Queensland, automate office admin for small businesses: invoice reminders, appointment reminders, enquiry replies, quote follow-up and paperwork. Text Rob on 0450 316 345.
+> Automate Your Office sets up Chloe, an AI receptionist that answers calls and books jobs, and automates repeat office work for small businesses in Brisbane, Australia. It is run by Rob Atkinson and Josh Stirling. Phone or text 0450 316 345, email rob@automateyouroffice.com.au.
 
-## Trades and businesses served
-- [Office automation for Property managers in Brisbane](https://automateyouroffice.com.au/property-managers/): Slow replies, repair chasing and bond papers eat a property team's week. I set them up to run on their own, in Brisbane. First fortnight free for two firms.
-- [Office automation for Dentists in Brisbane](https://automateyouroffice.com.au/dentists/): Recall lists, missed appointments and unpaid accounts take front-desk time. I set them up to run on their own, in Brisbane. First fortnight free for two...
-- [Office automation for Accountants in Brisbane](https://automateyouroffice.com.au/accountants/): Chasing clients for documents, answering status emails and returning calls take hours. I set them up to run on their own, in Brisbane. First fortnight free.
-- [Office automation for Physiotherapists in Brisbane](https://automateyouroffice.com.au/physiotherapists/): Rebooking, no-shows and unpaid invoices drain a physio clinic's admin time. I set them up to run on their own, in Brisbane. First fortnight free for two...
-- [Office automation for Real estate agencies in Brisbane](https://automateyouroffice.com.au/real-estate-agencies/): Enquiries, open home follow ups and vendor updates eat agents' days. I set them up to run on their own, in Brisbane. First fortnight free for two agencies.
-- [Office automation for Bookkeepers in Brisbane](https://automateyouroffice.com.au/bookkeepers/): Chasing receipts, bank feeds and late client replies take hours each month. I set them up to run on their own, in Brisbane. First fortnight free for two firms.
-- [Office automation for Coaches in Brisbane](https://automateyouroffice.com.au/coaches/): Discovery calls, session reminders and invoice chasing eat a coach's week. I set them up to run on their own, in Brisbane. First fortnight free for two coaches.
-- [Office automation for Law firms in Brisbane](https://automateyouroffice.com.au/law-firms/): Client updates, document chasing and time entry slow small law firms. I set them up to run on their own, in Brisbane. First fortnight free for two firms.
-- [Office automation for Independent shops in Brisbane](https://automateyouroffice.com.au/independent-shops/): Stock counts, supplier orders and customer emails take an owner's evenings. I set them up to run on their own, in Brisbane. First fortnight free for two shops.
-- [Office automation for Plumbers in Brisbane](https://automateyouroffice.com.au/plumbers/): Quotes, job reminders and invoice chasing take plumbers' evenings. I set them up to run on their own, in Brisbane. First fortnight free for two businesses.
-- [Office automation for Farm shops in Brisbane](https://automateyouroffice.com.au/farm-shops/): Orders, pickups and stock updates for farm shops are handled by hand. I set them up to run on their own, in Brisbane. First fortnight free for two businesses.
-- [Office automation for Ecommerce brands in Brisbane](https://automateyouroffice.com.au/ecommerce-brands/): Order updates, customer emails and stock reports take online sellers' time. I set them up to run on their own, in Brisbane. First fortnight free for two brands.
-- [Office automation for Course creators in Brisbane](https://automateyouroffice.com.au/course-creators/): Enrolments, student questions and class reminders take course creators' time. I set them up to run on their own, in Brisbane. First fortnight free.
-- [Office automation for Software companies in Brisbane](https://automateyouroffice.com.au/software-companies/): Support triage, onboarding and billing chasers eat a software team's week. I set them up to run on their own, in Brisbane. First fortnight free for two firms.
-- [Office automation for Restaurants in Brisbane](https://automateyouroffice.com.au/restaurants/): Bookings, supplier orders and staff rosters take restaurant owners' evenings. I set them up to run on their own, in Brisbane. First fortnight free for two...
-- [Office automation for Solar installers in Brisbane](https://automateyouroffice.com.au/solar-installers/): Quotes, site-visit scheduling and paperwork chasing slow solar installers. I set them up to run on their own, in Brisbane. First fortnight free for two...
-- [Office automation for Marketing agencies in Brisbane](https://automateyouroffice.com.au/marketing-agencies/): Client reporting, approvals and invoice chasing take an agency's hours. I set them up to run on their own, in Brisbane. First fortnight free for two agencies.
-- [Office automation for Electricians in Brisbane](https://automateyouroffice.com.au/electricians/): Quotes, compliance paperwork and invoicing take electricians' evenings. I set them up to run on their own, in Brisbane. First fortnight free for two businesses.
-- [Office automation for Insurance brokers in Brisbane](https://automateyouroffice.com.au/insurance-brokers/): Renewals, document chasing and client updates take brokers' time. I set them up to run on their own, in Brisbane. First fortnight free for two brokerages.
-- [Office automation for Recruitment agencies in Brisbane](https://automateyouroffice.com.au/recruitment-agencies/): Candidate updates, timesheet chasing and client follow up fill a recruiter's day. I set them up to run on their own, in Brisbane. First fortnight free.
+- Business: Automate Your Office, Brisbane, Queensland. ABN 98 492 469 875.
+- Area: Brisbane and nearby suburbs.
+- Who you deal with: Rob Atkinson takes the first call. Rob and Josh Stirling build and support each setup.
+- Customers: trades, clinics, property and real estate, accounting and law, shops and other small businesses.
 
-## Guides and software hubs
-- [How to automate invoice reminders](https://automateyouroffice.com.au/guides/how-to-automate-invoice-reminders/): Steps, trigger, example wording and failure points for automating invoice reminders, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate appointment reminders](https://automateyouroffice.com.au/guides/how-to-automate-appointment-reminders/): Steps, trigger, example wording and failure points for automating appointment reminders, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate client onboarding](https://automateyouroffice.com.au/guides/how-to-automate-client-onboarding/): Steps, trigger, example wording and failure points for automating client onboarding, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate review requests](https://automateyouroffice.com.au/guides/how-to-automate-review-requests/): Steps, trigger, example wording and failure points for automating review requests, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate missed call text back](https://automateyouroffice.com.au/guides/how-to-automate-missed-call-text-back/): Steps, trigger, example wording and failure points for automating missed call text back, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate lead follow up](https://automateyouroffice.com.au/guides/how-to-automate-lead-follow-up/): Steps, trigger, example wording and failure points for automating lead follow up, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate booking confirmations](https://automateyouroffice.com.au/guides/how-to-automate-booking-confirmations/): Steps, trigger, example wording and failure points for automating booking confirmations, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate payment reminders](https://automateyouroffice.com.au/guides/how-to-automate-payment-reminders/): Steps, trigger, example wording and failure points for automating payment reminders, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate email replies](https://automateyouroffice.com.au/guides/how-to-automate-email-replies/): Steps, trigger, example wording and failure points for automating email replies, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate bank reconciliation](https://automateyouroffice.com.au/guides/how-to-automate-bank-reconciliation/): Steps, trigger, example wording and failure points for automating bank reconciliation, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate supplier orders](https://automateyouroffice.com.au/guides/how-to-automate-supplier-orders/): Steps, trigger, example wording and failure points for automating supplier orders, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate customer enquiries](https://automateyouroffice.com.au/guides/how-to-automate-customer-enquiries/): Steps, trigger, example wording and failure points for automating customer enquiries, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate quote follow ups](https://automateyouroffice.com.au/guides/how-to-automate-quote-follow-ups/): Steps, trigger, example wording and failure points for automating quote follow ups, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate client reporting](https://automateyouroffice.com.au/guides/how-to-automate-client-reporting/): Steps, trigger, example wording and failure points for automating client reporting, and what stays with you. By Rob Atkinson, Brisbane.
-- [How to automate staff rostering](https://automateyouroffice.com.au/guides/how-to-automate-staff-rostering/): Steps, trigger, example wording and failure points for automating staff rostering, and what stays with you. By Rob Atkinson, Brisbane.
-- [PropertyMe automation: what is possible](https://automateyouroffice.com.au/software/propertyme/): PropertyMe only lets outside tools in by application. Arrears reminders, Maintenance request tracking, Owner summary emails.
-- [Cliniko automation: what is possible](https://automateyouroffice.com.au/software/cliniko/): Cliniko lets approved tools read appointments, patients, patient cases, invoices, invoice items, treatment notes, bookings and products. Recall...
-- [Nookal automation: what is possible](https://automateyouroffice.com.au/software/nookal/): Nookal lets outside tools read patients, appointments, availability, bookings, invoices, treatment notes, practitioners, services, classes, stock,...
-- [Splose automation: what is possible](https://automateyouroffice.com.au/software/splose/): Splose turns on outside access only for the account owner. Waitlist and cancellation messages.
-- [Halaxy automation: what is possible](https://automateyouroffice.com.au/software/halaxy/): Halaxy tells outside tools when a patient or appointment is created or updated, when an appointment is deleted, and when an invoice is created,...
-- [Best Practice automation: what is possible](https://automateyouroffice.com.au/software/best-practice/): Best Practice lets outside tools in only after approval into its Partner Network. Recall reminder lists.
-- [Xero automation: what is possible](https://automateyouroffice.com.au/software/xero/): Xero lets approved tools read each invoice's status, due date and amount owing, and filter the list. Overdue invoice reminders, Invoice reminders,...
-- [Xero Practice Manager automation: what is possible](https://automateyouroffice.com.au/software/xero-practice-manager/): Xero Practice Manager's outside connection is being replaced. Job-status updates to clients.
-- [MYOB automation: what is possible](https://automateyouroffice.com.au/software/myob/): MYOB lets approved tools read every kind of sales invoice, with its due date and the balance still owing, and send an invoice by email or produce...
-- [QuickBooks automation: what is possible](https://automateyouroffice.com.au/software/quickbooks/): QuickBooks Online records a due date and a balance on every invoice, so unpaid ones are easy to pick out. Overdue invoice reminders.
-- [Karbon automation: what is possible](https://automateyouroffice.com.au/software/karbon/): Karbon lets approved tools in with a key and access code that you create in Settings, Connected Apps, API Applications. Work item chasers, Client...
-- [Dext automation: what is possible](https://automateyouroffice.com.au/software/dext/): Dext reads receipts and bills emailed to a Costs or Sales address. I set up a job to chase the receipts that never come. Rob Atkinson, Brisbane.
-- [ServiceM8 automation: what is possible](https://automateyouroffice.com.au/software/servicem8/): ServiceM8 lets approved tools read jobs, job activities, payments, notes, tasks, materials, companies, attachments and form responses, and tells...
-- [Fergus automation: what is possible](https://automateyouroffice.com.au/software/fergus/): Fergus publishes a technical guide at api.fergus.com/docs covering customer invoices, jobs, quotes, customers, notes, tasks and attachments....
-- [AroFlo automation: what is possible](https://automateyouroffice.com.au/software/aroflo/): AroFlo lets approved tools read and write its data, with every request signed using a code made from keys you create under Site Administration,...
-- [Jobber automation: what is possible](https://automateyouroffice.com.au/software/jobber/): Jobber lets approved tools read its data through a single connection point, and each app sets up its own brief change alerts in its Developer...
-- [LEAP automation: what is possible](https://automateyouroffice.com.au/software/leap/): LEAP has no open link I can count on yet. Until I get access, intake forms and late fee reminders run from reports you export. Rob Atkinson, Brisbane.
-- [Actionstep automation: what is possible](https://automateyouroffice.com.au/software/actionstep/): Actionstep lets approved tools in with access keys issued by its support team. Intake follow-up.
-- [Smokeball automation: what is possible](https://automateyouroffice.com.au/software/smokeball/): Smokeball lets approved tools read its data and tells them when something happens, including changes to contacts, matters, invoices and tasks....
-- [VaultRE automation: what is possible](https://automateyouroffice.com.au/software/vaultre/): VaultRE lets registered integrators in with a key, plus a separate approval for each client that sets what the tool may see. Enquiry follow-up.
-- [Rex automation: what is possible](https://automateyouroffice.com.au/software/rex/): Rex says all of its data can be reached through the same connection its own app uses. Enquiry follow-up.
-- [Bullhorn automation: what is possible](https://automateyouroffice.com.au/software/bullhorn/): Bullhorn's connection starts with an approval screen, then a login step that gives the tool a session and the address of Bullhorn's data centre...
-- [Calendly automation: what is possible](https://automateyouroffice.com.au/software/calendly/): Calendly tells approved tools when someone books or cancels, when an event type is updated and when a routing form is submitted. Booking...
-- [Shopify automation: what is possible](https://automateyouroffice.com.au/software/shopify/): Shopify lets approved tools read a store's data with an access key. Supplier order drafts, Order status messages.
-- [Square automation: what is possible](https://automateyouroffice.com.au/software/square/): Square tells approved tools about bookings created and updated, customers, and invoices: published, paid, scheduled charge failed, cancelled and...
-- [HubSpot automation: what is possible](https://automateyouroffice.com.au/software/hubspot/): HubSpot lets tools read its data with a private-app key in any account. Onboarding checklist, Lead follow-up.
-- [Stripe automation: what is possible](https://automateyouroffice.com.au/software/stripe/): Stripe tells an outside tool when a subscription payment fails and on each retry, with a count of attempts. Failed payment reminders.
-- [Mailchimp automation: what is possible](https://automateyouroffice.com.au/software/mailchimp/): Mailchimp lets tools in with an access key or an approval screen. New client welcome.
-- [Gmail automation: what is possible](https://automateyouroffice.com.au/software/gmail/): Gmail can tell an outside tool when a mailbox changes, through Google Cloud Pub/Sub. Email reply drafts.
-- [Outlook automation: what is possible](https://automateyouroffice.com.au/software/outlook/): Microsoft's connection for Outlook can tell an outside tool when messages, events or contacts change, once the tool has permission to read mail....
-- [Google Sheets automation: what is possible](https://automateyouroffice.com.au/software/google-sheets/): Google Sheets allows 300 reads and 300 writes a minute per project. Supplier order tracking.
-- [PropertyTree automation: what is possible](https://automateyouroffice.com.au/software/propertytree/): PropertyTree, now part of MRI Software, sends its own rule-based SMS and email for arrears, inspections and leases. Arrears review list.
-- [Core Practice automation: what is possible](https://automateyouroffice.com.au/software/core-practice/): Core Practice sends its visit, pay and bill reports to Excel or PDF. I run change notices and nudges from those. Rob Atkinson, Brisbane.
-- [Power Diary automation: what is possible](https://automateyouroffice.com.au/software/power-diary/): Power Diary, also called Zanda, exports appointment lists and inactive-client lists. Rebook reminders and text reminders run from those lists.
-- [Mindbody automation: what is possible](https://automateyouroffice.com.au/software/mindbody/): Mindbody has a developer portal and a public API. Its event alerts tell an outside tool when an appointment is booked, updated or cancelled, when...
-- [Fresha automation: what is possible](https://automateyouroffice.com.au/software/fresha/): Fresha exports its bookings. I set up rebooking nudges from a weekly export. They go out from your own address. Rob Atkinson, Brisbane.
-- [Software I can automate around](https://automateyouroffice.com.au/software/): Accounting, booking and job tools. I have worked out how to automate around them. Each page says what the tool allows and where it stops. Brisbane.
-- [Guides to automating office jobs](https://automateyouroffice.com.au/guides/): Step by step guides for chasing unpaid invoices, bookings and new-client onboarding. They cover other repeat office jobs too. They have sample wording....
-- [Free tools for small business admin](https://automateyouroffice.com.au/tools/): Free calculators and message builders for small business admin: yearly admin cost, invoice reminders and appointment reminder texts.
-- [Questions owners ask about office admin](https://automateyouroffice.com.au/problems/): 1268 questions small business owners ask about invoices, bookings, quotes and other repeat admin, grouped by job, with the steps for each. Brisbane.
-- [Invoices and payments: questions owners ask (page 1 of 4)](https://automateyouroffice.com.au/problems/invoices-and-payments/): 548 real questions about invoices and payments (page 1 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Invoices and payments: questions owners ask (page 2 of 4)](https://automateyouroffice.com.au/problems/invoices-and-payments/2/): 548 real questions about invoices and payments (page 2 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Invoices and payments: questions owners ask (page 3 of 4)](https://automateyouroffice.com.au/problems/invoices-and-payments/3/): 548 real questions about invoices and payments (page 3 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Invoices and payments: questions owners ask (page 4 of 4)](https://automateyouroffice.com.au/problems/invoices-and-payments/4/): 548 real questions about invoices and payments (page 4 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Bookings and reminders: questions owners ask](https://automateyouroffice.com.au/problems/bookings-and-reminders/): 130 real questions about bookings and reminders, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Enquiries and follow-ups: questions owners ask](https://automateyouroffice.com.au/problems/enquiries-and-follow-ups/): 145 real questions about enquiries and follow-ups, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Quotes: questions owners ask](https://automateyouroffice.com.au/problems/quotes/): 42 real questions about quotes, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Data between apps: questions owners ask](https://automateyouroffice.com.au/problems/data-between-apps/): 87 real questions about data between apps, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Reports: questions owners ask](https://automateyouroffice.com.au/problems/reports/): 73 real questions about reports, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Payroll and timesheets: questions owners ask](https://automateyouroffice.com.au/problems/payroll-and-timesheets/): 47 real questions about payroll and timesheets, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Ecommerce orders: questions owners ask (page 1 of 2)](https://automateyouroffice.com.au/problems/ecommerce-orders/): 196 real questions about ecommerce orders (page 1 of 2), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Ecommerce orders: questions owners ask (page 2 of 2)](https://automateyouroffice.com.au/problems/ecommerce-orders/2/): 196 real questions about ecommerce orders (page 2 of 2), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [ServiceM8: questions owners ask (page 1 of 2)](https://automateyouroffice.com.au/problems/software/servicem8/): 160 real questions about servicem8 (page 1 of 2), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [ServiceM8: questions owners ask (page 2 of 2)](https://automateyouroffice.com.au/problems/software/servicem8/2/): 160 real questions about servicem8 (page 2 of 2), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [MYOB: questions owners ask (page 1 of 4)](https://automateyouroffice.com.au/problems/software/myob/): 553 real questions about myob (page 1 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [MYOB: questions owners ask (page 2 of 4)](https://automateyouroffice.com.au/problems/software/myob/2/): 553 real questions about myob (page 2 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [MYOB: questions owners ask (page 3 of 4)](https://automateyouroffice.com.au/problems/software/myob/3/): 553 real questions about myob (page 3 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [MYOB: questions owners ask (page 4 of 4)](https://automateyouroffice.com.au/problems/software/myob/4/): 553 real questions about myob (page 4 of 4), each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Cliniko: questions owners ask](https://automateyouroffice.com.au/problems/software/cliniko/): 102 real questions about cliniko, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Outlook: questions owners ask](https://automateyouroffice.com.au/problems/software/outlook/): 15 real questions about outlook, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Excel: questions owners ask](https://automateyouroffice.com.au/problems/software/excel/): 21 real questions about excel, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Square: questions owners ask](https://automateyouroffice.com.au/problems/software/square/): 13 real questions about square, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Xero: questions owners ask](https://automateyouroffice.com.au/problems/software/xero/): 36 real questions about xero, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [QuickBooks: questions owners ask](https://automateyouroffice.com.au/problems/software/quickbooks/): 38 real questions about quickbooks, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Jobber: questions owners ask](https://automateyouroffice.com.au/problems/software/jobber/): 9 real questions about jobber, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [HubSpot: questions owners ask](https://automateyouroffice.com.au/problems/software/hubspot/): 9 real questions about hubspot, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
-- [Stripe: questions owners ask](https://automateyouroffice.com.au/problems/software/stripe/): 16 real questions about stripe, each with the steps, an example message and what stays manual. Rob Atkinson, Brisbane.
+## Chloe, the AI receptionist
 
-## Full list
-- [Sitemap](https://automateyouroffice.com.au/sitemap.xml)
+- Answers the calls you choose, including after hours and weekends. You keep your number and use call forwarding.
+- Offers free times and puts the booking in your diary. Puts urgent calls through to the person on call.
+- Live demos for a dental clinic, plumbing and 24/7 trades, and a cosmetic or skin clinic. No login.
+- Seven-day trial: A$2,500 ex GST, taken off the bill if you keep Chloe. No lock-in after the trial.
+- After hours only: A$7,500 to A$10,000 setup plus A$1,000 a month, ex GST.
+- Full rollout: A$10,000 setup plus A$1,500 a month, ex GST.
+- [Chloe, the AI receptionist](https://automateyouroffice.com.au/ai-receptionist/): what she does, prices, demos and common questions.
+- [Savings calculator](https://automateyouroffice.com.au/#roi): compare Chloe with your reception wages.
+
+## Office jobs we automate
+
+Missed call text back, quote follow-up, invoice reminders, booking and appointment reminders, document chasing and repair updates. You approve the wording before a customer gets a message.
+
+- [Office automation in Brisbane](https://automateyouroffice.com.au/office-automation/): Head home knowing your quotes will get a follow-up. Paid bills drop off your list, so you can see who still needs a call tomorrow.
+- [How it works](https://automateyouroffice.com.au/how-it-works/): Someone has just paid. Someone else has said no to a quote. Both should come off your follow-up list. See what happens to a declined quote below.
+- [Nine example setups](https://automateyouroffice.com.au/portfolio/): Missed calls, quotes, receipts, timesheets and more, drawn step by step. See what runs on its own and what comes to your team.
+- [Free office task check](https://automateyouroffice.com.au/office-task-check/): A 30-second check, 40 times a day, takes 1 hour and 40 minutes over five days. See what your own repeat tasks add up to.
+- [Interactive tours for holiday homes](https://automateyouroffice.com.au/property-tours/): Explore Afterglow and Skyline Retreat. Give guests a room-by-room tour on your own website and help them book the right stay.
+
+## By type of business
+
+- [Accountants](https://automateyouroffice.com.au/accountants/): When a client sends two of three files, the next request names only the one still missing.
+- [Air conditioning installers](https://automateyouroffice.com.au/air-conditioning-installers/): Spot gaps in the site notes while there’s still time to ask the customer. Your crew can plan the visit before they leave.
+- [Architects](https://automateyouroffice.com.au/architects/): A client asks for a change. You can check which version they signed before passing the plans to the builder.
+- [Bookkeepers](https://automateyouroffice.com.au/bookkeepers/): Your client gets one list of missing receipts. They can skip the ones you’ve already matched to the bank feed.
+- [Builders](https://automateyouroffice.com.au/builders/): When a client changes the job, your crew can see what’s approved and what still needs a yes.
+- [Business consultants](https://automateyouroffice.com.au/business-consultants/): Once the brief is signed, your client knows what to send and your team knows what’s still missing.
+- [Childcare centres](https://automateyouroffice.com.au/childcare-centres/): After a tour, families know the next step. You can see who still has a question about a place.
+- [Chiropractors](https://automateyouroffice.com.au/chiropractors/): A patient’s plans change. They can move their visit and free the old time for someone else.
+- [Cleaning businesses](https://automateyouroffice.com.au/cleaning-businesses/): Your cleaners can check the address and access notes before they leave for the next job.
+- [Coaches](https://automateyouroffice.com.au/coaches/): When a client needs to move a session, you can spend less time trading messages about dates.
+- [Conveyancers](https://automateyouroffice.com.au/conveyancers/): Open the file and see which papers still need a signature while there’s time to ask.
+- [Course creators](https://automateyouroffice.com.au/course-creators/): Once a card payment clears, a student can get started. Your team can check bank transfers separately.
+- [Dentists](https://automateyouroffice.com.au/dentists/): When someone cancels, reception can see who’s waiting and offer the time while it’s still useful.
+- [Dietitians](https://automateyouroffice.com.au/dietitians/): Spend more of the first visit with your client. Before they arrive, you can see who still needs a form.
+- [Driving schools](https://automateyouroffice.com.au/driving-schools/): If a student changes the pick-up point, you can check where to meet before you start driving.
+- [Ecommerce brands](https://automateyouroffice.com.au/ecommerce-brands/): When an order ships in two parts, your buyer can see what has left and what’s still to come.
+- [Electricians](https://automateyouroffice.com.au/electricians/): Finish the last job with a short list of open quotes. Skip the customers who’ve already said yes or no.
+- [Farm shops](https://automateyouroffice.com.au/farm-shops/): Each buyer has a pick-up time and this week’s prices. You can plan what to pack first.
+- [Financial planners](https://automateyouroffice.com.au/financial-planners/): Your client knows what to bring. You can check what’s missing while there’s still time to ask.
+- [Gyms and studios](https://automateyouroffice.com.au/gyms-and-studios/): When a member cancels, someone on the waitlist gets a chance to take the spot before class.
+- [Hair and beauty salons](https://automateyouroffice.com.au/hair-and-beauty-salons/): Check what’s been paid before the client walks in. At the till, you can see what’s left to charge.
+- [Independent shops](https://automateyouroffice.com.au/independent-shops/): See which items need a top-up when placing your next order, even after a busy day.
+- [Insurance brokers](https://automateyouroffice.com.au/insurance-brokers/): See which policy is waiting on a client and what you still need to ask before it falls due.
+- [Landscapers](https://automateyouroffice.com.au/landscapers/): When a client swaps paving or plants, you can check their latest choice before sending the price.
+- [Law firms](https://automateyouroffice.com.au/law-firms/): Clients get a progress note when their matter moves. Your team decides what’s safe to share.
+- [Marketing agencies](https://automateyouroffice.com.au/marketing-agencies/): When two versions land in the same thread, your team can check which one the client approved.
+- [Massage therapists](https://automateyouroffice.com.au/massage-therapists/): See what the voucher covers and what the client still owes before they reach the front desk.
+- [Mechanics](https://automateyouroffice.com.au/mechanics/): When a repair needs extra parts, you can check what the owner agreed to before you spend a dollar.
+- [Medical clinics](https://automateyouroffice.com.au/medical-clinics/): Patients can choose another time from a link. Reception gets more time for calls that need a person.
+- [Migration agents](https://automateyouroffice.com.au/migration-agents/): Before a deadline, you can see what’s missing and ask the client for just those items.
+- [Mortgage brokers](https://automateyouroffice.com.au/mortgage-brokers/): Two payslips arrive and one is missing. Your client knows exactly which one to send next.
+- [NDIS providers](https://automateyouroffice.com.au/ndis-providers/): Check who’s taken each shift and where you still need cover before the week starts.
+- [Pest control](https://automateyouroffice.com.au/pest-control/): When a home is due for another visit, the owner can pick a time without calling the office.
+- [Physiotherapists](https://automateyouroffice.com.au/physiotherapists/): When a patient cancels, the next person on the waitlist can take the time while it’s still free.
+- [Plumbers](https://automateyouroffice.com.au/plumbers/): Back at the van, you can see who still needs a call. Skip anyone who’s already booked.
+- [Podiatrists](https://automateyouroffice.com.au/podiatrists/): A patient can plan one trip to collect their order once you know it has arrived.
+- [Property managers](https://automateyouroffice.com.au/property-managers/): A tenant calls about a leak. You can tell them when the plumber’s due or see who still owes you a date.
+- [Psychologists](https://automateyouroffice.com.au/psychologists/): Patients can confirm a time in a short reply. Questions about care go to the right person on your team.
+- [Real estate agencies](https://automateyouroffice.com.au/real-estate-agencies/): After an open home, you can see which buyers have questions and who needs a call first.
+- [Recruitment agencies](https://automateyouroffice.com.au/recruitment-agencies/): You can tell a candidate whether you’re waiting on a reference or a time to meet.
+- [Restaurants](https://automateyouroffice.com.au/restaurants/): When a group changes size, the team can check the latest count before setting the tables.
+- [Software companies](https://automateyouroffice.com.au/software-companies/): Spot the people who signed up but haven’t taken the next step while they still have time to try it.
+- [Solar installers](https://automateyouroffice.com.au/solar-installers/): Spot the missing bill before you sit down to quote. Your customer knows what to send.
+- [Strata managers](https://automateyouroffice.com.au/strata-managers/): Check the quotes and votes in one place so you can tell the committee what’s still needed.
+- [Tax agents](https://automateyouroffice.com.au/tax-agents/): Start with the files you can finish. Clients with gaps get a request for just the papers you need.
+- [Tutors](https://automateyouroffice.com.au/tutors/): When a lesson moves, the family and tutor can see the new time without another round of messages.
+- [Vets](https://automateyouroffice.com.au/vets/): Check which pets are due and which already have a booking. Owners who’ve booked can skip the extra reminder.
+
+## Guides
+
+- [How to automate invoice reminders](https://automateyouroffice.com.au/guides/how-to-automate-invoice-reminders/): Follow up on unpaid bills without chasing people who have paid. See a worked example and decide what needs your team’s attention.
+- [How to automate appointment reminders](https://automateyouroffice.com.au/guides/how-to-automate-appointment-reminders/): Give clients time to cancel so you can fill the gap. See a worked example and decide what needs your team’s attention.
+- [How to automate client onboarding](https://automateyouroffice.com.au/guides/how-to-automate-client-onboarding/): Get the details you need to start a new client’s job. See a worked example and decide what needs your team’s attention.
+- [How to automate review requests](https://automateyouroffice.com.au/guides/how-to-automate-review-requests/): Make it easy to leave a review after the job. See a worked example and decide what needs your team’s attention.
+- [How to automate missed call text back](https://automateyouroffice.com.au/guides/how-to-automate-missed-call-text-back/): Let callers know you got their message while you’re on a job. See a worked example and decide what needs your team’s attention.
+- [How to automate lead follow up](https://automateyouroffice.com.au/guides/how-to-automate-lead-follow-up/): Know which new enquiries still need a call. See a worked example and decide what needs your team’s attention.
+- [How to automate booking confirmations](https://automateyouroffice.com.au/guides/how-to-automate-booking-confirmations/): Let customers check their booking without a call. See a worked example and decide what needs your team’s attention.
+- [How to automate payment reminders](https://automateyouroffice.com.au/guides/how-to-automate-payment-reminders/): Help customers pay on time and spot overdue bills. See a worked example and decide what needs your team’s attention.
+- [How to automate email replies](https://automateyouroffice.com.au/guides/how-to-automate-email-replies/): Start with a draft for the questions you get every day. See a worked example and decide what needs your team’s attention.
+- [How to automate bank reconciliation](https://automateyouroffice.com.au/guides/how-to-automate-bank-reconciliation/): Find the bank entries that still need a closer look. See a worked example and decide what needs your team’s attention.
+- [How to automate supplier orders](https://automateyouroffice.com.au/guides/how-to-automate-supplier-orders/): Know what to reorder before you run short. See a worked example and decide what needs your team’s attention.
+- [How to automate customer enquiries](https://automateyouroffice.com.au/guides/how-to-automate-customer-enquiries/): See which customers still need a reply. See a worked example and decide what needs your team’s attention.
+- [How to automate quote follow ups](https://automateyouroffice.com.au/guides/how-to-automate-quote-follow-ups/): Spend your time on quotes that still need an answer. See a worked example and decide what needs your team’s attention.
+- [How to automate client reporting](https://automateyouroffice.com.au/guides/how-to-automate-client-reporting/): Give clients an update before they have to ask. See a worked example and decide what needs your team’s attention.
+- [How to automate staff rostering](https://automateyouroffice.com.au/guides/how-to-automate-staff-rostering/): Spot gaps before you send out the roster. See a worked example and decide what needs your team’s attention.
+- [Guides to automating office jobs](https://automateyouroffice.com.au/guides/): Pick a job to see what can come off your list, what still needs your say and a message you can try.
+
+## Tools and research
+
+- [Admin time cost calculator for small business](https://automateyouroffice.com.au/tools/admin-time-cost-calculator/): Free calculator. Enter the weekly hours you spend on invoicing, reminders, enquiry replies and data entry. See the yearly hours and dollars.
+- [Invoice reminder message builder](https://automateyouroffice.com.au/tools/invoice-reminder-message-builder/): Free tool. Pick the stage, tone, days overdue and amount. Get a polite first, second or final overdue invoice reminder you can copy.
+- [Appointment reminder SMS builder and counter](https://automateyouroffice.com.au/tools/appointment-reminder-sms-builder/): Free tool. Write an appointment reminder or no-show follow-up text. See the character count and SMS segments (160 per segment).
+- [Free tools for small business admin](https://automateyouroffice.com.au/tools/): Check what admin costs you or write a reminder you can send. No sign-up needed.
+- [Brisbane customer complaints: 4,279 reviews (Dec 2026)](https://automateyouroffice.com.au/research/brisbane-customer-complaints/): In a study of 4,279 Google reviews of 189 Brisbane firms, 98 of the 1,184 written reviews with one to three stars mentioned a slow or missing reply.
+
+## About and contact
+
+- [About Rob and Josh](https://automateyouroffice.com.au/about/): When a booking changes or a payment fails, you can call the people who set it up. You’ll speak with Rob, who works on your job with Josh here in Brisbane.
+- [Contact](https://automateyouroffice.com.au/contact/): Find out if the tools you already pay for can do the job. Tell Rob what you have to chase and where you keep track of it.
+- [Privacy](https://automateyouroffice.com.au/privacy/): This site counts visits and button taps with Google Analytics. It has no forms. What I keep if you text, call or email Rob Atkinson.
+
+## Optional
+
+- [All pages](https://automateyouroffice.com.au/sitemap.xml): full sitemap, including software and problem pages.
