@@ -59,31 +59,18 @@
   function paint(info) {
     var title = document.getElementById("title");
     var sub = document.getElementById("sub");
-    var talk = document.getElementById("talk");
-    var host = document.getElementById("widget");
-    var headline = info.name ? "Meet Chloe for " + info.name : "Meet Chloe";
+    var headline = info.name ? "Your AI receptionist, " + info.name : "Your AI receptionist";
     title.textContent = headline;
     document.title = headline + " | Automate Your Office";
     sub.textContent = "";
     if (info.name) {
       sub.appendChild(document.createTextNode("This is a quick demo built off "));
       sub.appendChild(document.createTextNode(info.name));
-      sub.appendChild(document.createTextNode("'s public site. Once trained on your pricing, quotes, and calendar, she books jobs straight in and sorts the rest out for you."));
+      sub.appendChild(document.createTextNode("'s public site. Once trained on your pricing, quotes, and calendar, it books jobs straight in and sorts the rest out for you."));
     } else {
-      sub.textContent = "This is a quick demo. Once trained on your pricing, quotes, and calendar, she books jobs straight in and sorts the rest out for you.";
+      sub.textContent = "This is a quick demo. Once trained on your pricing, quotes, and calendar, it books jobs straight in and sorts the rest out for you.";
     }
-    talk.href = "https://elevenlabs.io/app/talk-to?agent_id=" + info.agentId;
-    host.textContent = "";
-    var widget = document.createElement("elevenlabs-convai");
-    widget.setAttribute("agent-id", info.agentId);
-    host.appendChild(widget);
-    if (!document.querySelector("script[data-convai]")) {
-      var script = document.createElement("script");
-      script.src = "https://unpkg.com/@elevenlabs/convai-widget-embed";
-      script.async = true;
-      script.setAttribute("data-convai", "1");
-      document.body.appendChild(script);
-    }
+    document.getElementById("talk").dataset.agent = info.agentId;
   }
 
   function start() {
