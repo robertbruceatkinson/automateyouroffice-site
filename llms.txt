@@ -11,7 +11,7 @@
 
 - Answers the calls you choose, including after hours and weekends. You keep your number and use call forwarding.
 - Offers free times and puts the booking in your diary. Puts urgent calls through to the person on call.
-- Live demos for a dental clinic, plumbing and 24/7 trades, and a cosmetic or skin clinic. No login.
+- Live demo call on the home page. Tell it what your business does and it answers like your receptionist. No login.
 - First 7 days free. If you are not happy, we take it off and you pay nothing. No lock-in.
 - Price: A$5,000 setup plus A$1,500 a month, ex GST.
 - [AI receptionist](https://automateyouroffice.com.au/ai-receptionist/): what it does, prices, demos and common questions.
