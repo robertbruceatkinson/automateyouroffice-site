@@ -7,7 +7,8 @@
   // A scene: plays once when it comes into view, then rests. Tapping a step takes over.
   for (const day of $$('.day[data-scene]')) {
     const view = $('.scene-view', day), pic = $('.day-pic', day), time = $('.day-time', day), steps = $$('[data-step]', day), play = $('.day-play', day), still = day.dataset.still, LAST = steps.length - 1
-    let at = 0, d3 = null, timer = 0, seen = false, started = false, ready = false, left = BEAT, since = 0
+    // data-open: start on the last picture (home), then play the day from the top
+    let opening = 'open' in day.dataset, at = opening ? LAST : 0, d3 = null, timer = 0, seen = false, started = false, ready = false, left = BEAT, since = 0
     day.style.setProperty('--beat', BEAT + 'ms')
     const show = (n, ms) => {
       at = n; day.dataset.at = n; time.textContent = steps[n].dataset.time; steps.forEach((b, i) => b.setAttribute('aria-pressed', i === n))
@@ -15,12 +16,12 @@
     }
     const arm = ms => { clearTimeout(timer); left = ms; since = performance.now(); timer = setTimeout(next, ms) }
     const halt = () => { clearTimeout(timer); timer = 0; day.classList.remove('playing'); play.setAttribute('aria-label', 'Play again') }
-    const next = () => { if (at < LAST) { show(at + 1); arm(BEAT) } if (at === LAST) halt() }
+    const next = () => { if (opening) { opening = false; show(0, 1400); return arm(BEAT) } if (at < LAST) { show(at + 1); arm(BEAT) } if (at === LAST) halt() }
     const run = () => { day.classList.add('playing'); play.setAttribute('aria-label', 'Pause'); arm(BEAT) }
     const begin = () => { if (started || !seen || calm.matches) return; started = true; run() }
     const go = () => { ready = true; begin() }
-    steps.forEach((b, i) => b.addEventListener('click', () => { started = true; halt(); show(i) }))
-    play.addEventListener('click', () => { started = true; if (day.classList.contains('playing')) return halt(); if (at === LAST) show(0, 1400); run() })
+    steps.forEach((b, i) => b.addEventListener('click', () => { started = true; opening = false; halt(); show(i) }))
+    play.addEventListener('click', () => { started = true; opening = false; if (day.classList.contains('playing')) return halt(); if (at === LAST) show(0, 1400); run() })
     see(view, v => {
       seen = v; day.classList.toggle('off-screen', !v); if (d3) d3.run(v)
       if (v) { if (day.classList.contains('playing') && !timer) arm(left); else if (ready) begin(); if (want3d) want3d() }

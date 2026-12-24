@@ -1,0 +1,70 @@
+/* Front page only: the finished day, the bubbles that open chats, and savings by role. Shared scene styles are in site.css. */
+.day[data-scene=desk] .scene-view:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#2c2f78,#8466b4 46%,#f3a678 82%,#ffd9ae);opacity:0;transition:opacity 1.3s ease-in-out}
+.day[data-scene=desk][data-at="3"] .scene-view:before{opacity:1}
+.day-steps button svg.tk{width:15px;height:15px;margin-right:5px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* the admin list ticks off as the scene plays */
+.done{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:9px;font:560 17px/1.4 system-ui;letter-spacing:-.012em}
+.done li{display:flex;align-items:center;gap:11px;margin:0;color:var(--ink)}
+.done li:before{content:"";flex:none;width:24px;height:24px;border-radius:8px;border:2px solid #b9c8ec;background:#fff no-repeat center/15px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");transition:background-color .3s ease-out,border-color .3s ease-out,transform .55s var(--spring)}
+.hero:has(.day[data-at="0"]) .done li:nth-child(-n+2):before,.hero:has(.day[data-at="1"]) .done li:nth-child(-n+4):before,.hero:has(.day:is([data-at="2"],[data-at="3"])) .done li:before{background-color:#2f8f5f;border-color:#2f8f5f;transform:scale(1.08)}
+.hero:has(.day[data-at="0"]) .done li:nth-child(1):before,.hero:has(.day[data-at="1"]) .done li:nth-child(3):before,.hero:has(.day[data-at="2"]) .done li:nth-child(5):before{transition-delay:.5s}.hero:has(.day[data-at="0"]) .done li:nth-child(2):before,.hero:has(.day[data-at="1"]) .done li:nth-child(4):before,.hero:has(.day[data-at="2"]) .done li:nth-child(6):before{transition-delay:1.5s}
+
+body main .front .go{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+body main .front .byline{margin-top:22px}
+@media(min-width:760px){body main .hero.sc.front .hgrid{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr)}.front .day{order:-1}}
+@media(max-width:759px){body main .hero.sc.front .htxt>:not(h1){order:3}body main .hero.sc.front .lede{margin-top:20px}.done{grid-template-columns:1fr 1fr;gap:9px 10px;font-size:15px;margin:4px 0 0}.done li{gap:8px}.done li:before{width:21px;height:21px;border-radius:7px}body main .front .go .btn{flex:1 1 100%;text-align:center;justify-content:center}}
+
+#stack .park{display:block;width:100%;max-width:440px;height:auto;margin:-10px 0 0 -14px}
+@media(max-width:759px){#stack .park{max-width:300px;margin:6px auto 0}}
+
+/* bubbles and their chats */
+.fix-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:start;margin-top:26px}
+.bubs{display:flex;flex-wrap:wrap;gap:18px 16px;align-items:center}
+body main .bubs a{display:inline-flex;align-items:center;gap:11px;padding:13px 28px 13px 15px;border:1px solid #cfdcf7;border-radius:99px;background:#fff;color:var(--ink);font:620 21px/1.3 system-ui;letter-spacing:-.02em;text-decoration:none;box-shadow:0 8px 18px -12px #10244b66;cursor:pointer;touch-action:manipulation;transition:background-color .2s,border-color .2s,transform .35s var(--soft)}
+.bubs a img{width:58px;height:58px;flex:none}
+.bubs a:nth-child(3n+1){font-size:25px}.bubs a:nth-child(3n+1) img{width:74px;height:74px}
+.bubs a:hover{border-color:var(--acc);transform:translateY(-3px)}
+body main .bubs a[aria-pressed=true]{background:#fff3c4;border-color:#efc22a}
+.chat{border:1px solid #d5e0f8;border-radius:24px;background:#eef3ff;overflow:hidden;display:flex;flex-direction:column;height:500px;scroll-margin-top:12px}
+.chat-h{display:flex;align-items:center;gap:11px;padding:13px 18px;background:#fff;border-bottom:1px solid #dfe7f8;font:640 16px/1.35 system-ui}
+.chat-h img{width:40px;height:40px;flex:none}.chat-h small{display:block;font:450 14px/1.4 system-ui;color:var(--mute)}
+.chat-b{flex:1;overflow:auto;overscroll-behavior:contain;padding:18px 16px;display:flex;flex-direction:column;gap:10px}
+.chat-b p{margin:0;max-width:86%;padding:10px 14px;border-radius:18px;font:450 16px/1.5 system-ui;letter-spacing:-.01em;animation:say .4s var(--soft)}
+.chat-b .c-us{align-self:flex-start;background:#fff;border:1px solid #dfe7f8;border-bottom-left-radius:6px}
+.chat-b .c-me{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:6px}
+.chat-b .wait{color:var(--mute)}
+.chat-o{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 16px;background:#fff;border-top:1px solid #dfe7f8}
+body main .chat-o :is(button,a){min-height:46px;display:inline-flex;align-items:center;padding:9px 16px;border:1px solid var(--acc);border-radius:99px;background:#fff;color:var(--acc-d);font:600 16px/1.35 system-ui;letter-spacing:-.012em;text-decoration:none;cursor:pointer}
+body main .chat-o .main{background:var(--acc);color:#fff}
+body main .chat-o :is(button,a):hover{background:var(--tint)}body main .chat-o .main:hover{background:var(--acc-d)}
+@keyframes say{from{transform:translateY(10px) scale(.97)}}
+@media(max-width:759px){.fix-grid{grid-template-columns:minmax(0,1fr)}.bubs{gap:9px}body main .bubs a{font-size:16px;padding:7px 15px 7px 8px;gap:8px}.bubs a img{width:36px;height:36px}.bubs a:nth-child(3n+1){font-size:17px}.bubs a:nth-child(3n+1) img{width:42px;height:42px}.chat{height:480px;border-radius:20px}}
+
+/* savings by role */
+body main>section#save{background:#fff8e1;box-shadow:0 0 0 100vmax #fff8e1;clip-path:inset(0 -100vmax);border-color:transparent}
+.save-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start;margin-top:26px}
+.role{border-bottom:1px solid #e4d6a4;padding:6px 0}
+.role:first-child{border-top:1px solid #e4d6a4}
+.role>label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 13px;align-items:center;padding:12px 0;cursor:pointer}
+.role>label input{width:26px;height:26px;margin:0;accent-color:var(--acc);grid-row:1/3}
+.role b{font:660 20px/1.3 system-ui;letter-spacing:-.025em}.role>label span{color:var(--mute);font-size:16px;line-height:1.45}
+.role-n{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:18px;padding:2px 0 16px 41px;align-items:end}
+.role-n[hidden]{display:none}
+.role-n label{font:560 15px/1.5 system-ui;display:block}
+.role-n input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc);display:block;touch-action:pan-y}
+.role-n input[type=number]{width:100%;height:46px;padding:8px 11px;border:1px solid #c9bb87;border-radius:10px;background:#fff;color:var(--ink);font:600 17px/1.4 system-ui;font-variant-numeric:tabular-nums}
+.role-n input[aria-invalid]{border-color:#b02019}
+.sum-box{position:sticky;top:18px;background:#fff;border:1px solid #eadfb4;border-radius:24px;padding:clamp(20px,2.6vw,34px);box-shadow:var(--lift)}
+.sum-box p{margin:0}.sum-box .big{font:720 clamp(38px,4.6vw,58px)/1.05 system-ui;letter-spacing:-.04em;color:var(--acc-d);font-variant-numeric:tabular-nums;margin:6px 0 4px}
+.sum-box dl{margin:18px 0}.sum-box dl>div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.sum-box dd{margin:0;font-weight:680;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sum-box .note{font-size:15px;line-height:1.5;color:var(--mute);margin-bottom:18px}
+body main .sum-box .btn{width:100%;justify-content:center;text-align:center}
+.save-foot{margin:22px 0 0;font-size:16px}
+@media(max-width:759px){.save-grid{grid-template-columns:minmax(0,1fr)}.sum-box{position:static}.role-n{grid-template-columns:minmax(0,1fr) 104px;gap:14px;padding-left:0}}
+
+/* the phone demo, lower down */
+.ring{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:759px){.ring{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.done li:before,.bubs a{transition:none}.chat-b p{animation:none}}

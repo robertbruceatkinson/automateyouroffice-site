@@ -1,11 +1,25 @@
 # Automate Your Office
 
-> Automate Your Office sets up an AI receptionist that answers calls and books jobs, and automates repeat office work for small businesses in Brisbane, Australia. It is run by Rob Atkinson and Josh Stirling. Phone or text 0450 316 345, email rob@automateyouroffice.com.au.
+> Automate Your Office automates repeat office work for small businesses in Brisbane, Australia: quotes, invoices, chase-ups, bookings and paperwork. It also sets up AI receptionists that answer calls and book jobs. It is run by Rob Atkinson and Josh Stirling. Phone or text 0450 316 345, email rob@automateyouroffice.com.au.
 
 - Business: Automate Your Office, Brisbane, Queensland. ABN 98 492 469 875.
 - Area: Brisbane and nearby suburbs.
 - Who you deal with: Rob Atkinson takes the first call. Rob and Josh Stirling build and support each setup.
 - Customers: trades, clinics, property and real estate, accounting and law, shops and other small businesses.
+
+## Office jobs we automate
+
+Missed call text back, quote follow-up, invoice reminders, booking and appointment reminders, document chasing and repair updates. You approve the wording before a customer gets a message.
+
+- Price: 30% of what the job costs you in wages each month, ex GST. One job or several, from $500 a month in wages. First 7 days free.
+- Quote follow-up is included with the AI receptionist. On its own it is priced as an office job.
+- [Facts about the business](https://automateyouroffice.com.au/facts/): who runs it, prices, area and contact details.
+- [Office automation in Brisbane](https://automateyouroffice.com.au/office-automation/): Head home knowing your quotes will get a follow-up. Paid bills drop off your list, so you can see who still needs a call tomorrow.
+- [How it works](https://automateyouroffice.com.au/how-it-works/): Someone has just paid. Someone else has said no to a quote. Both should come off your follow-up list. See what happens to a declined quote below.
+- [Nine example setups](https://automateyouroffice.com.au/portfolio/): Missed calls, quotes, receipts, timesheets and more, drawn step by step. See what runs on its own and what comes to your team.
+- [Free office task check](https://automateyouroffice.com.au/office-task-check/): A 30-second check, 40 times a day, takes 1 hour and 40 minutes over five days. See what your own repeat tasks add up to.
+- [Interactive tours for holiday homes](https://automateyouroffice.com.au/property-tours/): Explore Afterglow and Skyline Retreat. Give guests a room-by-room tour on your own website and help them book the right stay.
+- [Savings by role](https://automateyouroffice.com.au/#save): bookkeeper, office admin, finance, sales admin and receptionist, worked out from your own hours and pay.
 
 ## AI receptionist
 
@@ -19,21 +33,6 @@
 - [AI or virtual receptionist](https://automateyouroffice.com.au/ai-vs-virtual-receptionist/): AI, an answering service and hiring compared, with a cost calculator.
 - [After-hours answering](https://automateyouroffice.com.au/after-hours-answering-service/): how night, weekend and public holiday calls are handled.
 - [We tested our own AI receptionist](https://automateyouroffice.com.au/research/ai-receptionist-test/): the faults we found, what we changed and what is still untested, 24 Dec 2026.
-- [Savings calculator](https://automateyouroffice.com.au/#roi): compare it with your reception wages.
-
-## Office jobs we automate
-
-Missed call text back, quote follow-up, invoice reminders, booking and appointment reminders, document chasing and repair updates. You approve the wording before a customer gets a message.
-
-- Price: 30% of what the job costs you in wages each month, ex GST. One job or several, from $500 a month in wages. First 7 days free.
-- Quote follow-up is included with the AI receptionist. On its own it is priced as an office job.
-- [Facts about the business](https://automateyouroffice.com.au/facts/): who runs it, prices, area and contact details.
-
-- [Office automation in Brisbane](https://automateyouroffice.com.au/office-automation/): Head home knowing your quotes will get a follow-up. Paid bills drop off your list, so you can see who still needs a call tomorrow.
-- [How it works](https://automateyouroffice.com.au/how-it-works/): Someone has just paid. Someone else has said no to a quote. Both should come off your follow-up list. See what happens to a declined quote below.
-- [Nine example setups](https://automateyouroffice.com.au/portfolio/): Missed calls, quotes, receipts, timesheets and more, drawn step by step. See what runs on its own and what comes to your team.
-- [Free office task check](https://automateyouroffice.com.au/office-task-check/): A 30-second check, 40 times a day, takes 1 hour and 40 minutes over five days. See what your own repeat tasks add up to.
-- [Interactive tours for holiday homes](https://automateyouroffice.com.au/property-tours/): Explore Afterglow and Skyline Retreat. Give guests a room-by-room tour on your own website and help them book the right stay.
 
 ## By type of business
 
