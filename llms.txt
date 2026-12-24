@@ -18,6 +18,7 @@
 - [AI receptionist cost in Australia](https://automateyouroffice.com.au/ai-receptionist-cost/): prices for nine providers, read on their own pages on 24 Dec 2026.
 - [AI or virtual receptionist](https://automateyouroffice.com.au/ai-vs-virtual-receptionist/): AI, an answering service and hiring compared, with a cost calculator.
 - [After-hours answering](https://automateyouroffice.com.au/after-hours-answering-service/): how night, weekend and public holiday calls are handled.
+- [We tested our own AI receptionist](https://automateyouroffice.com.au/research/ai-receptionist-test/): the faults we found, what we changed and what is still untested, 24 Dec 2026.
 - [Savings calculator](https://automateyouroffice.com.au/#roi): compare it with your reception wages.
 
 ## Office jobs we automate
